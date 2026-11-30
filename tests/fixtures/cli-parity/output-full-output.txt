@@ -6,7 +6,7 @@ data:
   normalized_result:
     window:
       offset: 0
-      length: 20
+      length: 23
 meta:
   command: inspect-byte-entropy
   duration: <ms>ms

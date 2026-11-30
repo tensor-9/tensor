@@ -445,7 +445,7 @@ describe("Grok Build disabled server list", () => {
       [
         "disabled_mcp_servers = [",
         '  "other",',
-        '  "r\\u0065a",',
+        '  "t\\u0065nsor",',
         '  "tensor", # was off',
         '  "github",',
         "]",
@@ -672,7 +672,7 @@ describe("Grok Build text that resembles a server table", () => {
         'command = "npx"',
         'args = ["-y", "tensor-agents@6.1.0", "mcp"]',
         "",
-        '[mcp_servers."\\u0072ea".env]',
+        '[mcp_servers."\\u0074ensor".env]',
         'OLD = "1"',
         "",
       ].join("\n"),
@@ -691,7 +691,7 @@ describe("Grok Build text that resembles a server table", () => {
     ).toMatchObject({ status: "configured" });
     const configured = await readFile(configPath, "utf8");
     expect(configured).not.toContain("mcp_servers . tensor");
-    expect(configured).not.toContain("\\u0072ea");
+    expect(configured).not.toContain("\\u0074");
     expect(configured).toContain('OLD = "1"');
     expect(
       configured
@@ -782,7 +782,7 @@ describe("Grok Build multiline and escaped headers", () => {
     const configPath = join(home, ".grok/config.toml");
     await mkdir(dirname(configPath), { recursive: true });
     const original = [
-      '[mcp_servers."\\x72ea"]',
+      '[mcp_servers."\\x74ensor"]',
       'command = "tensor"',
       'args = ["mcp"]',
       "",
@@ -797,7 +797,7 @@ describe("Grok Build multiline and escaped headers", () => {
     );
     const removed = await readFile(configPath, "utf8");
     expect(removed).toContain('[mcp_servers."tensor\\x2Eenv"]');
-    expect(removed).not.toContain("\\x72");
+    expect(removed).not.toContain("\\x74");
     expect(parseToml(removed)).toMatchObject({
       mcp_servers: { "tensor.env": { command: "other", args: ["serve"] } },
     });
@@ -817,7 +817,7 @@ describe("Grok Build multiline and escaped headers", () => {
       ),
     ).toMatchObject({ status: "configured" });
     const configured = await readFile(configPath, "utf8");
-    expect(configured).not.toContain("\\x72");
+    expect(configured).not.toContain("\\x74");
     expect(configured).toContain('[mcp_servers."tensor\\x2Eenv"]');
     expect(
       configured
@@ -991,7 +991,7 @@ describe("Grok Build closed inline tables", () => {
     await mkdir(dirname(configPath), { recursive: true });
     const original = [
       "# preamble",
-      'mcp_servers = { other = { command = "other" }, "\\x72ea" = { command = "npx", args = ["-y", "tensor-agents@6.1.0", "mcp"] } }',
+      'mcp_servers = { other = { command = "other" }, "\\x74ensor" = { command = "npx", args = ["-y", "tensor-agents@6.1.0", "mcp"] } }',
       "",
       "# next table",
       "[privacy]",
@@ -1017,7 +1017,7 @@ describe("Grok Build closed inline tables", () => {
     expect(configured).toContain("[privacy]");
     expect(configured).toContain("mcp_servers =");
     expect(configured).not.toMatch(/^\[mcp_servers\.tensor\]$/mu);
-    expect(configured).not.toContain("\\x72");
+    expect(configured).not.toContain("\\x74");
     expect(parseToml(configured)).toMatchObject({
       mcp_servers: {
         other: { command: "other" },

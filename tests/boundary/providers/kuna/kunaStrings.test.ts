@@ -38,7 +38,7 @@ it("shares a typed string scan across concurrent searches and exact address read
           encoding: "ascii",
           encoding_status: "observed",
           termination: "present_or_not_required",
-          byte_length: 19,
+          byte_length: 22,
         },
       },
     ]);

@@ -4,7 +4,7 @@ export const ENVIRONMENT_MANIFEST_EXAMPLE = {
     source: {
       kind: "retained-evidence",
       evidence_id:
-        "ev_8eb1873465f0b0acb83f57e6bda1f7dc921f16bf6832310a2102d7c1f6eaad3c",
+        "ev_894b2acb2742adb889ddef87f486af60327d213e5067b2b26dc2f161d183387a",
     },
     view: {
       kind: "environment-manifest",
@@ -14,12 +14,12 @@ export const ENVIRONMENT_MANIFEST_EXAMPLE = {
   },
   output: {
     parent_evidence_id:
-      "ev_8eb1873465f0b0acb83f57e6bda1f7dc921f16bf6832310a2102d7c1f6eaad3c",
+      "ev_894b2acb2742adb889ddef87f486af60327d213e5067b2b26dc2f161d183387a",
     parent_operation: "inspect_web_network_capture",
     parent_digest:
-      "8eb1873465f0b0acb83f57e6bda1f7dc921f16bf6832310a2102d7c1f6eaad3c",
+      "894b2acb2742adb889ddef87f486af60327d213e5067b2b26dc2f161d183387a",
     view_digest:
-      "ab9708516d5cd0b6c377215e14231222f822552d77c3f446155d7eae6e4ea045",
+      "1542c0d9c71930d16ffdf1eee37860be4dadeba2c5b76e20a68c98cbae352108",
     artifact: {
       path: "/fixtures/environment-manifest.har",
       sha256:

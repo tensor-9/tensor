@@ -4,7 +4,7 @@ export const API_SURFACE_EXAMPLE = {
     source: {
       kind: "retained-evidence",
       evidence_id:
-        "ev_267522986f962ec19b8712fd3dfdaa5644031f68fb547373fc39de3fef643acb",
+        "ev_cbc11e7ea0a7811bd53ce33dd40bf32c5020ee863f8396bfa8e8802d625127d8",
     },
     view: {
       kind: "api-surface",
@@ -14,16 +14,16 @@ export const API_SURFACE_EXAMPLE = {
   },
   output: {
     parent_evidence_id:
-      "ev_267522986f962ec19b8712fd3dfdaa5644031f68fb547373fc39de3fef643acb",
+      "ev_cbc11e7ea0a7811bd53ce33dd40bf32c5020ee863f8396bfa8e8802d625127d8",
     parent_operation: "inspect_web_network_capture",
     parent_digest:
-      "267522986f962ec19b8712fd3dfdaa5644031f68fb547373fc39de3fef643acb",
+      "cbc11e7ea0a7811bd53ce33dd40bf32c5020ee863f8396bfa8e8802d625127d8",
     view_digest:
-      "39fc0119d9290a8bf0d8863e1e0275674c2417c0e1c7b7dcb4df486423cec626",
+      "aaeb77af668d95684bf0352c6df4809c53a577a5cdfdbca78b7db2ada83102f5",
     artifact: {
       path: "/fixtures/api-surface.har",
       sha256:
-        "bf58e2c06e55bfe7e0628157c4ad027ce0aeb81a10e8edef8a7f95b8e5f14225",
+        "c2d06ce6be33381543cfcbf4b440f3e62ad0d0611563483eb074d05d6aead6c8",
     },
     coverage: {
       status: "page",
