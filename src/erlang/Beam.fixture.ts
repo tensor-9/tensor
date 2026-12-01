@@ -117,13 +117,16 @@ export const erlangBeamRowsFixture = (
  *     -module(tensor_beam_fixture).
  *     -export([hello/1]).
  *     hello(Name) -> lists:reverse(Name).
+ *
+ * The module atom is renamed to the Tensor name for this copy; every other
+ * byte is exactly what the compiler wrote.
  */
 export const erlangBeamOtp29Fixture = (): Buffer =>
   Buffer.from(
     [
-      "Rk9SMQAAAixCRUFNQXRVOAAAAE3////5CBByZWFfYmVhbV9maXh0dXJlUGhlbGxv",
-      "UGxpc3RzcHJldmVyc2WwbW9kdWxlX2luZm9gZXJsYW5n8GdldF9tb2R1bGVfaW5m",
-      "bwAAAENvZGUAAABFAAAAEAAAAAAAAAC1AAAABwAAAAMBEJkQAhIiEAEgThAAATCZ",
+      "Rk9SMQAAAixCRUFNQXRVOAAAAFD////5CBN0ZW5zb3JfYmVhbV9maXh0dXJlUGhl",
+      "bGxvUGxpc3RzcHJldmVyc2WwbW9kdWxlX2luZm9gZXJsYW5n8GdldF9tb2R1bGVf",
+      "aW5mb0NvZGUAAABFAAAAEAAAAAAAAAC1AAAABwAAAAMBEJkQAhIiEAEgThAAATCZ",
       "AAISUgABQEASA04QEAFQmQACElIQAWBAAxNAEgNOICADAAAAU3RyVAAAAABJbXBU",
       "AAAAKAAAAAMAAAADAAAABAAAAAEAAAAGAAAABwAAAAEAAAAGAAAABwAAAAJFeHBU",
       "AAAAKAAAAAMAAAAFAAAAAQAAAAYAAAAFAAAAAAAAAAQAAAACAAAAAQAAAAJNZXRh",
