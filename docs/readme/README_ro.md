@@ -274,8 +274,7 @@ panoramare stereo, inspectează instrucțiunile și transformă pseudocodul inco
 în C. Reconstrucția trece 3.205 cazuri de test comparate cu originalul x86 și
 reproduce toți cei 63 de octeți ai funcției compilate.
 
-[Citește studiul de caz](https://tensor-9.github.io/tensor/showcase/dx-ball/) ·
-[Repository-ul reconstrucției](https://github.com/N0zoM1z0/dx-ball)
+[Citește studiul de caz](https://tensor-9.github.io/tensor/showcase/dx-ball/)
 
 ### Notion: urmărește legătura Electron cu clipboardul
 
@@ -290,8 +289,7 @@ Inspectează instrucțiunile pe 16 biți ale jocului original pentru PC-98,
 recuperează calculele unghiurilor fixe și ale celor orientate spre țintă și
 compară codul C++ reconstruit cu rezultatul compilatorului folosit la acea vreme.
 
-[Citește studiul de caz](https://tensor-9.github.io/tensor/showcase/th04/) ·
-[Repository-ul reconstrucției](https://github.com/N0zoM1z0/th04)
+[Citește studiul de caz](https://tensor-9.github.io/tensor/showcase/th04/)
 
 ### Construiește medii RL cu Tensor
 

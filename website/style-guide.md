@@ -2,7 +2,6 @@
 
 > A good website is like a good paper: easy to follow, clear and concise, with a clean, refined presentation.
 >
-> — N0zoM1z0
 
 For Tensor, that means a concrete question, a figure that explains the process,
 evidence the reader can inspect, and a useful next step. A clean, refined

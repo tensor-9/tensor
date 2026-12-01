@@ -59,31 +59,30 @@ msgstr "Прочтите статью"
 
 #: website/public/blog/index.html:235
 msgctxt "page:blog/index.html"
-msgid "By N0zoM1z0 · 10 October 2026"
-msgstr "Автор: N0zoM1z0 · 10 октября 2026"
+msgid "By Tensor · 10 October 2026"
+msgstr "Автор: Tensor · 10 октября 2026"
 
 #. {ph0}: <span aria-hidden="true">
 #. {ph1}: </span>
-#: website/public/blog/index.html:256
-#: website/public/blog/reverse-engineering-models/index.html:895
-#: website/public/blog/touhou-reconstruction/index.html:1092
-#: website/public/contributors/index.html:1143
-#: website/public/examples/dino-lab/index.html:487
-#: website/public/faq/index.html:588
-#: website/public/first-investigation/index.html:549
-#: website/public/get-started/index.html:1866
-#: website/public/guides/browser/index.html:519
-#: website/public/guides/index.html:315
-#: website/public/guides/javascript/index.html:525
-#: website/public/guides/native/index.html:525
-#: website/public/guides/rl-environments/index.html:512
-#: website/public/index.html:1320 website/public/prompts/index.html:1542
-#: website/public/showcase/aegis/index.html:827
-#: website/public/showcase/ctf/index.html:789
-#: website/public/showcase/dx-ball/index.html:804
-#: website/public/showcase/index.html:350
-#: website/public/showcase/notion/index.html:643
-#: website/public/showcase/th04/index.html:814
+#: website/public/blog/index.html:255
+#: website/public/blog/reverse-engineering-models/index.html:894
+#: website/public/blog/touhou-reconstruction/index.html:1091
+#: website/public/examples/dino-lab/index.html:486
+#: website/public/faq/index.html:587
+#: website/public/first-investigation/index.html:548
+#: website/public/get-started/index.html:1865
+#: website/public/guides/browser/index.html:518
+#: website/public/guides/index.html:314
+#: website/public/guides/javascript/index.html:524
+#: website/public/guides/native/index.html:524
+#: website/public/guides/rl-environments/index.html:511
+#: website/public/index.html:1319 website/public/prompts/index.html:1541
+#: website/public/showcase/aegis/index.html:826
+#: website/public/showcase/ctf/index.html:788
+#: website/public/showcase/dx-ball/index.html:803
+#: website/public/showcase/index.html:349
+#: website/public/showcase/notion/index.html:642
+#: website/public/showcase/th04/index.html:813
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}↑{ph1} Top"
@@ -103,34 +102,9 @@ msgstr ""
 "Размышления о реверс-инжиниринге, основанные на практическом опыте работы с "
 "Tensor и агентами искусственного интеллекта."
 
-#: website/public/blog/index.html:118
-#: website/public/blog/reverse-engineering-models/index.html:118
-#: website/public/blog/touhou-reconstruction/index.html:118
-#: website/public/contributors/index.html:119
-#: website/public/examples/dino-lab/index.html:119
-#: website/public/faq/index.html:118
-#: website/public/first-investigation/index.html:118
-#: website/public/get-started/index.html:118
-#: website/public/guides/browser/index.html:118
-#: website/public/guides/index.html:118
-#: website/public/guides/javascript/index.html:118
-#: website/public/guides/native/index.html:118
-#: website/public/guides/rl-environments/index.html:118
-#: website/public/index.html:120 website/public/prompts/index.html:118
-#: website/public/showcase/aegis/index.html:119
-#: website/public/showcase/ctf/index.html:118
-#: website/public/showcase/dx-ball/index.html:118
-#: website/public/showcase/index.html:118
-#: website/public/showcase/notion/index.html:118
-#: website/public/showcase/th04/index.html:118
-msgctxt "shared"
-msgid "Tensor home"
-msgstr "Главная Tensor"
-
 #: website/public/blog/index.html:122
 #: website/public/blog/reverse-engineering-models/index.html:122
 #: website/public/blog/touhou-reconstruction/index.html:122
-#: website/public/contributors/index.html:123
 #: website/public/examples/dino-lab/index.html:123
 #: website/public/faq/index.html:122
 #: website/public/first-investigation/index.html:122
@@ -151,79 +125,7 @@ msgctxt "shared"
 msgid "Main navigation"
 msgstr "Основная навигация"
 
-#: website/public/blog/index.html:140
-#: website/public/blog/reverse-engineering-models/index.html:140
-#: website/public/blog/touhou-reconstruction/index.html:140
-#: website/public/contributors/index.html:141
-#: website/public/examples/dino-lab/index.html:141
-#: website/public/faq/index.html:140
-#: website/public/first-investigation/index.html:140
-#: website/public/get-started/index.html:140
-#: website/public/guides/browser/index.html:140
-#: website/public/guides/index.html:140
-#: website/public/guides/javascript/index.html:140
-#: website/public/guides/native/index.html:140
-#: website/public/guides/rl-environments/index.html:140
-#: website/public/index.html:142 website/public/prompts/index.html:140
-#: website/public/showcase/aegis/index.html:141
-#: website/public/showcase/ctf/index.html:140
-#: website/public/showcase/dx-ball/index.html:140
-#: website/public/showcase/index.html:140
-#: website/public/showcase/notion/index.html:140
-#: website/public/showcase/th04/index.html:140
-msgctxt "shared"
-msgid "Tensor on GitHub"
-msgstr "Tensor на GitHub"
-
-#: website/public/blog/index.html:160
-#: website/public/blog/reverse-engineering-models/index.html:160
-#: website/public/blog/touhou-reconstruction/index.html:160
-#: website/public/contributors/index.html:161
-#: website/public/examples/dino-lab/index.html:161
-#: website/public/faq/index.html:160
-#: website/public/first-investigation/index.html:160
-#: website/public/get-started/index.html:160
-#: website/public/guides/browser/index.html:160
-#: website/public/guides/index.html:160
-#: website/public/guides/javascript/index.html:160
-#: website/public/guides/native/index.html:160
-#: website/public/guides/rl-environments/index.html:160
-#: website/public/index.html:162 website/public/prompts/index.html:160
-#: website/public/showcase/aegis/index.html:161
-#: website/public/showcase/ctf/index.html:160
-#: website/public/showcase/dx-ball/index.html:160
-#: website/public/showcase/index.html:160
-#: website/public/showcase/notion/index.html:160
-#: website/public/showcase/th04/index.html:160
-msgctxt "shared"
-msgid "Join Tensor on Discord"
-msgstr "Присоединиться к Tensor в Discord"
-
-#: website/public/blog/index.html:179
-#: website/public/blog/reverse-engineering-models/index.html:179
-#: website/public/blog/touhou-reconstruction/index.html:179
-#: website/public/contributors/index.html:180
-#: website/public/examples/dino-lab/index.html:180
-#: website/public/faq/index.html:179
-#: website/public/first-investigation/index.html:179
-#: website/public/get-started/index.html:179
-#: website/public/guides/browser/index.html:179
-#: website/public/guides/index.html:179
-#: website/public/guides/javascript/index.html:179
-#: website/public/guides/native/index.html:179
-#: website/public/guides/rl-environments/index.html:179
-#: website/public/index.html:181 website/public/prompts/index.html:179
-#: website/public/showcase/aegis/index.html:180
-#: website/public/showcase/ctf/index.html:179
-#: website/public/showcase/dx-ball/index.html:179
-#: website/public/showcase/index.html:179
-#: website/public/showcase/notion/index.html:179
-#: website/public/showcase/th04/index.html:179
-msgctxt "shared"
-msgid "Follow Tensor on X"
-msgstr "Подписаться на Tensor в X"
-
-#: website/public/blog/index.html:256
+#: website/public/blog/index.html:255
 msgctxt "page:blog/index.html"
 msgid "Back to top"
 msgstr "Наверх"
@@ -255,8 +157,8 @@ msgstr "Промышленная революция в области ревер
 
 #: website/public/blog/touhou-reconstruction/index.html:210
 msgctxt "page:blog/touhou-reconstruction/index.html"
-msgid "By N0zoM1z0 · 10 October 2026"
-msgstr "Автор: N0zoM1z0 · 10 октября 2026"
+msgid "By Tensor · 10 October 2026"
+msgstr "Автор: Tensor · 10 октября 2026"
 
 #: website/public/blog/touhou-reconstruction/index.html:212
 msgctxt "page:blog/touhou-reconstruction/index.html"
@@ -1839,11 +1741,11 @@ msgstr "Промышленная революция в области ревер
 #: website/public/blog/touhou-reconstruction/index.html:7
 msgctxt "page:blog/touhou-reconstruction/index.html"
 msgid ""
-"N0zoM1z0 reflects on manual reverse engineering, Touhou reconstruction with "
-"AI agents, and how knowledge compounds across TH08, TH095 and PC-98 TH04."
+"Tensor reflects on manual reverse engineering, Touhou reconstruction with AI"
+" agents, and how knowledge compounds across TH08, TH095 and PC-98 TH04."
 msgstr ""
-"N0zoM1z0 рассказывает о ручном реинжиниринге, реконструкции Touhou с помощью"
-" агентов искусственного интеллекта и о том, как знания объединяются в TH08, "
+"Tensor рассказывает о ручном реинжиниринге, реконструкции Touhou с помощью "
+"агентов искусственного интеллекта и о том, как знания объединяются в TH08, "
 "TH095 и PC-98, TH04 ."
 
 #: website/public/blog/touhou-reconstruction/index.html:360
@@ -1861,7 +1763,7 @@ msgctxt "page:blog/touhou-reconstruction/index.html"
 msgid "Touhou reconstruction essay"
 msgstr "Эссе о реконструкции Тохоу"
 
-#: website/public/blog/touhou-reconstruction/index.html:1092
+#: website/public/blog/touhou-reconstruction/index.html:1091
 msgctxt "page:blog/touhou-reconstruction/index.html"
 msgid "Back to top"
 msgstr "Наверх"
@@ -2258,7 +2160,7 @@ msgctxt "page:examples/dino-lab/index.html"
 msgid "Copy dinosaur analysis prompt"
 msgstr "Запрос на копирование результатов анализа динозавров"
 
-#: website/public/examples/dino-lab/index.html:487
+#: website/public/examples/dino-lab/index.html:486
 msgctxt "page:examples/dino-lab/index.html"
 msgid "Back to top"
 msgstr "Наверх"
@@ -2883,7 +2785,7 @@ msgctxt "page:faq/index.html"
 msgid "Copy scoped setup command"
 msgstr "Команда настройки в области копирования"
 
-#: website/public/faq/index.html:588
+#: website/public/faq/index.html:587
 msgctxt "page:faq/index.html"
 msgid "Back to top"
 msgstr "Наверх"
@@ -3262,7 +3164,7 @@ msgctxt "page:first-investigation/index.html"
 msgid "Copy formatter check command"
 msgstr "Команда проверки форматирования копии"
 
-#: website/public/first-investigation/index.html:549
+#: website/public/first-investigation/index.html:548
 msgctxt "page:first-investigation/index.html"
 msgid "Back to top"
 msgstr "Наверх"
@@ -3888,7 +3790,7 @@ msgctxt "page:get-started/index.html"
 msgid "Copy provider diagnosis command"
 msgstr "Команда диагностики поставщика копирования"
 
-#: website/public/get-started/index.html:1866
+#: website/public/get-started/index.html:1865
 msgctxt "page:get-started/index.html"
 msgid "Back to top"
 msgstr "Наверх"
@@ -4371,7 +4273,7 @@ msgctxt "page:guides/browser/index.html"
 msgid "Copy read the loaded scripts"
 msgstr "Копировать читать загруженные скрипты"
 
-#: website/public/guides/browser/index.html:519
+#: website/public/guides/browser/index.html:518
 msgctxt "page:guides/browser/index.html"
 msgid "Back to top"
 msgstr "Наверх"
@@ -4523,7 +4425,7 @@ msgstr ""
 "Изучите Tensor на кратких примерах: собственные вычисления, экспорт "
 "Electron, CSV и запрос из браузера."
 
-#: website/public/guides/index.html:315
+#: website/public/guides/index.html:314
 msgctxt "page:guides/index.html"
 msgid "Back to top"
 msgstr "Наверх"
@@ -4975,7 +4877,7 @@ msgctxt "page:guides/javascript/index.html"
 msgid "Copy static application analysis"
 msgstr "Копирование статического анализа приложения"
 
-#: website/public/guides/javascript/index.html:525
+#: website/public/guides/javascript/index.html:524
 msgctxt "page:guides/javascript/index.html"
 msgid "Back to top"
 msgstr "Наверх"
@@ -5548,7 +5450,7 @@ msgctxt "page:guides/native/index.html"
 msgid "Copy function analysis"
 msgstr "Анализ функции копирования"
 
-#: website/public/guides/native/index.html:525
+#: website/public/guides/native/index.html:524
 msgctxt "page:guides/native/index.html"
 msgid "Back to top"
 msgstr "Наверх"
@@ -6334,7 +6236,7 @@ msgctxt "page:index.html"
 msgid "Copy Calculator analysis prompt"
 msgstr "Запрос на анализ с помощью калькулятора копирования"
 
-#: website/public/index.html:1320
+#: website/public/index.html:1319
 msgctxt "page:index.html"
 msgid "Back to top"
 msgstr "Наверх"
@@ -7078,7 +6980,7 @@ msgctxt "page:showcase/aegis/index.html"
 msgid "Copy APK inspection command"
 msgstr "Скопировать команду проверки APK"
 
-#: website/public/showcase/aegis/index.html:827
+#: website/public/showcase/aegis/index.html:826
 msgctxt "page:showcase/aegis/index.html"
 msgid "Back to top"
 msgstr "Наверх"
@@ -7824,7 +7726,7 @@ msgctxt "page:showcase/ctf/index.html"
 msgid "Copy CTF solver commands"
 msgstr "Копирование команд решателя CTF"
 
-#: website/public/showcase/ctf/index.html:789
+#: website/public/showcase/ctf/index.html:788
 msgctxt "page:showcase/ctf/index.html"
 msgid "Back to top"
 msgstr "Наверх"
@@ -8628,7 +8530,7 @@ msgctxt "page:showcase/dx-ball/index.html"
 msgid "Copy DX-Ball analysis command"
 msgstr "Скопировать команду анализа DX-Ball"
 
-#: website/public/showcase/dx-ball/index.html:804
+#: website/public/showcase/dx-ball/index.html:803
 msgctxt "page:showcase/dx-ball/index.html"
 msgid "Back to top"
 msgstr "Наверх"
@@ -8826,7 +8728,7 @@ msgstr ""
 "Android authenticator, DX-Ball, Notion, TH04 и средства проверки флага "
 "DownUnderCTF."
 
-#: website/public/showcase/index.html:350
+#: website/public/showcase/index.html:349
 msgctxt "page:showcase/index.html"
 msgid "Back to top"
 msgstr "Наверх"
@@ -9470,7 +9372,7 @@ msgctxt "page:showcase/notion/index.html"
 msgid "Restoring rich clipboard data on paste"
 msgstr "Восстановление расширенных данных буфера обмена при вставке"
 
-#: website/public/showcase/notion/index.html:643
+#: website/public/showcase/notion/index.html:642
 msgctxt "page:showcase/notion/index.html"
 msgid "Back to top"
 msgstr "Наверх"
@@ -10327,7 +10229,7 @@ msgctxt "page:showcase/th04/index.html"
 msgid "Copy readable aimed-ring calculation"
 msgstr "Копировально-читаемый расчет прицельного кольца"
 
-#: website/public/showcase/th04/index.html:814
+#: website/public/showcase/th04/index.html:813
 msgctxt "page:showcase/th04/index.html"
 msgid "Back to top"
 msgstr "Наверх"
@@ -10818,7 +10720,6 @@ msgstr "Одинаковое расстояние: 256 ÷ 16 = 16 угловых
 #: website/public/blog/index.html:125
 #: website/public/blog/reverse-engineering-models/index.html:125
 #: website/public/blog/touhou-reconstruction/index.html:125
-#: website/public/contributors/index.html:126
 #: website/public/examples/dino-lab/index.html:126
 #: website/public/faq/index.html:125
 #: website/public/first-investigation/index.html:125
@@ -10842,7 +10743,6 @@ msgstr "Примеры"
 #: website/public/blog/index.html:126
 #: website/public/blog/reverse-engineering-models/index.html:126
 #: website/public/blog/touhou-reconstruction/index.html:126
-#: website/public/contributors/index.html:127
 #: website/public/examples/dino-lab/index.html:127
 #: website/public/faq/index.html:126
 #: website/public/first-investigation/index.html:126
@@ -10866,7 +10766,6 @@ msgstr "Блог"
 #: website/public/blog/index.html:123
 #: website/public/blog/reverse-engineering-models/index.html:123
 #: website/public/blog/touhou-reconstruction/index.html:123
-#: website/public/contributors/index.html:124
 #: website/public/examples/dino-lab/index.html:124
 #: website/public/faq/index.html:123
 #: website/public/first-investigation/index.html:123
@@ -10890,7 +10789,6 @@ msgstr "Начать"
 #: website/public/blog/index.html:127
 #: website/public/blog/reverse-engineering-models/index.html:127
 #: website/public/blog/touhou-reconstruction/index.html:127
-#: website/public/contributors/index.html:128
 #: website/public/examples/dino-lab/index.html:128
 #: website/public/faq/index.html:127
 #: website/public/first-investigation/index.html:127
@@ -10911,10 +10809,32 @@ msgctxt "shared"
 msgid "Guides"
 msgstr "Руководства"
 
+#: website/public/blog/index.html:247
+#: website/public/blog/reverse-engineering-models/index.html:886
+#: website/public/blog/touhou-reconstruction/index.html:1083
+#: website/public/examples/dino-lab/index.html:478
+#: website/public/faq/index.html:579
+#: website/public/first-investigation/index.html:540
+#: website/public/get-started/index.html:1857
+#: website/public/guides/browser/index.html:510
+#: website/public/guides/index.html:306
+#: website/public/guides/javascript/index.html:516
+#: website/public/guides/native/index.html:516
+#: website/public/guides/rl-environments/index.html:503
+#: website/public/index.html:1311 website/public/prompts/index.html:1533
+#: website/public/showcase/aegis/index.html:818
+#: website/public/showcase/ctf/index.html:780
+#: website/public/showcase/dx-ball/index.html:795
+#: website/public/showcase/index.html:341
+#: website/public/showcase/notion/index.html:634
+#: website/public/showcase/th04/index.html:805
+msgctxt "shared"
+msgid "Source"
+msgstr "Исходный код"
+
 #: website/public/blog/index.html:248
 #: website/public/blog/reverse-engineering-models/index.html:887
 #: website/public/blog/touhou-reconstruction/index.html:1084
-#: website/public/contributors/index.html:1135
 #: website/public/examples/dino-lab/index.html:479
 #: website/public/faq/index.html:580
 #: website/public/first-investigation/index.html:541
@@ -10932,13 +10852,12 @@ msgstr "Руководства"
 #: website/public/showcase/notion/index.html:635
 #: website/public/showcase/th04/index.html:806
 msgctxt "shared"
-msgid "Source"
-msgstr "Исходный код"
+msgid "MIT license"
+msgstr "Лицензия MIT"
 
 #: website/public/blog/index.html:249
 #: website/public/blog/reverse-engineering-models/index.html:888
 #: website/public/blog/touhou-reconstruction/index.html:1085
-#: website/public/contributors/index.html:1136
 #: website/public/examples/dino-lab/index.html:480
 #: website/public/faq/index.html:581
 #: website/public/first-investigation/index.html:542
@@ -10956,13 +10875,12 @@ msgstr "Исходный код"
 #: website/public/showcase/notion/index.html:636
 #: website/public/showcase/th04/index.html:807
 msgctxt "shared"
-msgid "MIT license"
-msgstr "Лицензия MIT"
+msgid "Join the community"
+msgstr "Вступить в сообщество"
 
 #: website/public/blog/index.html:250
 #: website/public/blog/reverse-engineering-models/index.html:889
 #: website/public/blog/touhou-reconstruction/index.html:1086
-#: website/public/contributors/index.html:1137
 #: website/public/examples/dino-lab/index.html:481
 #: website/public/faq/index.html:582
 #: website/public/first-investigation/index.html:543
@@ -10979,30 +10897,6 @@ msgstr "Лицензия MIT"
 #: website/public/showcase/index.html:344
 #: website/public/showcase/notion/index.html:637
 #: website/public/showcase/th04/index.html:808
-msgctxt "shared"
-msgid "Join the community"
-msgstr "Вступить в сообщество"
-
-#: website/public/blog/index.html:251
-#: website/public/blog/reverse-engineering-models/index.html:890
-#: website/public/blog/touhou-reconstruction/index.html:1087
-#: website/public/contributors/index.html:1138
-#: website/public/examples/dino-lab/index.html:482
-#: website/public/faq/index.html:583
-#: website/public/first-investigation/index.html:544
-#: website/public/get-started/index.html:1861
-#: website/public/guides/browser/index.html:514
-#: website/public/guides/index.html:310
-#: website/public/guides/javascript/index.html:520
-#: website/public/guides/native/index.html:520
-#: website/public/guides/rl-environments/index.html:507
-#: website/public/index.html:1315 website/public/prompts/index.html:1537
-#: website/public/showcase/aegis/index.html:822
-#: website/public/showcase/ctf/index.html:784
-#: website/public/showcase/dx-ball/index.html:799
-#: website/public/showcase/index.html:345
-#: website/public/showcase/notion/index.html:638
-#: website/public/showcase/th04/index.html:809
 msgctxt "shared"
 msgid "Follow us on X"
 msgstr "Подписаться в X"
@@ -11916,8 +11810,8 @@ msgstr ""
 
 #: website/public/blog/index.html:220
 msgctxt "page:blog/index.html"
-msgid "By N0zoM1z0 · 13 October 2026"
-msgstr "Автор N0zoM1z0 · 13 октября 2026 г."
+msgid "By Tensor · 13 October 2026"
+msgstr "Автор Tensor · 13 октября 2026 г."
 
 #: website/public/blog/reverse-engineering-models/index.html:113
 msgctxt "page:blog/reverse-engineering-models/index.html"
@@ -11949,8 +11843,8 @@ msgstr "Нужна ли реверс-инжинирингу модель бол�
 
 #: website/public/blog/reverse-engineering-models/index.html:209
 msgctxt "page:blog/reverse-engineering-models/index.html"
-msgid "By N0zoM1z0 · 13 October 2026"
-msgstr "Автор N0zoM1z0 · 13 октября 2026 г."
+msgid "By Tensor · 13 October 2026"
+msgstr "Автор Tensor · 13 октября 2026 г."
 
 #: website/public/blog/reverse-engineering-models/index.html:211
 msgctxt "page:blog/reverse-engineering-models/index.html"
@@ -13249,7 +13143,7 @@ msgctxt "page:blog/reverse-engineering-models/index.html"
 msgid "Selected reconstruction experiments"
 msgstr "Избранные эксперименты по реконструкции"
 
-#: website/public/blog/reverse-engineering-models/index.html:895
+#: website/public/blog/reverse-engineering-models/index.html:894
 msgctxt "page:blog/reverse-engineering-models/index.html"
 msgid "Back to top"
 msgstr "Наверх"
@@ -15025,125 +14919,6 @@ msgstr ""
 "Перечисли функции и строки, затем объясни часть, обрабатывающую "
 "пользовательский ввод, со ссылками на код."
 
-#: website/public/blog/index.html:247
-#: website/public/blog/reverse-engineering-models/index.html:886
-#: website/public/blog/touhou-reconstruction/index.html:1083
-#: website/public/contributors/index.html:1134
-#: website/public/examples/dino-lab/index.html:478
-#: website/public/faq/index.html:579
-#: website/public/first-investigation/index.html:540
-#: website/public/get-started/index.html:1857
-#: website/public/guides/browser/index.html:510
-#: website/public/guides/index.html:306
-#: website/public/guides/javascript/index.html:516
-#: website/public/guides/native/index.html:516
-#: website/public/guides/rl-environments/index.html:503
-#: website/public/index.html:1311 website/public/prompts/index.html:1533
-#: website/public/showcase/aegis/index.html:818
-#: website/public/showcase/ctf/index.html:780
-#: website/public/showcase/dx-ball/index.html:795
-#: website/public/showcase/index.html:341
-#: website/public/showcase/notion/index.html:634
-#: website/public/showcase/th04/index.html:805
-msgctxt "shared"
-msgid "Contributors"
-msgstr "Участники"
-
-#: website/public/contributors/index.html:114
-msgctxt "page:contributors/index.html"
-msgid "Skip to content"
-msgstr "Перейти к содержанию"
-
-#. {ph0}: <a href="../">
-#. {ph1}: </a>
-#: website/public/contributors/index.html:205
-#, python-brace-format
-msgctxt "page:contributors/index.html"
-msgid "{ph0}Home{ph1} / Contributors"
-msgstr "{ph0}Главная{ph1} / Участники"
-
-#: website/public/contributors/index.html:206
-msgctxt "page:contributors/index.html"
-msgid "Built together."
-msgstr "Создаём вместе."
-
-#: website/public/contributors/index.html:207
-msgctxt "page:contributors/index.html"
-msgid "Thank you to everyone who helps make Tensor better."
-msgstr "Спасибо всем, кто помогает делать Tensor лучше."
-
-#: website/public/contributors/index.html:208
-msgctxt "page:contributors/index.html"
-msgid ""
-"Code, documentation, tests, translations and ideas — there are many ways to "
-"contribute."
-msgstr ""
-"Код, документация, тесты, переводы и идеи — участвовать можно по-разному."
-
-#: website/public/contributors/index.html:213
-msgctxt "page:contributors/index.html"
-msgid "How to contribute"
-msgstr "Как внести вклад"
-
-#: website/public/contributors/index.html:218
-msgctxt "page:contributors/index.html"
-msgid "Join the conversation →"
-msgstr "Присоединиться к обсуждению →"
-
-#: website/public/contributors/index.html:228
-msgctxt "page:contributors/index.html"
-msgid "Contributors"
-msgstr "Участники"
-
-#: website/public/contributors/index.html:230
-msgctxt "page:contributors/index.html"
-msgid "Find a contributor"
-msgstr "Найти участника"
-
-#. {ph0}: <a href="https://github.com/tensor-9/tensor/graphs/contributors">
-#. {ph1}: </a>
-#. {ph2}: <time datetime="2026-10-15" translate="no">2026-10-15</time>
-#: website/public/contributors/index.html:1117
-#, python-brace-format
-msgctxt "page:contributors/index.html"
-msgid "From {ph0}GitHub’s contributor list{ph1} · Updated {ph2}."
-msgstr "По {ph0}списку участников на GitHub{ph1} · Обновлено: {ph2}."
-
-#: website/public/contributors/index.html:1122
-msgctxt "page:contributors/index.html"
-msgid "No matching contributors. Try another username."
-msgstr "Участники не найдены. Попробуйте другое имя пользователя."
-
-#: website/public/contributors/index.html:6
-msgctxt "page:contributors/index.html"
-msgid "Contributors · Tensor"
-msgstr "Участники · Tensor"
-
-#: website/public/contributors/index.html:7
-msgctxt "page:contributors/index.html"
-msgid ""
-"Meet the people who contribute code, documentation, tests and ideas to "
-"Tensor."
-msgstr ""
-"Познакомьтесь с теми, кто вносит вклад в код, документацию, тесты и идеи "
-"Tensor."
-
-#: website/public/contributors/index.html:231
-msgctxt "page:contributors/index.html"
-msgid "GitHub username"
-msgstr "Имя пользователя на GitHub"
-
-#: website/public/contributors/index.html:1143
-msgctxt "page:contributors/index.html"
-msgid "Back to top"
-msgstr "Наверх"
-
-#: website/public/assets/contributors.js:21
-#, python-brace-format
-msgctxt "runtime"
-msgid "Contributors: {count}"
-msgstr "Участники: {count}"
-
 #: website/public/guides/index.html:279
 msgctxt "page:guides/index.html"
 msgid "RL environments"
@@ -15595,7 +15370,7 @@ msgctxt "page:guides/rl-environments/index.html"
 msgid "Copy task prompt"
 msgstr ""
 
-#: website/public/guides/rl-environments/index.html:512
+#: website/public/guides/rl-environments/index.html:511
 msgctxt "page:guides/rl-environments/index.html"
 msgid "Back to top"
 msgstr ""
@@ -15789,50 +15564,6 @@ msgctxt "page:index.html"
 msgid "Methods and reconstruction notes."
 msgstr "Методы и заметки о воссоздании ПО."
 
-#: website/public/blog/index.html:85 website/public/blog/index.html:98
-#: website/public/blog/reverse-engineering-models/index.html:85
-#: website/public/blog/reverse-engineering-models/index.html:98
-#: website/public/blog/touhou-reconstruction/index.html:85
-#: website/public/blog/touhou-reconstruction/index.html:98
-#: website/public/contributors/index.html:85
-#: website/public/contributors/index.html:98
-#: website/public/examples/dino-lab/index.html:85
-#: website/public/examples/dino-lab/index.html:98
-#: website/public/faq/index.html:85 website/public/faq/index.html:98
-#: website/public/first-investigation/index.html:85
-#: website/public/first-investigation/index.html:98
-#: website/public/get-started/index.html:85
-#: website/public/get-started/index.html:98
-#: website/public/guides/browser/index.html:85
-#: website/public/guides/browser/index.html:98
-#: website/public/guides/index.html:85 website/public/guides/index.html:98
-#: website/public/guides/javascript/index.html:85
-#: website/public/guides/javascript/index.html:98
-#: website/public/guides/native/index.html:85
-#: website/public/guides/native/index.html:98
-#: website/public/guides/rl-environments/index.html:85
-#: website/public/guides/rl-environments/index.html:98
-#: website/public/index.html:85 website/public/index.html:98
-#: website/public/prompts/index.html:85 website/public/prompts/index.html:98
-#: website/public/showcase/aegis/index.html:85
-#: website/public/showcase/aegis/index.html:98
-#: website/public/showcase/ctf/index.html:85
-#: website/public/showcase/ctf/index.html:98
-#: website/public/showcase/dx-ball/index.html:85
-#: website/public/showcase/dx-ball/index.html:98
-#: website/public/showcase/index.html:85 website/public/showcase/index.html:98
-#: website/public/showcase/notion/index.html:85
-#: website/public/showcase/notion/index.html:98
-#: website/public/showcase/th04/index.html:85
-#: website/public/showcase/th04/index.html:98
-msgctxt "shared"
-msgid ""
-"Tensor: Find out how software works. Reverse engineering with your coding "
-"agent."
-msgstr ""
-"Tensor: Узнайте, как работает программное обеспечение. Обратное "
-"проектирование с помощью вашего ИИ-помощника для программирования."
-
 #: website/public/index.html:362
 msgctxt "page:index.html"
 msgid ""
@@ -15994,7 +15725,6 @@ msgstr ""
 #: website/public/blog/index.html:124
 #: website/public/blog/reverse-engineering-models/index.html:124
 #: website/public/blog/touhou-reconstruction/index.html:124
-#: website/public/contributors/index.html:125
 #: website/public/examples/dino-lab/index.html:125
 #: website/public/faq/index.html:124
 #: website/public/first-investigation/index.html:124
@@ -17678,10 +17408,297 @@ msgctxt "page:prompts/index.html"
 msgid "Copy the reconstruct an application workflow"
 msgstr ""
 
-#: website/public/prompts/index.html:1542
+#: website/public/prompts/index.html:1541
 msgctxt "page:prompts/index.html"
 msgid "Back to top"
 msgstr ""
+
+#. {ph0}: <span class="brand-name">
+#. {ph1}: </span >
+#. {ph2}: <span class="brand-caption" data-i18n-skip>Reverse Engineer
+#. Anything</span>
+#: website/public/blog/index.html:118
+#: website/public/blog/reverse-engineering-models/index.html:118
+#: website/public/blog/touhou-reconstruction/index.html:118
+#: website/public/examples/dino-lab/index.html:119
+#: website/public/faq/index.html:118
+#: website/public/first-investigation/index.html:118
+#: website/public/get-started/index.html:118
+#: website/public/guides/browser/index.html:118
+#: website/public/guides/index.html:118
+#: website/public/guides/javascript/index.html:118
+#: website/public/guides/native/index.html:118
+#: website/public/guides/rl-environments/index.html:118
+#: website/public/index.html:120 website/public/prompts/index.html:118
+#: website/public/showcase/aegis/index.html:119
+#: website/public/showcase/ctf/index.html:118
+#: website/public/showcase/dx-ball/index.html:118
+#: website/public/showcase/index.html:118
+#: website/public/showcase/notion/index.html:118
+#: website/public/showcase/th04/index.html:118
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}Tensor RE Tool{ph1}{ph2}"
+msgstr "{ph0}Tensor RE Tool{ph1}{ph2}"
+
+#: website/public/blog/index.html:244
+#: website/public/blog/reverse-engineering-models/index.html:883
+#: website/public/blog/touhou-reconstruction/index.html:1080
+#: website/public/examples/dino-lab/index.html:475
+#: website/public/faq/index.html:576
+#: website/public/first-investigation/index.html:537
+#: website/public/get-started/index.html:1854
+#: website/public/guides/browser/index.html:507
+#: website/public/guides/index.html:303
+#: website/public/guides/javascript/index.html:513
+#: website/public/guides/native/index.html:513
+#: website/public/guides/rl-environments/index.html:500
+#: website/public/index.html:1308 website/public/prompts/index.html:1530
+#: website/public/showcase/aegis/index.html:815
+#: website/public/showcase/ctf/index.html:777
+#: website/public/showcase/dx-ball/index.html:792
+#: website/public/showcase/index.html:338
+#: website/public/showcase/notion/index.html:631
+#: website/public/showcase/th04/index.html:802
+msgctxt "shared"
+msgid "Tensor RE Tool · Reverse Engineer Anything"
+msgstr "Tensor RE Tool · Обратное проектирование чего угодно"
+
+#: website/public/blog/index.html:85 website/public/blog/index.html:98
+#: website/public/blog/reverse-engineering-models/index.html:85
+#: website/public/blog/reverse-engineering-models/index.html:98
+#: website/public/blog/touhou-reconstruction/index.html:85
+#: website/public/blog/touhou-reconstruction/index.html:98
+#: website/public/examples/dino-lab/index.html:85
+#: website/public/examples/dino-lab/index.html:98
+#: website/public/faq/index.html:85 website/public/faq/index.html:98
+#: website/public/first-investigation/index.html:85
+#: website/public/first-investigation/index.html:98
+#: website/public/get-started/index.html:85
+#: website/public/get-started/index.html:98
+#: website/public/guides/browser/index.html:85
+#: website/public/guides/browser/index.html:98
+#: website/public/guides/index.html:85 website/public/guides/index.html:98
+#: website/public/guides/javascript/index.html:85
+#: website/public/guides/javascript/index.html:98
+#: website/public/guides/native/index.html:85
+#: website/public/guides/native/index.html:98
+#: website/public/guides/rl-environments/index.html:85
+#: website/public/guides/rl-environments/index.html:98
+#: website/public/index.html:85 website/public/index.html:98
+#: website/public/prompts/index.html:85 website/public/prompts/index.html:98
+#: website/public/showcase/aegis/index.html:85
+#: website/public/showcase/aegis/index.html:98
+#: website/public/showcase/ctf/index.html:85
+#: website/public/showcase/ctf/index.html:98
+#: website/public/showcase/dx-ball/index.html:85
+#: website/public/showcase/dx-ball/index.html:98
+#: website/public/showcase/index.html:85 website/public/showcase/index.html:98
+#: website/public/showcase/notion/index.html:85
+#: website/public/showcase/notion/index.html:98
+#: website/public/showcase/th04/index.html:85
+#: website/public/showcase/th04/index.html:98
+msgctxt "shared"
+msgid ""
+"Tensor RE Tool: Find out how software works. Reverse engineering with your "
+"coding agent."
+msgstr ""
+"Tensor RE Tool: Узнайте, как работает программное обеспечение. Обратное"
+"проектирование с помощью вашего ИИ-помощника для программирования."
+
+#: website/public/blog/index.html:118
+#: website/public/blog/reverse-engineering-models/index.html:118
+#: website/public/blog/touhou-reconstruction/index.html:118
+#: website/public/examples/dino-lab/index.html:119
+#: website/public/faq/index.html:118
+#: website/public/first-investigation/index.html:118
+#: website/public/get-started/index.html:118
+#: website/public/guides/browser/index.html:118
+#: website/public/guides/index.html:118
+#: website/public/guides/javascript/index.html:118
+#: website/public/guides/native/index.html:118
+#: website/public/guides/rl-environments/index.html:118
+#: website/public/index.html:120 website/public/prompts/index.html:118
+#: website/public/showcase/aegis/index.html:119
+#: website/public/showcase/ctf/index.html:118
+#: website/public/showcase/dx-ball/index.html:118
+#: website/public/showcase/index.html:118
+#: website/public/showcase/notion/index.html:118
+#: website/public/showcase/th04/index.html:118
+msgctxt "shared"
+msgid "Tensor RE Tool home"
+msgstr "Главная Tensor RE Tool"
+
+#: website/public/blog/index.html:140
+#: website/public/blog/reverse-engineering-models/index.html:140
+#: website/public/blog/touhou-reconstruction/index.html:140
+#: website/public/examples/dino-lab/index.html:141
+#: website/public/faq/index.html:140
+#: website/public/first-investigation/index.html:140
+#: website/public/get-started/index.html:140
+#: website/public/guides/browser/index.html:140
+#: website/public/guides/index.html:140
+#: website/public/guides/javascript/index.html:140
+#: website/public/guides/native/index.html:140
+#: website/public/guides/rl-environments/index.html:140
+#: website/public/index.html:142 website/public/prompts/index.html:140
+#: website/public/showcase/aegis/index.html:141
+#: website/public/showcase/ctf/index.html:140
+#: website/public/showcase/dx-ball/index.html:140
+#: website/public/showcase/index.html:140
+#: website/public/showcase/notion/index.html:140
+#: website/public/showcase/th04/index.html:140
+msgctxt "shared"
+msgid "Tensor RE Tool on GitHub"
+msgstr "Tensor RE Tool на GitHub"
+
+#: website/public/blog/index.html:160
+#: website/public/blog/reverse-engineering-models/index.html:160
+#: website/public/blog/touhou-reconstruction/index.html:160
+#: website/public/examples/dino-lab/index.html:161
+#: website/public/faq/index.html:160
+#: website/public/first-investigation/index.html:160
+#: website/public/get-started/index.html:160
+#: website/public/guides/browser/index.html:160
+#: website/public/guides/index.html:160
+#: website/public/guides/javascript/index.html:160
+#: website/public/guides/native/index.html:160
+#: website/public/guides/rl-environments/index.html:160
+#: website/public/index.html:162 website/public/prompts/index.html:160
+#: website/public/showcase/aegis/index.html:161
+#: website/public/showcase/ctf/index.html:160
+#: website/public/showcase/dx-ball/index.html:160
+#: website/public/showcase/index.html:160
+#: website/public/showcase/notion/index.html:160
+#: website/public/showcase/th04/index.html:160
+msgctxt "shared"
+msgid "Join Tensor RE Tool on Discord"
+msgstr "Присоединиться к Tensor RE Tool в Discord"
+
+#: website/public/blog/index.html:179
+#: website/public/blog/reverse-engineering-models/index.html:179
+#: website/public/blog/touhou-reconstruction/index.html:179
+#: website/public/examples/dino-lab/index.html:180
+#: website/public/faq/index.html:179
+#: website/public/first-investigation/index.html:179
+#: website/public/get-started/index.html:179
+#: website/public/guides/browser/index.html:179
+#: website/public/guides/index.html:179
+#: website/public/guides/javascript/index.html:179
+#: website/public/guides/native/index.html:179
+#: website/public/guides/rl-environments/index.html:179
+#: website/public/index.html:181 website/public/prompts/index.html:179
+#: website/public/showcase/aegis/index.html:180
+#: website/public/showcase/ctf/index.html:179
+#: website/public/showcase/dx-ball/index.html:179
+#: website/public/showcase/index.html:179
+#: website/public/showcase/notion/index.html:179
+#: website/public/showcase/th04/index.html:179
+msgctxt "shared"
+msgid "Follow Tensor RE Tool on X"
+msgstr "Подписаться на Tensor RE Tool в X"
+
+#~ msgctxt "shared"
+#~ msgid "Tensor home"
+#~ msgstr "Главная Tensor"
+
+#~ msgctxt "shared"
+#~ msgid "Tensor on GitHub"
+#~ msgstr "Tensor на GitHub"
+
+#~ msgctxt "shared"
+#~ msgid "Join Tensor on Discord"
+#~ msgstr "Присоединиться к Tensor в Discord"
+
+#~ msgctxt "shared"
+#~ msgid "Follow Tensor on X"
+#~ msgstr "Подписаться на Tensor в X"
+
+#~ msgctxt "shared"
+#~ msgid "Contributors"
+#~ msgstr "Участники"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Skip to content"
+#~ msgstr "Перейти к содержанию"
+
+#, python-brace-format
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "{ph0}Home{ph1} / Contributors"
+#~ msgstr "{ph0}Главная{ph1} / Участники"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Built together."
+#~ msgstr "Создаём вместе."
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Thank you to everyone who helps make Tensor better."
+#~ msgstr "Спасибо всем, кто помогает делать Tensor лучше."
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid ""
+#~ "Code, documentation, tests, translations and ideas — there are many ways to "
+#~ "contribute."
+#~ msgstr ""
+#~ "Код, документация, тесты, переводы и идеи — участвовать можно по-разному."
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "How to contribute"
+#~ msgstr "Как внести вклад"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Join the conversation →"
+#~ msgstr "Присоединиться к обсуждению →"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Contributors"
+#~ msgstr "Участники"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Find a contributor"
+#~ msgstr "Найти участника"
+
+#, python-brace-format
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "From {ph0}GitHub’s contributor list{ph1} · Updated {ph2}."
+#~ msgstr "По {ph0}списку участников на GitHub{ph1} · Обновлено: {ph2}."
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "No matching contributors. Try another username."
+#~ msgstr "Участники не найдены. Попробуйте другое имя пользователя."
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Contributors · Tensor"
+#~ msgstr "Участники · Tensor"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid ""
+#~ "Meet the people who contribute code, documentation, tests and ideas to "
+#~ "Tensor."
+#~ msgstr ""
+#~ "Познакомьтесь с теми, кто вносит вклад в код, документацию, тесты и идеи "
+#~ "Tensor."
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "GitHub username"
+#~ msgstr "Имя пользователя на GitHub"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Back to top"
+#~ msgstr "Наверх"
+
+#, python-brace-format
+#~ msgctxt "runtime"
+#~ msgid "Contributors: {count}"
+#~ msgstr "Участники: {count}"
+
+#~ msgctxt "shared"
+#~ msgid ""
+#~ "Tensor: Find out how software works. Reverse engineering with your coding "
+#~ "agent."
+#~ msgstr ""
+#~ "Tensor: Узнайте, как работает программное обеспечение. Обратное "
+#~ "проектирование с помощью вашего ИИ-помощника для программирования."
 
 #, python-brace-format
 #~ msgctxt "page:get-started/index.html"
@@ -18707,8 +18724,8 @@ msgstr ""
 #~ msgstr "Хотите копнуть глубже? {ph0}Читать блог →{ph1}"
 
 #~ msgctxt "page:blog/index.html"
-#~ msgid "By N0zoM1z0 · 13 October 2026 · Draft for review"
-#~ msgstr "Автор: N0zoM1z0 · 13 октября 2026 г. · Черновик для обсуждения"
+#~ msgid "By Tensor · 13 October 2026 · Draft for review"
+#~ msgstr "Автор: Tensor · 13 октября 2026 г. · Черновик для обсуждения"
 
 #~ msgctxt "page:index.html"
 #~ msgid "Setup guide"

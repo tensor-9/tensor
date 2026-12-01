@@ -205,8 +205,6 @@ The [Tensor website](https://tensor-9.github.io/tensor/) has worked examples and
 | `verification/managed-conformance-*.json` | Ignored managed conformance projections; `npm run evidence:generate`                                    |
 | `error-contract.schema.json`              | Tracked schema from contracts; `npm run docs:error-schema`                                              |
 | `user-visible-errors.csv`                 | Generated error code and category per domain and provider-owned error case; `npm run docs:error-schema` |
-| `releases/<version>.contributions.json`   | Durable release contribution record; follow the [release guide](development/releasing.md)               |
 
 Regenerate catalogs and Evidence projections from their canonical source.
-Release records preserve the exact commit messages and references for each release.
 Guides share authored images in `assets/`.

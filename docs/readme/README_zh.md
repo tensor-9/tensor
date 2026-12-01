@@ -220,8 +220,7 @@ Tensor 需要 Node.js 22.x（>=22.23.4）、24.x（>=24.22.1）或 26+ (>=26.12.
 
 沿声音调用追踪到根据位置计算声像的辅助函数，检查指令，将不完整的伪代码转为 C。重建结果通过了 3,205 个原始 x86 测试用例，并复现了编译后函数的全部 63 个字节。
 
-[阅读案例](https://tensor-9.github.io/tensor/zh-CN/showcase/dx-ball/) ·
-[重建项目仓库](https://github.com/N0zoM1z0/dx-ball)
+[阅读案例](https://tensor-9.github.io/tensor/zh-CN/showcase/dx-ball/)
 
 ### Notion：追踪 Electron 剪贴板桥
 
@@ -233,8 +232,7 @@ Tensor 需要 Node.js 22.x（>=22.23.4）、24.x（>=24.22.1）或 26+ (>=26.12.
 
 检查原始 PC-98 游戏的 16 位指令，恢复固定角度和瞄准角度的计算，并将重建的 C++ 与当年的编译器输出进行对比。
 
-[阅读案例](https://tensor-9.github.io/tensor/zh-CN/showcase/th04/) ·
-[重建项目仓库](https://github.com/N0zoM1z0/th04)
+[阅读案例](https://tensor-9.github.io/tensor/zh-CN/showcase/th04/)
 
 ### 用 Tensor 构建 RL 环境
 

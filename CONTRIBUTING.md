@@ -135,9 +135,8 @@ validation current as work changes. AI agents must leave human declarations to
 the human owner and must not attest to a human review on their behalf.
 
 Maintainers review the **Author readiness** declaration in the PR body. PRs
-authored by @tensor-9, @kaoru0822-kitauji, @N0zoM1z0, @gensokyo-dev, or
-@vincentkoc are exempt from the declaration. Their human ownership, review,
-and evidence responsibilities above still apply. Existing PRs can copy the
+authored by @tensor-9 are exempt from the declaration. Their human ownership,
+review, and evidence responsibilities above still apply. Existing PRs can copy the
 **Author readiness** section from the current template.
 
 When an open PR may overlap another open change or a recently landed fix, note
@@ -471,9 +470,9 @@ The Release workflow validates and tags that merge; both publishers build its
 exact SHA. Ordinary main pushes cannot publish packages. An optional manual
 `release/VERSION` checkpoint retains explicit preparation and publication.
 
-For grouped release notes with verified contributor thanks, use the repository's
-`tensor-changelog-update` skill in `.agents/skills/tensor-changelog-update/`. Its inventory,
-credit checks, and finalization process are described in the release guide.
+For grouped release notes with provenance links and no per-author credit, use the
+repository's `tensor-changelog-update` skill in `.agents/skills/tensor-changelog-update/`.
+Its inventory, record checks, and finalization process are described in the release guide.
 
 Keep new implementation commits on main for the next release. The workflow
 owns packaged-artifact verification, npm publication, the published CLI/MCP

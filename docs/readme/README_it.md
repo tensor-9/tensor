@@ -221,7 +221,7 @@ I formati nativi e il supporto host variano in base al provider. Vedi la [config
 
 Segui una chiamata sonora fino al suo helper posizione-to-pan, ispeziona le istruzioni e trasforma il pseudocodice incompleto in C. La ricostruzione supera 3.205 casi x86 originali e riproduce tutti i 63 byte di funzione compilati.
 
-[Leggi il case study](https://tensor-9.github.io/tensor/it/showcase/dx-ball/) · [Repository di ricostruzione](https://github.com/N0zoM1z0/dx-ball)
+[Leggi il case study](https://tensor-9.github.io/tensor/it/showcase/dx-ball/)
 
 ### Notion: traccia il clipboard bridge di Electron
 
@@ -233,7 +233,7 @@ Trova l'API clipboard del renderer, seguila attraverso preload e IPC fino al pro
 
 Ispeziona le istruzioni a 16 bit del gioco PC-98 originale, recupera i calcoli dell'angolo fisso e mirato e confronta il C++ ricostruito con l'output del compilatore storico.
 
-[Leggi il case study](https://tensor-9.github.io/tensor/it/showcase/th04/) · [Repository di ricostruzione](https://github.com/N0zoM1z0/th04)
+[Leggi il case study](https://tensor-9.github.io/tensor/it/showcase/th04/)
 
 ### Creare ambienti RL con Tensor
 

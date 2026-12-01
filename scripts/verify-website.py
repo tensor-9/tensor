@@ -213,7 +213,7 @@ def check_search_metadata(site, pages):
             errors.append(f"{label}: needs exactly one nonempty head description")
         expected_og = {
             "og:type": "website",
-            "og:site_name": "Tensor",
+            "og:site_name": "Tensor RE Tool",
             "og:title": title,
             "og:description": description,
             "og:url": url,

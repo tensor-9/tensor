@@ -641,7 +641,7 @@
     "CPU is payload-family wait-rusage delta and sampled RSS sums all descendant processes every20ms. Heavy commands are serial on two CPUs, with8GiB/420s family guards.",
     "All executed real APK/toolchain qualification is Linux. Windows/macOS APK behavior and the newly added GitHub workflow are not established by local tests; current-head CI/review must be checked separately."
   ],
-  "author_scope": "Builds on the existing contributor PR and commits. Follow-up account gensokyo-dev; no coauthor trailers added.",
+  "author_scope": "Continues earlier work in this repository's history. No coauthor trailers added.",
   "spec_sources": [
     "https://source.android.com/docs/security/features/apksigning/v2",
     "https://source.android.com/docs/security/features/apksigning/v3",

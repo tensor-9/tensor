@@ -2,7 +2,7 @@
 
 > A good website is like a good paper: easy to follow, clear and concise, with a clean, refined presentation.
 >
-> — N0zoM1z0
+> — Tensor
 
 The same standard applies in every language. A translation should help someone
 understand the example and try it. Clear, accurate wording matters more than a

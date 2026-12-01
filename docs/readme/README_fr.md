@@ -221,7 +221,7 @@ Les formats natifs et les hôtes pris en charge varient selon le fournisseur. Co
 
 Suivez un appel sonore jusqu'à la fonction qui convertit une position en panoramique, inspectez ses instructions et transformez un pseudo-code incomplet en C. La reconstruction réussit 3 205 cas issus du x86 d'origine et reproduit à l'identique les 63 octets de la fonction compilée.
 
-[Lire l'étude de cas](https://tensor-9.github.io/tensor/fr/showcase/dx-ball/) · [Dépôt de la reconstruction](https://github.com/N0zoM1z0/dx-ball)
+[Lire l'étude de cas](https://tensor-9.github.io/tensor/fr/showcase/dx-ball/)
 
 ### Notion : suivre le pont du presse-papiers d'Electron
 
@@ -233,7 +233,7 @@ Trouvez l'API de presse-papiers du renderer, suivez-la à travers le preload et 
 
 Inspectez les instructions 16 bits du jeu PC-98 d'origine, retrouvez les calculs d'angles fixes et visés, et comparez le C++ reconstruit avec la sortie du compilateur d'époque.
 
-[Lire l'étude de cas](https://tensor-9.github.io/tensor/fr/showcase/th04/) · [Dépôt de la reconstruction](https://github.com/N0zoM1z0/th04)
+[Lire l'étude de cas](https://tensor-9.github.io/tensor/fr/showcase/th04/)
 
 ### Créer des environnements RL avec Tensor
 

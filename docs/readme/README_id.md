@@ -232,7 +232,7 @@ Periksa [ketersediaan rilis](../getting-started/installation.md#released-package
 
 Ikuti pemanggilan suara hingga ke fungsi pembantu yang mengubah posisi menjadi nilai pan, periksa instruksinya, lalu ubah pseudocode yang belum lengkap menjadi C. Hasil rekonstruksi tersebut lolos pada 3.205 kasus x86 asli dan mereproduksi seluruh 63 byte fungsi hasil kompilasi.
 
-[Baca studi kasus](https://tensor-9.github.io/tensor/id/showcase/dx-ball/) · [Repositori rekonstruksi](https://github.com/N0zoM1z0/dx-ball)
+[Baca studi kasus](https://tensor-9.github.io/tensor/id/showcase/dx-ball/)
 
 ### Notion: menelusuri jembatan clipboard Electron
 
@@ -244,7 +244,7 @@ Temukan API clipboard pada renderer, telusuri jalurnya melalui preload dan IPC h
 
 Periksa instruksi 16-bit dari gim PC-98 asli, pulihkan perhitungan sudut tetap dan sudut yang diarahkan, lalu bandingkan C++ hasil rekonstruksi dengan keluaran historis kompiler.
 
-[Baca studi kasus](https://tensor-9.github.io/tensor/id/showcase/th04/) · [Repositori rekonstruksi](https://github.com/N0zoM1z0/th04)
+[Baca studi kasus](https://tensor-9.github.io/tensor/id/showcase/th04/)
 
 ### Bangun lingkungan RL dengan Tensor
 

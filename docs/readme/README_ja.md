@@ -224,8 +224,7 @@ Tensor には Node.js 22.x（>=22.23.4）、24.x（>=24.22.1）、または 26+ 
 
 音声の呼び出しから位置をパンに変換する補助関数をたどり、命令を調べ、不完全な疑似コードを C に書き直します。再構築した実装は、元の x86 に対する 3,205 ケースの検証を通過し、コンパイル後の関数の全 63 バイトを再現しています。
 
-[事例を読む](https://tensor-9.github.io/tensor/ja/showcase/dx-ball/) ·
-[再構築リポジトリ](https://github.com/N0zoM1z0/dx-ball)
+[事例を読む](https://tensor-9.github.io/tensor/ja/showcase/dx-ball/)
 
 ### Notion：Electron のクリップボードブリッジを追跡する
 
@@ -237,8 +236,7 @@ Tensor には Node.js 22.x（>=22.23.4）、24.x（>=24.22.1）、または 26+ 
 
 元の PC-98 ゲームの 16 ビット命令を調べ、固定角度と自機を狙う角度の計算を復元し、再構築した C++ を当時のコンパイラーの出力と比較します。
 
-[事例を読む](https://tensor-9.github.io/tensor/ja/showcase/th04/) ·
-[再構築リポジトリ](https://github.com/N0zoM1z0/th04)
+[事例を読む](https://tensor-9.github.io/tensor/ja/showcase/th04/)
 
 ### Tensor で RL 環境を構築する
 

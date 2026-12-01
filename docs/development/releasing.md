@@ -214,29 +214,27 @@ refresh the versioned patch and run the release proposal and workflow boundary
 tests. Version mismatch or a patch that neither applies cleanly nor matches an
 already-applied patch fails closed.
 
-## Contributor-aware release notes
+## Release notes
 
 Use [the tensor-changelog-update skill](https://github.com/tensor-9/tensor/blob/main/.agents/skills/tensor-changelog-update/SKILL.md)
-to turn the bot draft into grouped Highlights, Changes, and Fixes with inline
-`Thanks @...` credit. `npm run release:notes -- inventory` collects the full
-selected Git range and paginated GitHub PR/author/closing-issue metadata;
-`record --summary` produces a compact provenance link for public notes, while
-`record` produces the full record for review. Credit a contribution once even
-when it appears in highlights, details and migrations; omit maintainer
-`@tensor-9` self-thanks. Keep complete authorship metadata in the inventory
-instead of duplicating a credit ledger in the release body. `check` validates credits
-and optional PR-body equality, and `render` writes the verified release section.
-Run a subcommand without its required options to see its usage. GitHub reads
-require an authenticated `gh`; record/check/render work offline from the saved
-inventory and complete local Git history.
+to turn the bot draft into grouped Highlights, Changes, and Fixes.
+`npm run release:notes -- inventory` collects the full selected Git range and
+paginated GitHub PR metadata; `record --summary` produces a compact provenance
+link for public notes, while `record` produces the full record for review.
+Tensor's notes carry provenance links only: they do not credit individual
+authors, and the checker rejects per-handle credit. `check` validates the
+record and optional PR-body equality, and `render` writes the verified release
+section. Run a subcommand without its required options to see its usage. GitHub
+reads require an authenticated `gh`; record/check/render work offline from the
+saved inventory and complete local Git history.
 
 Save a finalized inventory on the release branch at
-`docs/releases/VERSION.contributions.json`. Review unknown identities and
-reverted/backported work explicitly; GitHub metadata does not establish the
-quality of a user-facing claim. Preserve the existing breaking-change section
-and checkpoint checks. The contribution inventory is a reviewed snapshot, not
-a signed attestation; the offline checker verifies local range coverage and
-credit consistency, not GitHub's authorship independently.
+`docs/releases/VERSION.contributions.json`. Review reverted or backported work
+explicitly; GitHub metadata does not establish the quality of a user-facing
+claim. Preserve the existing breaking-change section and checkpoint checks. The
+inventory is a reviewed snapshot, not a signed attestation; the offline checker
+verifies local range coverage and record consistency, not GitHub's authorship
+independently.
 
 Before editing the live PR, add `tensor:release-notes-finalized` to prevent ordinary
 main-push proposals from overwriting the editorial notes. Wait for any already
@@ -255,7 +253,7 @@ to verify that publication will extract the reviewed notes.
 Before creating a release, the workflow
 checks an inventory when present, requires its target to equal the reviewed
 merge's first parent, and compares the freshly fetched PR body to the changelog.
-It rejects changes outside the release metadata paths and stale credit records
+It rejects changes outside the release metadata paths and stale records
 before any tag or publication. Review the diffs within allowed metadata paths
 as well, especially package dependencies and scripts. Existing candidates without inventories retain their current
 checks. Merging still starts publication; a notes edit does not authorize a
@@ -263,7 +261,7 @@ merge or release by itself.
 
 The checker supports inline Release Please PR bodies up to GitHub's 65,536
 character limit, including the surrounding header/footer. Overflow-link PR
-bodies need a separate integration and fail explicitly; credits are never
+bodies need a separate integration and fail explicitly; notes are never
 silently truncated.
 
 ## 1. Select a source for a manual checkpoint

@@ -1,11 +1,11 @@
 ---
 name: tensor-changelog-update
-description: Prepare or rewrite Tensor release changelogs and GitHub release notes from pinned Git history, with verified contributor thanks and Release Please synchronization.
+description: Prepare or rewrite Tensor release changelogs and GitHub release notes from pinned Git history, with provenance links and Release Please synchronization.
 ---
 
 # Tensor changelog update
 
-Use this for release-note preparation and contributor attribution. Read
+Use this for release-note preparation and release provenance. Read
 [docs/development/releasing.md](../../../docs/development/releasing.md) from the repository root for
 publication authority and the existing checkpoint checks. This skill prepares
 notes; it does not authorize merging, tagging, or publishing.
@@ -36,16 +36,14 @@ connections are paginated. Network errors stop generation; rerun into a new
 output file after recovery. Existing output files are never overwritten.
 
 Unresolved commit identities are retained as names/emails with `user: null`;
-never guess a handle or thank the merger as a substitute. The report preserves
-unknowns. This is a reviewed metadata snapshot, not independent proof that a
-human authored a patch. For unattributed identities, unusual merge strategies,
-backports, reversions, or references that GitHub did not associate, inspect
-the source PRs and diffs and report the limitation. The current collector uses
-confirmed PR-closing relationships for issue-reporter credit; unrelated issue
-mentions are not automatically credited. Do not claim that merely inventoried
-work still ships after a revert.
+never guess a handle as a substitute. The report preserves unknowns. This is a
+reviewed metadata snapshot, not independent proof that a human authored a
+patch. For unattributed identities, unusual merge strategies, backports,
+reversions, or references that GitHub did not associate, inspect the source PRs
+and diffs and report the limitation. Do not claim that merely inventoried work
+still ships after a revert.
 
-## Write for users and retain credit
+## Write for users
 
 Rewrite only the newest `## [VERSION]` section in `CHANGELOG.md`, preserving its
 version/date/link heading. Use single-line Markdown list items under:
@@ -62,28 +60,20 @@ repeating their full descriptions in Changes. Internal cleanup, tests, CI, and
 routine documentation generally belong only in the provenance file. Read ambiguous PRs/diffs before making
 claims. Distinguish simulated-provider checks from real-provider verification.
 
-Credit each represented contribution once in the public notes with its link
-and `Thanks @...` for its verified human author, known co-authors, and confirmed
-closing-issue reporters. Grouping preserves all those credits in one line.
-When Highlights, detailed entries or migrations reference the same work,
-put its thanks in one of those entries, not all of them. Include issue links.
-Direct-commit bullets carry the commit link and known human credit.
-Exclude GitHub bots and known agent accounts. Tensor's observed Anthropic, Cursor,
-Codex, and Copilot co-author trailers resolve to `@claude`, `@cursoragent`,
-`@codex`, and `@Copilot` with GitHub type `User`; the credit policy excludes
-them while retaining their metadata.
-At the Tensor maintainer's request, omit `@tensor-9` self-thanks while preserving
-authorship in the inventory. Other human contributors remain eligible.
-Use explicit GitHub links for cross-repository references to avoid ambiguous
-`#NNN` numbers. Unknown handles stay unknown; they are not fabricated credit.
+Tensor's notes carry provenance links only. Add the PR, issue or commit link
+for each represented contribution once; do not add `Thanks @...` or any other
+per-author credit. The checker rejects per-handle credit, so author identities
+stay in the reviewed inventory instead of the public notes. Use explicit GitHub
+links for cross-repository references to avoid ambiguous `#NNN` numbers.
 
 Append the generated `record --summary` provenance link verbatim at the end
 of this release. The linked inventory accounts for every discovered in-range
 PR and direct contribution, including internal work omitted from the prose.
-Do not paste the full `record` output into public notes: it duplicates thanks
-and obscures the user-facing changes. Full records remain available for review.
-Do not hand-edit generated credits to make validation pass. Refresh the inventory
-when product history changes; a prose-only correction can reuse the snapshot.
+Do not paste the full `record` output into public notes: it duplicates the
+provenance links and obscures the user-facing changes. Full records remain
+available for review. Do not hand-edit generated records to make validation
+pass. Refresh the inventory when product history changes; a prose-only
+correction can reuse the snapshot.
 
 ## Finalize with Release Please
 
@@ -111,7 +101,7 @@ Local preparation and validation can proceed independently.
 
    The checker supports inline PR bodies, including their surrounding metadata,
    up to GitHub's 65,536-character limit. It fails on larger notes rather than
-   truncating credit; Release Please's overflow-link bodies are not integrated.
+   truncating notes; Release Please's overflow-link bodies are not integrated.
 
 4. Update the release PR body with the rendered section while preserving its
    Release Please header/footer and component/version structure. Use a body

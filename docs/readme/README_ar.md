@@ -222,8 +222,7 @@ npx tensor-agents@latest setup
 
 تتبّع استدعاء صوت إلى الدالة المساعدة التي تحوّل الموضع إلى توزيع بين القناتين، وافحص التعليمات، وحوّل الشيفرة شبه البرمجية غير المكتملة إلى C. تجتاز إعادة البناء 3,205 حالات اختبار على x86 الأصلي، وتعيد إنتاج جميع بايتات الدالة المترجمة البالغ عددها 63 بايتًا.
 
-[اقرأ دراسة الحالة](https://tensor-9.github.io/tensor/ar/showcase/dx-ball/) ·
-[مستودع إعادة البناء](https://github.com/N0zoM1z0/dx-ball)
+[اقرأ دراسة الحالة](https://tensor-9.github.io/tensor/ar/showcase/dx-ball/)
 
 ### Notion: تتبّع جسر الحافظة في Electron
 
@@ -235,8 +234,7 @@ npx tensor-agents@latest setup
 
 افحص تعليمات اللعبة الأصلية على PC-98 ذات 16 بت، واستعد حساب الزوايا الثابتة والموجّهة نحو الهدف، وقارن شيفرة C++ المعاد بناؤها بمخرجات المترجم المستخدم آنذاك.
 
-[اقرأ دراسة الحالة](https://tensor-9.github.io/tensor/ar/showcase/th04/) ·
-[مستودع إعادة البناء](https://github.com/N0zoM1z0/th04)
+[اقرأ دراسة الحالة](https://tensor-9.github.io/tensor/ar/showcase/th04/)
 
 ### إنشاء بيئات التعلم المعزز باستخدام Tensor
 

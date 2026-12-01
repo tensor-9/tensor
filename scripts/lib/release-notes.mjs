@@ -104,42 +104,6 @@ export async function readReleaseHistory(run, base, target) {
   return { base: baseSha, target: targetSha, commits };
 }
 
-// GitHub maps these coding-agent trailers to ordinary User actors.
-// Keep those source identities in the inventory while excluding automation credit.
-const AGENT_ACCOUNTS = new Set(["claude", "cursoragent", "codex", "copilot"]);
-// Tensor's maintainer requested external-contributor thanks without self-credit.
-const MAINTAINER_ACCOUNTS = new Set(["tensor-9"]);
-const human = (value) =>
-  value?.__typename === "User" &&
-  !value.login.endsWith("[bot]") &&
-  !AGENT_ACCOUNTS.has(value.login.toLowerCase()) &&
-  !MAINTAINER_ACCOUNTS.has(value.login.toLowerCase())
-    ? value.login
-    : undefined;
-const unique = (values) =>
-  [...new Set(values.filter(Boolean))].sort((a, b) =>
-    a.toLowerCase().localeCompare(b.toLowerCase()),
-  );
-
-function prCredits(inventory, pr) {
-  return unique([
-    human(pr.author),
-    ...pr.issues.map((item) => human(item.author)),
-    ...inventory.commits
-      .filter(
-        (item) =>
-          item.parents.length === 1 && item.pullRequests.includes(pr.number),
-      )
-      .flatMap((item) => item.authors.map((identity) => human(identity.user))),
-  ]);
-}
-
-function thanks(handles) {
-  return handles.length
-    ? ` Thanks ${handles.map((handle) => `@${handle}`).join(", ")}.`
-    : "";
-}
-
 export function contributionRecord(raw) {
   const inventory = releaseInventorySchema.parse(raw);
   const lines = [
@@ -156,7 +120,7 @@ export function contributionRecord(raw) {
       )
       .join(", ");
     lines.push(
-      `- **PR [#${pr.number}](${pr.url})**${issues ? ` Related ${issues}.` : ""}${thanks(prCredits(inventory, pr))}`,
+      `- **PR [#${pr.number}](${pr.url})**${issues ? ` Related ${issues}.` : ""}`,
     );
   }
   const direct = inventory.commits.filter(
@@ -166,7 +130,7 @@ export function contributionRecord(raw) {
     lines.push("", "#### Direct contributions", "");
     for (const item of direct)
       lines.push(
-        `- [${item.sha.slice(0, 7)}](https://github.com/${inventory.repository}/commit/${item.sha})${thanks(unique(item.authors.map((identity) => human(identity.user))))}`,
+        `- [${item.sha.slice(0, 7)}](https://github.com/${inventory.repository}/commit/${item.sha})`,
       );
   }
   return `${lines.join("\n")}\n`;
@@ -220,48 +184,6 @@ function bulletCredits(parts, repository) {
   return { references, links, prose, thanked };
 }
 
-function requiredCredits(inventory, { references, links, prose }) {
-  const required = [];
-  for (const pr of inventory.pullRequests.filter((item) =>
-    references.has(item.number),
-  )) {
-    for (const handle of prCredits(inventory, pr))
-      required.push({ handle, context: `PR #${pr.number}` });
-  }
-  for (const issue of inventory.pullRequests.flatMap((item) => item.issues)) {
-    const mentioned =
-      (issue.repository.nameWithOwner.toLowerCase() ===
-        inventory.repository.toLowerCase() &&
-        references.has(issue.number)) ||
-      links.includes(issue.url);
-    const handle = human(issue.author);
-    if (mentioned && handle)
-      required.push({
-        handle,
-        context: `issue ${issue.repository.nameWithOwner}#${issue.number}`,
-      });
-  }
-  for (const match of [prose, ...links]
-    .join(" ")
-    .matchAll(
-      /https:\/\/github\.com\/([^/]+\/[^/]+)\/commit\/([a-f0-9]{7,40})\b/gu,
-    )) {
-    if (match[1].toLowerCase() !== inventory.repository.toLowerCase()) continue;
-    const matches = inventory.commits.filter((item) =>
-      item.sha.startsWith(match[2]),
-    );
-    if (matches.length !== 1)
-      throw new Error(`Unknown or ambiguous release commit ${match[2]}`);
-    if (matches[0].parents.length > 1) continue;
-    for (const identity of matches[0].authors) {
-      const handle = human(identity.user);
-      if (handle)
-        required.push({ handle, context: `commit ${matches[0].sha}` });
-    }
-  }
-  return required;
-}
-
 function verifyEditorialCredits(inventory, bullets) {
   const known = new Set(inventory.pullRequests.map((pr) => pr.number));
   const issues = new Set(
@@ -275,39 +197,16 @@ function verifyEditorialCredits(inventory, bullets) {
         .map((item) => item.number),
     ),
   );
-  const eligible = new Set(
-    unique([
-      ...inventory.pullRequests.flatMap((pr) => prCredits(inventory, pr)),
-      ...inventory.commits.flatMap((item) =>
-        item.authors.map((identity) => human(identity.user)),
-      ),
-    ]).map((handle) => handle.toLowerCase()),
-  );
   const errors = [];
-  const requiredByContext = new Map();
-  const thankedByContext = new Map();
   for (const parts of bullets) {
-    const bullet = bulletCredits(parts, inventory.repository);
-    const { references, thanked } = bullet;
+    const { references, thanked } = bulletCredits(parts, inventory.repository);
     for (const number of references)
       if (!known.has(number) && !issues.has(number))
         errors.push(`Unknown release reference #${number}`);
-    for (const { handle, context } of requiredCredits(inventory, bullet)) {
-      const required = requiredByContext.get(context) ?? new Set();
-      required.add(handle);
-      requiredByContext.set(context, required);
-      const credited = thankedByContext.get(context) ?? new Set();
-      for (const login of thanked) credited.add(login);
-      thankedByContext.set(context, credited);
-    }
+    // Provenance links only: per-handle credit is never published.
     for (const handle of thanked)
-      if (!eligible.has(handle))
-        errors.push(`Unverified human credit @${handle}`);
+      errors.push(`Unverified human credit @${handle}`);
   }
-  for (const [context, required] of requiredByContext)
-    for (const handle of required)
-      if (!thankedByContext.get(context)?.has(handle.toLowerCase()))
-        errors.push(`Missing Thanks @${handle} for ${context}`);
   return errors;
 }
 

@@ -224,7 +224,7 @@ Os formatos nativos e os sistemas anfitriões compatíveis variam por provedor. 
 
 Siga uma chamada de áudio até a função auxiliar que converte posição em panorâmica, inspecione as instruções e transforme pseudocódigo incompleto em C. A reconstrução passa em 3.205 casos com o x86 original e reproduz todos os 63 bytes da função compilada.
 
-[Leia o estudo de caso](https://tensor-9.github.io/tensor/pt-BR/showcase/dx-ball/) · [Repositório da reconstrução](https://github.com/N0zoM1z0/dx-ball)
+[Leia o estudo de caso](https://tensor-9.github.io/tensor/pt-BR/showcase/dx-ball/)
 
 ### Notion: rastrear a ponte da átensor de transferência do Electron
 
@@ -236,7 +236,7 @@ Encontre a API da átensor de transferência do renderizador, siga-a por preload
 
 Inspecione as instruções de 16 bits do jogo original para PC-98, recupere os cálculos de ângulos fixos e direcionados e compare o C++ reconstruído com a saída do compilador da época.
 
-[Leia o estudo de caso](https://tensor-9.github.io/tensor/pt-BR/showcase/th04/) · [Repositório da reconstrução](https://github.com/N0zoM1z0/th04)
+[Leia o estudo de caso](https://tensor-9.github.io/tensor/pt-BR/showcase/th04/)
 
 ### Criar ambientes de RL com o Tensor
 

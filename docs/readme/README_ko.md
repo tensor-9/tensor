@@ -222,8 +222,7 @@ Tensor에는 Node.js 22.x(>=22.23.4), 24.x(>=24.22.1) 또는 26+ (>=26.12.1)와 
 
 사운드 호출에서 위치를 패닝 값으로 변환하는 보조 함수까지 추적하고, 명령을 검사하여 불완전한 의사 코드를 C로 옮깁니다. 재구현한 코드는 원본 x86에 대한 3,205개 테스트 케이스를 통과했으며, 컴파일된 함수의 63바이트 전체를 재현합니다.
 
-[사례 읽기](https://tensor-9.github.io/tensor/ko/showcase/dx-ball/) ·
-[재구현 저장소](https://github.com/N0zoM1z0/dx-ball)
+[사례 읽기](https://tensor-9.github.io/tensor/ko/showcase/dx-ball/)
 
 ### Notion: Electron 클립보드 브리지 추적
 
@@ -235,8 +234,7 @@ Tensor에는 Node.js 22.x(>=22.23.4), 24.x(>=24.22.1) 또는 26+ (>=26.12.1)와 
 
 원본 PC-98 게임의 16비트 명령을 검사하고 고정 각도와 조준 각도의 계산을 복원합니다. 재구현한 C++를 당시 컴파일러의 출력과 비교합니다.
 
-[사례 읽기](https://tensor-9.github.io/tensor/ko/showcase/th04/) ·
-[재구현 저장소](https://github.com/N0zoM1z0/th04)
+[사례 읽기](https://tensor-9.github.io/tensor/ko/showcase/th04/)
 
 ### Tensor로 RL 환경 만들기
 

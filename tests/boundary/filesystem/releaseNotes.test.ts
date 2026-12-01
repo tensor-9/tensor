@@ -285,8 +285,7 @@ async function fixture() {
     manifest,
   ]);
   const { stdout: record } = await invoke(["record", "--manifest", manifest]);
-  const bullet =
-    "- Added the capability (#101; fixes #51, #52). Thanks @alice, @bob, @reporter, @second-reporter.";
+  const bullet = "- Added the capability (#101; fixes #51, #52).";
   const notes = `## [6.4.0]\n\n### Highlights\n\n${bullet}\n\n### Changes\n\n### Fixes\n\n${record}`;
   await writeFile(join(directory, "CHANGELOG.md"), notes);
   return { directory, base, target, manifest, invoke, notes, record, bullet };
@@ -316,13 +315,8 @@ it("inventories side branches and paginated credits, then checks and renders syn
     expect.arrayContaining(["claude", "cursoragent", "codex", "Copilot"]),
   );
   expect(inventory.pullRequests.map((pr) => pr.number)).toEqual([101]);
-  expect(f.record).toContain(
-    "Thanks @alice, @bob, @reporter, @second-reporter.",
-  );
-  expect(f.record).toContain("Thanks @dana.");
-  expect(f.record).not.toMatch(
-    /@(?:merger|automation|platformbot|claude|cursoragent|codex|Copilot|tensor-9)/u,
-  );
+  expect(f.record).not.toContain("Thanks");
+  expect(f.record).not.toMatch(/@[A-Za-z0-9-]+/u);
   const body = join(f.directory, "body.md");
   await writeFile(body, releaseBody(f.notes));
   const report = await f.invoke([
@@ -392,32 +386,13 @@ it("inventories side branches and paginated credits, then checks and renders syn
   ).rejects.toMatchObject({ stderr: expect.stringContaining("EEXIST") });
 });
 
-it("rejects lost grouped credits, fabricated references, bots, and stale PR bodies", async () => {
+it("rejects fabricated references, per-author credit, and stale PR bodies", async () => {
   const f = await fixture();
-  const directLink =
-    /\[[a-f0-9]{7}\]\(https:\/\/github\.com\/fixture\/tensor\/commit\/[a-f0-9]+\)/u.exec(
-      f.record,
-    )?.[0];
-  if (!directLink)
-    throw new Error("Fixture is missing its direct contribution");
   for (const [replacement, error] of [
-    [f.bullet.replace(", @bob", ""), "Missing Thanks @bob"],
-    [
-      f.bullet.replace(", @bob", "") + "\n- Thanks @bob for other work.",
-      "Missing Thanks @bob",
-    ],
     [f.bullet + " (#999)", "Unknown release reference #999"],
     [f.bullet + "a".repeat(65_536), "inline PR body limit"],
     [f.bullet + "汉".repeat(43_000), "GitHub's body budget"],
-    [
-      f.bullet + `\n- Fixed direct behavior (${directLink}).`,
-      "Missing Thanks @dana",
-    ],
-    [
-      f.bullet + " Thanks @automation[bot].",
-      "Unverified human credit @automation[bot]",
-    ],
-    [f.bullet + " Thanks @Copilot.", "Unverified human credit @copilot"],
+    [f.bullet + " Thanks @alice.", "Unverified human credit @alice"],
   ]) {
     await writeFile(
       join(f.directory, "CHANGELOG.md"),
@@ -830,28 +805,6 @@ it.each([
     });
   },
 );
-
-it("verifies complete bullets without counting inline code as credit or references", async () => {
-  const f = await fixture();
-  const changelog = join(f.directory, "CHANGELOG.md");
-  const example = "`literal #999\n  and @unverified`";
-  const bullet = f.bullet
-    .replace(
-      "#101",
-      "[the implementation](https://github.com/fixture/tensor/pull/101)",
-    )
-    .replace("Thanks", `Example ${example}.\n  Thanks`);
-  const notes = f.notes.replace(f.bullet, bullet);
-  await writeFile(changelog, notes);
-  await f.invoke(["check", "--manifest", f.manifest]);
-
-  await writeFile(changelog, notes.replace(", @bob", ", `@bob`"));
-  await expect(
-    f.invoke(["check", "--manifest", f.manifest]),
-  ).rejects.toMatchObject({
-    stderr: expect.stringContaining("Missing Thanks @bob for PR #101"),
-  });
-});
 
 it("requires editorial headings in release prose outside code fences", async () => {
   const f = await fixture();

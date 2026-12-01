@@ -60,31 +60,30 @@ msgstr "Baca artikelnya"
 
 #: website/public/blog/index.html:235
 msgctxt "page:blog/index.html"
-msgid "By N0zoM1z0 · 10 October 2026"
-msgstr "Oleh N0zoM1z0 · 10 Oktober 2026"
+msgid "By Tensor · 10 October 2026"
+msgstr "Oleh Tensor · 10 Oktober 2026"
 
 #. {ph0}: <span aria-hidden="true">
 #. {ph1}: </span>
-#: website/public/blog/index.html:256
-#: website/public/blog/reverse-engineering-models/index.html:895
-#: website/public/blog/touhou-reconstruction/index.html:1092
-#: website/public/contributors/index.html:1143
-#: website/public/examples/dino-lab/index.html:487
-#: website/public/faq/index.html:588
-#: website/public/first-investigation/index.html:549
-#: website/public/get-started/index.html:1866
-#: website/public/guides/browser/index.html:519
-#: website/public/guides/index.html:315
-#: website/public/guides/javascript/index.html:525
-#: website/public/guides/native/index.html:525
-#: website/public/guides/rl-environments/index.html:512
-#: website/public/index.html:1320 website/public/prompts/index.html:1542
-#: website/public/showcase/aegis/index.html:827
-#: website/public/showcase/ctf/index.html:789
-#: website/public/showcase/dx-ball/index.html:804
-#: website/public/showcase/index.html:350
-#: website/public/showcase/notion/index.html:643
-#: website/public/showcase/th04/index.html:814
+#: website/public/blog/index.html:255
+#: website/public/blog/reverse-engineering-models/index.html:894
+#: website/public/blog/touhou-reconstruction/index.html:1091
+#: website/public/examples/dino-lab/index.html:486
+#: website/public/faq/index.html:587
+#: website/public/first-investigation/index.html:548
+#: website/public/get-started/index.html:1865
+#: website/public/guides/browser/index.html:518
+#: website/public/guides/index.html:314
+#: website/public/guides/javascript/index.html:524
+#: website/public/guides/native/index.html:524
+#: website/public/guides/rl-environments/index.html:511
+#: website/public/index.html:1319 website/public/prompts/index.html:1541
+#: website/public/showcase/aegis/index.html:826
+#: website/public/showcase/ctf/index.html:788
+#: website/public/showcase/dx-ball/index.html:803
+#: website/public/showcase/index.html:349
+#: website/public/showcase/notion/index.html:642
+#: website/public/showcase/th04/index.html:813
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}↑{ph1} Top"
@@ -104,34 +103,9 @@ msgstr ""
 "Pemikiran tentang rekayasa balik, berdasarkan pengalaman praktis dengan agen"
 " Tensor dan AI."
 
-#: website/public/blog/index.html:118
-#: website/public/blog/reverse-engineering-models/index.html:118
-#: website/public/blog/touhou-reconstruction/index.html:118
-#: website/public/contributors/index.html:119
-#: website/public/examples/dino-lab/index.html:119
-#: website/public/faq/index.html:118
-#: website/public/first-investigation/index.html:118
-#: website/public/get-started/index.html:118
-#: website/public/guides/browser/index.html:118
-#: website/public/guides/index.html:118
-#: website/public/guides/javascript/index.html:118
-#: website/public/guides/native/index.html:118
-#: website/public/guides/rl-environments/index.html:118
-#: website/public/index.html:120 website/public/prompts/index.html:118
-#: website/public/showcase/aegis/index.html:119
-#: website/public/showcase/ctf/index.html:118
-#: website/public/showcase/dx-ball/index.html:118
-#: website/public/showcase/index.html:118
-#: website/public/showcase/notion/index.html:118
-#: website/public/showcase/th04/index.html:118
-msgctxt "shared"
-msgid "Tensor home"
-msgstr "Beranda Tensor"
-
 #: website/public/blog/index.html:122
 #: website/public/blog/reverse-engineering-models/index.html:122
 #: website/public/blog/touhou-reconstruction/index.html:122
-#: website/public/contributors/index.html:123
 #: website/public/examples/dino-lab/index.html:123
 #: website/public/faq/index.html:122
 #: website/public/first-investigation/index.html:122
@@ -152,79 +126,7 @@ msgctxt "shared"
 msgid "Main navigation"
 msgstr "Navigasi utama"
 
-#: website/public/blog/index.html:140
-#: website/public/blog/reverse-engineering-models/index.html:140
-#: website/public/blog/touhou-reconstruction/index.html:140
-#: website/public/contributors/index.html:141
-#: website/public/examples/dino-lab/index.html:141
-#: website/public/faq/index.html:140
-#: website/public/first-investigation/index.html:140
-#: website/public/get-started/index.html:140
-#: website/public/guides/browser/index.html:140
-#: website/public/guides/index.html:140
-#: website/public/guides/javascript/index.html:140
-#: website/public/guides/native/index.html:140
-#: website/public/guides/rl-environments/index.html:140
-#: website/public/index.html:142 website/public/prompts/index.html:140
-#: website/public/showcase/aegis/index.html:141
-#: website/public/showcase/ctf/index.html:140
-#: website/public/showcase/dx-ball/index.html:140
-#: website/public/showcase/index.html:140
-#: website/public/showcase/notion/index.html:140
-#: website/public/showcase/th04/index.html:140
-msgctxt "shared"
-msgid "Tensor on GitHub"
-msgstr "Tensor di GitHub"
-
-#: website/public/blog/index.html:160
-#: website/public/blog/reverse-engineering-models/index.html:160
-#: website/public/blog/touhou-reconstruction/index.html:160
-#: website/public/contributors/index.html:161
-#: website/public/examples/dino-lab/index.html:161
-#: website/public/faq/index.html:160
-#: website/public/first-investigation/index.html:160
-#: website/public/get-started/index.html:160
-#: website/public/guides/browser/index.html:160
-#: website/public/guides/index.html:160
-#: website/public/guides/javascript/index.html:160
-#: website/public/guides/native/index.html:160
-#: website/public/guides/rl-environments/index.html:160
-#: website/public/index.html:162 website/public/prompts/index.html:160
-#: website/public/showcase/aegis/index.html:161
-#: website/public/showcase/ctf/index.html:160
-#: website/public/showcase/dx-ball/index.html:160
-#: website/public/showcase/index.html:160
-#: website/public/showcase/notion/index.html:160
-#: website/public/showcase/th04/index.html:160
-msgctxt "shared"
-msgid "Join Tensor on Discord"
-msgstr "Gabung Tensor di Discord"
-
-#: website/public/blog/index.html:179
-#: website/public/blog/reverse-engineering-models/index.html:179
-#: website/public/blog/touhou-reconstruction/index.html:179
-#: website/public/contributors/index.html:180
-#: website/public/examples/dino-lab/index.html:180
-#: website/public/faq/index.html:179
-#: website/public/first-investigation/index.html:179
-#: website/public/get-started/index.html:179
-#: website/public/guides/browser/index.html:179
-#: website/public/guides/index.html:179
-#: website/public/guides/javascript/index.html:179
-#: website/public/guides/native/index.html:179
-#: website/public/guides/rl-environments/index.html:179
-#: website/public/index.html:181 website/public/prompts/index.html:179
-#: website/public/showcase/aegis/index.html:180
-#: website/public/showcase/ctf/index.html:179
-#: website/public/showcase/dx-ball/index.html:179
-#: website/public/showcase/index.html:179
-#: website/public/showcase/notion/index.html:179
-#: website/public/showcase/th04/index.html:179
-msgctxt "shared"
-msgid "Follow Tensor on X"
-msgstr "Ikuti Tensor di X"
-
-#: website/public/blog/index.html:256
+#: website/public/blog/index.html:255
 msgctxt "page:blog/index.html"
 msgid "Back to top"
 msgstr "Kembali ke atas"
@@ -256,8 +158,8 @@ msgstr "Revolusi industri dalam rekayasa terbalik."
 
 #: website/public/blog/touhou-reconstruction/index.html:210
 msgctxt "page:blog/touhou-reconstruction/index.html"
-msgid "By N0zoM1z0 · 10 October 2026"
-msgstr "Oleh N0zoM1z0 · 10 Oktober 2026"
+msgid "By Tensor · 10 October 2026"
+msgstr "Oleh Tensor · 10 Oktober 2026"
 
 #: website/public/blog/touhou-reconstruction/index.html:212
 msgctxt "page:blog/touhou-reconstruction/index.html"
@@ -1836,12 +1738,12 @@ msgstr "Revolusi Industri Rekayasa Balik — Tensor"
 #: website/public/blog/touhou-reconstruction/index.html:7
 msgctxt "page:blog/touhou-reconstruction/index.html"
 msgid ""
-"N0zoM1z0 reflects on manual reverse engineering, Touhou reconstruction with "
-"AI agents, and how knowledge compounds across TH08, TH095 and PC-98 TH04."
+"Tensor reflects on manual reverse engineering, Touhou reconstruction with AI"
+" agents, and how knowledge compounds across TH08, TH095 and PC-98 TH04."
 msgstr ""
-"N0zoM1z0 merefleksikan rekayasa balik manual, rekonstruksi Touhou dengan "
-"agen AI, dan bagaimana pengetahuan menyatu di seluruh TH08, TH095, dan PC-98"
-" TH04 ."
+"Tensor merefleksikan rekayasa balik manual, rekonstruksi Touhou dengan agen "
+"AI, dan bagaimana pengetahuan menyatu di seluruh TH08, TH095, dan PC-98 TH04"
+" ."
 
 #: website/public/blog/touhou-reconstruction/index.html:360
 msgctxt "page:blog/touhou-reconstruction/index.html"
@@ -1858,7 +1760,7 @@ msgctxt "page:blog/touhou-reconstruction/index.html"
 msgid "Touhou reconstruction essay"
 msgstr "Esai rekonstruksi Touhou"
 
-#: website/public/blog/touhou-reconstruction/index.html:1092
+#: website/public/blog/touhou-reconstruction/index.html:1091
 msgctxt "page:blog/touhou-reconstruction/index.html"
 msgid "Back to top"
 msgstr "Kembali ke atas"
@@ -2256,7 +2158,7 @@ msgctxt "page:examples/dino-lab/index.html"
 msgid "Copy dinosaur analysis prompt"
 msgstr "Salin prompt analisis dinosaurus"
 
-#: website/public/examples/dino-lab/index.html:487
+#: website/public/examples/dino-lab/index.html:486
 msgctxt "page:examples/dino-lab/index.html"
 msgid "Back to top"
 msgstr "Kembali ke atas"
@@ -2876,7 +2778,7 @@ msgctxt "page:faq/index.html"
 msgid "Copy scoped setup command"
 msgstr "Salin perintah pengaturan cakupan"
 
-#: website/public/faq/index.html:588
+#: website/public/faq/index.html:587
 msgctxt "page:faq/index.html"
 msgid "Back to top"
 msgstr "Kembali ke atas"
@@ -3252,7 +3154,7 @@ msgctxt "page:first-investigation/index.html"
 msgid "Copy formatter check command"
 msgstr "Salin perintah pemeriksaan formatter"
 
-#: website/public/first-investigation/index.html:549
+#: website/public/first-investigation/index.html:548
 msgctxt "page:first-investigation/index.html"
 msgid "Back to top"
 msgstr "Kembali ke atas"
@@ -3873,7 +3775,7 @@ msgctxt "page:get-started/index.html"
 msgid "Copy provider diagnosis command"
 msgstr "Salin perintah diagnosis penyedia"
 
-#: website/public/get-started/index.html:1866
+#: website/public/get-started/index.html:1865
 msgctxt "page:get-started/index.html"
 msgid "Back to top"
 msgstr "Kembali ke atas"
@@ -4353,7 +4255,7 @@ msgctxt "page:guides/browser/index.html"
 msgid "Copy read the loaded scripts"
 msgstr "Salin baca skrip yang dimuat"
 
-#: website/public/guides/browser/index.html:519
+#: website/public/guides/browser/index.html:518
 msgctxt "page:guides/browser/index.html"
 msgid "Back to top"
 msgstr "Kembali ke atas"
@@ -4502,7 +4404,7 @@ msgstr ""
 "Pelajari Tensor melalui contoh singkat yang berhasil: perhitungan asli, "
 "ekspor Electron CSV, dan permintaan browser."
 
-#: website/public/guides/index.html:315
+#: website/public/guides/index.html:314
 msgctxt "page:guides/index.html"
 msgid "Back to top"
 msgstr "Kembali ke atas"
@@ -4949,7 +4851,7 @@ msgctxt "page:guides/javascript/index.html"
 msgid "Copy static application analysis"
 msgstr "Salin analisis aplikasi statis"
 
-#: website/public/guides/javascript/index.html:525
+#: website/public/guides/javascript/index.html:524
 msgctxt "page:guides/javascript/index.html"
 msgid "Back to top"
 msgstr "Kembali ke atas"
@@ -5517,7 +5419,7 @@ msgctxt "page:guides/native/index.html"
 msgid "Copy function analysis"
 msgstr "Salin analisis fungsi"
 
-#: website/public/guides/native/index.html:525
+#: website/public/guides/native/index.html:524
 msgctxt "page:guides/native/index.html"
 msgid "Back to top"
 msgstr "Kembali ke atas"
@@ -6304,7 +6206,7 @@ msgctxt "page:index.html"
 msgid "Copy Calculator analysis prompt"
 msgstr "Salin prompt analisis Kalkulator"
 
-#: website/public/index.html:1320
+#: website/public/index.html:1319
 msgctxt "page:index.html"
 msgid "Back to top"
 msgstr "Kembali ke atas"
@@ -7046,7 +6948,7 @@ msgctxt "page:showcase/aegis/index.html"
 msgid "Copy APK inspection command"
 msgstr "Salin perintah inspeksi APK"
 
-#: website/public/showcase/aegis/index.html:827
+#: website/public/showcase/aegis/index.html:826
 msgctxt "page:showcase/aegis/index.html"
 msgid "Back to top"
 msgstr "Kembali ke atas"
@@ -7785,7 +7687,7 @@ msgctxt "page:showcase/ctf/index.html"
 msgid "Copy CTF solver commands"
 msgstr "Salin perintah pemecah KKP"
 
-#: website/public/showcase/ctf/index.html:789
+#: website/public/showcase/ctf/index.html:788
 msgctxt "page:showcase/ctf/index.html"
 msgid "Back to top"
 msgstr "Kembali ke atas"
@@ -8584,7 +8486,7 @@ msgctxt "page:showcase/dx-ball/index.html"
 msgid "Copy DX-Ball analysis command"
 msgstr "Salin perintah analisis DX-Ball"
 
-#: website/public/showcase/dx-ball/index.html:804
+#: website/public/showcase/dx-ball/index.html:803
 msgctxt "page:showcase/dx-ball/index.html"
 msgid "Back to top"
 msgstr "Kembali ke atas"
@@ -8780,7 +8682,7 @@ msgstr ""
 "Ikuti investigasi Tensor melalui kode, angka, dan demo: autentikator "
 "Android, DX-Ball , Notion, TH04, dan pemeriksa bendera DownUnderCTF."
 
-#: website/public/showcase/index.html:350
+#: website/public/showcase/index.html:349
 msgctxt "page:showcase/index.html"
 msgid "Back to top"
 msgstr "Kembali ke atas"
@@ -9420,7 +9322,7 @@ msgctxt "page:showcase/notion/index.html"
 msgid "Restoring rich clipboard data on paste"
 msgstr "Memulihkan data papan klip yang kaya saat ditempel"
 
-#: website/public/showcase/notion/index.html:643
+#: website/public/showcase/notion/index.html:642
 msgctxt "page:showcase/notion/index.html"
 msgid "Back to top"
 msgstr "Kembali ke atas"
@@ -10266,7 +10168,7 @@ msgctxt "page:showcase/th04/index.html"
 msgid "Copy readable aimed-ring calculation"
 msgstr "Salin perhitungan aimed-ring yang dapat dibaca"
 
-#: website/public/showcase/th04/index.html:814
+#: website/public/showcase/th04/index.html:813
 msgctxt "page:showcase/th04/index.html"
 msgid "Back to top"
 msgstr "Kembali ke atas"
@@ -10750,7 +10652,6 @@ msgstr "Jarak yang sama: 256 ÷ 16 = 16 satuan sudut = 22,5°"
 #: website/public/blog/index.html:125
 #: website/public/blog/reverse-engineering-models/index.html:125
 #: website/public/blog/touhou-reconstruction/index.html:125
-#: website/public/contributors/index.html:126
 #: website/public/examples/dino-lab/index.html:126
 #: website/public/faq/index.html:125
 #: website/public/first-investigation/index.html:125
@@ -10774,7 +10675,6 @@ msgstr "Studi kasus"
 #: website/public/blog/index.html:126
 #: website/public/blog/reverse-engineering-models/index.html:126
 #: website/public/blog/touhou-reconstruction/index.html:126
-#: website/public/contributors/index.html:127
 #: website/public/examples/dino-lab/index.html:127
 #: website/public/faq/index.html:126
 #: website/public/first-investigation/index.html:126
@@ -10798,7 +10698,6 @@ msgstr "Blog"
 #: website/public/blog/index.html:123
 #: website/public/blog/reverse-engineering-models/index.html:123
 #: website/public/blog/touhou-reconstruction/index.html:123
-#: website/public/contributors/index.html:124
 #: website/public/examples/dino-lab/index.html:124
 #: website/public/faq/index.html:123
 #: website/public/first-investigation/index.html:123
@@ -10822,7 +10721,6 @@ msgstr "Mulai"
 #: website/public/blog/index.html:127
 #: website/public/blog/reverse-engineering-models/index.html:127
 #: website/public/blog/touhou-reconstruction/index.html:127
-#: website/public/contributors/index.html:128
 #: website/public/examples/dino-lab/index.html:128
 #: website/public/faq/index.html:127
 #: website/public/first-investigation/index.html:127
@@ -10843,10 +10741,32 @@ msgctxt "shared"
 msgid "Guides"
 msgstr "Panduan"
 
+#: website/public/blog/index.html:247
+#: website/public/blog/reverse-engineering-models/index.html:886
+#: website/public/blog/touhou-reconstruction/index.html:1083
+#: website/public/examples/dino-lab/index.html:478
+#: website/public/faq/index.html:579
+#: website/public/first-investigation/index.html:540
+#: website/public/get-started/index.html:1857
+#: website/public/guides/browser/index.html:510
+#: website/public/guides/index.html:306
+#: website/public/guides/javascript/index.html:516
+#: website/public/guides/native/index.html:516
+#: website/public/guides/rl-environments/index.html:503
+#: website/public/index.html:1311 website/public/prompts/index.html:1533
+#: website/public/showcase/aegis/index.html:818
+#: website/public/showcase/ctf/index.html:780
+#: website/public/showcase/dx-ball/index.html:795
+#: website/public/showcase/index.html:341
+#: website/public/showcase/notion/index.html:634
+#: website/public/showcase/th04/index.html:805
+msgctxt "shared"
+msgid "Source"
+msgstr "Kode sumber"
+
 #: website/public/blog/index.html:248
 #: website/public/blog/reverse-engineering-models/index.html:887
 #: website/public/blog/touhou-reconstruction/index.html:1084
-#: website/public/contributors/index.html:1135
 #: website/public/examples/dino-lab/index.html:479
 #: website/public/faq/index.html:580
 #: website/public/first-investigation/index.html:541
@@ -10864,13 +10784,12 @@ msgstr "Panduan"
 #: website/public/showcase/notion/index.html:635
 #: website/public/showcase/th04/index.html:806
 msgctxt "shared"
-msgid "Source"
-msgstr "Kode sumber"
+msgid "MIT license"
+msgstr "Lisensi MIT"
 
 #: website/public/blog/index.html:249
 #: website/public/blog/reverse-engineering-models/index.html:888
 #: website/public/blog/touhou-reconstruction/index.html:1085
-#: website/public/contributors/index.html:1136
 #: website/public/examples/dino-lab/index.html:480
 #: website/public/faq/index.html:581
 #: website/public/first-investigation/index.html:542
@@ -10888,13 +10807,12 @@ msgstr "Kode sumber"
 #: website/public/showcase/notion/index.html:636
 #: website/public/showcase/th04/index.html:807
 msgctxt "shared"
-msgid "MIT license"
-msgstr "Lisensi MIT"
+msgid "Join the community"
+msgstr "Gabung komunitas"
 
 #: website/public/blog/index.html:250
 #: website/public/blog/reverse-engineering-models/index.html:889
 #: website/public/blog/touhou-reconstruction/index.html:1086
-#: website/public/contributors/index.html:1137
 #: website/public/examples/dino-lab/index.html:481
 #: website/public/faq/index.html:582
 #: website/public/first-investigation/index.html:543
@@ -10911,30 +10829,6 @@ msgstr "Lisensi MIT"
 #: website/public/showcase/index.html:344
 #: website/public/showcase/notion/index.html:637
 #: website/public/showcase/th04/index.html:808
-msgctxt "shared"
-msgid "Join the community"
-msgstr "Gabung komunitas"
-
-#: website/public/blog/index.html:251
-#: website/public/blog/reverse-engineering-models/index.html:890
-#: website/public/blog/touhou-reconstruction/index.html:1087
-#: website/public/contributors/index.html:1138
-#: website/public/examples/dino-lab/index.html:482
-#: website/public/faq/index.html:583
-#: website/public/first-investigation/index.html:544
-#: website/public/get-started/index.html:1861
-#: website/public/guides/browser/index.html:514
-#: website/public/guides/index.html:310
-#: website/public/guides/javascript/index.html:520
-#: website/public/guides/native/index.html:520
-#: website/public/guides/rl-environments/index.html:507
-#: website/public/index.html:1315 website/public/prompts/index.html:1537
-#: website/public/showcase/aegis/index.html:822
-#: website/public/showcase/ctf/index.html:784
-#: website/public/showcase/dx-ball/index.html:799
-#: website/public/showcase/index.html:345
-#: website/public/showcase/notion/index.html:638
-#: website/public/showcase/th04/index.html:809
 msgctxt "shared"
 msgid "Follow us on X"
 msgstr "Ikuti di X"
@@ -11843,8 +11737,8 @@ msgstr ""
 
 #: website/public/blog/index.html:220
 msgctxt "page:blog/index.html"
-msgid "By N0zoM1z0 · 13 October 2026"
-msgstr "Oleh N0zoM1z0 · 13 Oktober 2026"
+msgid "By Tensor · 13 October 2026"
+msgstr "Oleh Tensor · 13 Oktober 2026"
 
 #: website/public/blog/reverse-engineering-models/index.html:113
 msgctxt "page:blog/reverse-engineering-models/index.html"
@@ -11875,8 +11769,8 @@ msgstr "Apakah rekayasa balik memerlukan model yang lebih besar?"
 
 #: website/public/blog/reverse-engineering-models/index.html:209
 msgctxt "page:blog/reverse-engineering-models/index.html"
-msgid "By N0zoM1z0 · 13 October 2026"
-msgstr "Oleh N0zoM1z0 · 13 Oktober 2026"
+msgid "By Tensor · 13 October 2026"
+msgstr "Oleh Tensor · 13 Oktober 2026"
 
 #: website/public/blog/reverse-engineering-models/index.html:211
 msgctxt "page:blog/reverse-engineering-models/index.html"
@@ -13182,7 +13076,7 @@ msgctxt "page:blog/reverse-engineering-models/index.html"
 msgid "Selected reconstruction experiments"
 msgstr "Eksperimen rekonstruksi yang dipilih"
 
-#: website/public/blog/reverse-engineering-models/index.html:895
+#: website/public/blog/reverse-engineering-models/index.html:894
 msgctxt "page:blog/reverse-engineering-models/index.html"
 msgid "Back to top"
 msgstr "Kembali ke atas"
@@ -14955,126 +14849,6 @@ msgstr ""
 "memeriksa {ph0}. Daftarkan fungsi dan string-nya, lalu jelaskan bagian yang "
 "menangani input pengguna dengan referensi ke kode."
 
-#: website/public/blog/index.html:247
-#: website/public/blog/reverse-engineering-models/index.html:886
-#: website/public/blog/touhou-reconstruction/index.html:1083
-#: website/public/contributors/index.html:1134
-#: website/public/examples/dino-lab/index.html:478
-#: website/public/faq/index.html:579
-#: website/public/first-investigation/index.html:540
-#: website/public/get-started/index.html:1857
-#: website/public/guides/browser/index.html:510
-#: website/public/guides/index.html:306
-#: website/public/guides/javascript/index.html:516
-#: website/public/guides/native/index.html:516
-#: website/public/guides/rl-environments/index.html:503
-#: website/public/index.html:1311 website/public/prompts/index.html:1533
-#: website/public/showcase/aegis/index.html:818
-#: website/public/showcase/ctf/index.html:780
-#: website/public/showcase/dx-ball/index.html:795
-#: website/public/showcase/index.html:341
-#: website/public/showcase/notion/index.html:634
-#: website/public/showcase/th04/index.html:805
-msgctxt "shared"
-msgid "Contributors"
-msgstr "Kontributor"
-
-#: website/public/contributors/index.html:114
-msgctxt "page:contributors/index.html"
-msgid "Skip to content"
-msgstr "Lewati ke konten"
-
-#. {ph0}: <a href="../">
-#. {ph1}: </a>
-#: website/public/contributors/index.html:205
-#, python-brace-format
-msgctxt "page:contributors/index.html"
-msgid "{ph0}Home{ph1} / Contributors"
-msgstr "{ph0}Beranda{ph1} / Kontributor"
-
-#: website/public/contributors/index.html:206
-msgctxt "page:contributors/index.html"
-msgid "Built together."
-msgstr "Dibangun bersama."
-
-#: website/public/contributors/index.html:207
-msgctxt "page:contributors/index.html"
-msgid "Thank you to everyone who helps make Tensor better."
-msgstr "Terima kasih kepada semua yang membantu membuat Tensor lebih baik."
-
-#: website/public/contributors/index.html:208
-msgctxt "page:contributors/index.html"
-msgid ""
-"Code, documentation, tests, translations and ideas — there are many ways to "
-"contribute."
-msgstr ""
-"Kode, dokumentasi, pengujian, terjemahan, dan ide — ada banyak cara untuk "
-"berkontribusi."
-
-#: website/public/contributors/index.html:213
-msgctxt "page:contributors/index.html"
-msgid "How to contribute"
-msgstr "Cara berkontribusi"
-
-#: website/public/contributors/index.html:218
-msgctxt "page:contributors/index.html"
-msgid "Join the conversation →"
-msgstr "Ikut berdiskusi →"
-
-#: website/public/contributors/index.html:228
-msgctxt "page:contributors/index.html"
-msgid "Contributors"
-msgstr "Kontributor"
-
-#: website/public/contributors/index.html:230
-msgctxt "page:contributors/index.html"
-msgid "Find a contributor"
-msgstr "Cari kontributor"
-
-#. {ph0}: <a href="https://github.com/tensor-9/tensor/graphs/contributors">
-#. {ph1}: </a>
-#. {ph2}: <time datetime="2026-10-15" translate="no">2026-10-15</time>
-#: website/public/contributors/index.html:1117
-#, python-brace-format
-msgctxt "page:contributors/index.html"
-msgid "From {ph0}GitHub’s contributor list{ph1} · Updated {ph2}."
-msgstr "Dari {ph0}daftar kontributor GitHub{ph1} · Diperbarui pada {ph2}."
-
-#: website/public/contributors/index.html:1122
-msgctxt "page:contributors/index.html"
-msgid "No matching contributors. Try another username."
-msgstr "Tidak ada kontributor yang cocok. Coba nama pengguna lain."
-
-#: website/public/contributors/index.html:6
-msgctxt "page:contributors/index.html"
-msgid "Contributors · Tensor"
-msgstr "Kontributor · Tensor"
-
-#: website/public/contributors/index.html:7
-msgctxt "page:contributors/index.html"
-msgid ""
-"Meet the people who contribute code, documentation, tests and ideas to "
-"Tensor."
-msgstr ""
-"Kenali orang-orang yang menyumbangkan kode, dokumentasi, pengujian, dan ide "
-"untuk Tensor."
-
-#: website/public/contributors/index.html:231
-msgctxt "page:contributors/index.html"
-msgid "GitHub username"
-msgstr "Nama pengguna GitHub"
-
-#: website/public/contributors/index.html:1143
-msgctxt "page:contributors/index.html"
-msgid "Back to top"
-msgstr "Kembali ke atas"
-
-#: website/public/assets/contributors.js:21
-#, python-brace-format
-msgctxt "runtime"
-msgid "Contributors: {count}"
-msgstr "Kontributor: {count}"
-
 #: website/public/guides/index.html:279
 msgctxt "page:guides/index.html"
 msgid "RL environments"
@@ -15526,7 +15300,7 @@ msgctxt "page:guides/rl-environments/index.html"
 msgid "Copy task prompt"
 msgstr ""
 
-#: website/public/guides/rl-environments/index.html:512
+#: website/public/guides/rl-environments/index.html:511
 msgctxt "page:guides/rl-environments/index.html"
 msgid "Back to top"
 msgstr ""
@@ -15718,50 +15492,6 @@ msgctxt "page:index.html"
 msgid "Methods and reconstruction notes."
 msgstr "Metode dan catatan rekonstruksi."
 
-#: website/public/blog/index.html:85 website/public/blog/index.html:98
-#: website/public/blog/reverse-engineering-models/index.html:85
-#: website/public/blog/reverse-engineering-models/index.html:98
-#: website/public/blog/touhou-reconstruction/index.html:85
-#: website/public/blog/touhou-reconstruction/index.html:98
-#: website/public/contributors/index.html:85
-#: website/public/contributors/index.html:98
-#: website/public/examples/dino-lab/index.html:85
-#: website/public/examples/dino-lab/index.html:98
-#: website/public/faq/index.html:85 website/public/faq/index.html:98
-#: website/public/first-investigation/index.html:85
-#: website/public/first-investigation/index.html:98
-#: website/public/get-started/index.html:85
-#: website/public/get-started/index.html:98
-#: website/public/guides/browser/index.html:85
-#: website/public/guides/browser/index.html:98
-#: website/public/guides/index.html:85 website/public/guides/index.html:98
-#: website/public/guides/javascript/index.html:85
-#: website/public/guides/javascript/index.html:98
-#: website/public/guides/native/index.html:85
-#: website/public/guides/native/index.html:98
-#: website/public/guides/rl-environments/index.html:85
-#: website/public/guides/rl-environments/index.html:98
-#: website/public/index.html:85 website/public/index.html:98
-#: website/public/prompts/index.html:85 website/public/prompts/index.html:98
-#: website/public/showcase/aegis/index.html:85
-#: website/public/showcase/aegis/index.html:98
-#: website/public/showcase/ctf/index.html:85
-#: website/public/showcase/ctf/index.html:98
-#: website/public/showcase/dx-ball/index.html:85
-#: website/public/showcase/dx-ball/index.html:98
-#: website/public/showcase/index.html:85 website/public/showcase/index.html:98
-#: website/public/showcase/notion/index.html:85
-#: website/public/showcase/notion/index.html:98
-#: website/public/showcase/th04/index.html:85
-#: website/public/showcase/th04/index.html:98
-msgctxt "shared"
-msgid ""
-"Tensor: Find out how software works. Reverse engineering with your coding "
-"agent."
-msgstr ""
-"Tensor-Cari tahu cara kerja perangkat lunak. Rekayasa balik dengan agen "
-"pengkodean Anda."
-
 #: website/public/index.html:362
 msgctxt "page:index.html"
 msgid ""
@@ -15924,7 +15654,6 @@ msgstr ""
 #: website/public/blog/index.html:124
 #: website/public/blog/reverse-engineering-models/index.html:124
 #: website/public/blog/touhou-reconstruction/index.html:124
-#: website/public/contributors/index.html:125
 #: website/public/examples/dino-lab/index.html:125
 #: website/public/faq/index.html:124
 #: website/public/first-investigation/index.html:124
@@ -17608,10 +17337,298 @@ msgctxt "page:prompts/index.html"
 msgid "Copy the reconstruct an application workflow"
 msgstr ""
 
-#: website/public/prompts/index.html:1542
+#: website/public/prompts/index.html:1541
 msgctxt "page:prompts/index.html"
 msgid "Back to top"
 msgstr ""
+
+#. {ph0}: <span class="brand-name">
+#. {ph1}: </span >
+#. {ph2}: <span class="brand-caption" data-i18n-skip>Reverse Engineer
+#. Anything</span>
+#: website/public/blog/index.html:118
+#: website/public/blog/reverse-engineering-models/index.html:118
+#: website/public/blog/touhou-reconstruction/index.html:118
+#: website/public/examples/dino-lab/index.html:119
+#: website/public/faq/index.html:118
+#: website/public/first-investigation/index.html:118
+#: website/public/get-started/index.html:118
+#: website/public/guides/browser/index.html:118
+#: website/public/guides/index.html:118
+#: website/public/guides/javascript/index.html:118
+#: website/public/guides/native/index.html:118
+#: website/public/guides/rl-environments/index.html:118
+#: website/public/index.html:120 website/public/prompts/index.html:118
+#: website/public/showcase/aegis/index.html:119
+#: website/public/showcase/ctf/index.html:118
+#: website/public/showcase/dx-ball/index.html:118
+#: website/public/showcase/index.html:118
+#: website/public/showcase/notion/index.html:118
+#: website/public/showcase/th04/index.html:118
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}Tensor RE Tool{ph1}{ph2}"
+msgstr "{ph0}Tensor RE Tool{ph1}{ph2}"
+
+#: website/public/blog/index.html:244
+#: website/public/blog/reverse-engineering-models/index.html:883
+#: website/public/blog/touhou-reconstruction/index.html:1080
+#: website/public/examples/dino-lab/index.html:475
+#: website/public/faq/index.html:576
+#: website/public/first-investigation/index.html:537
+#: website/public/get-started/index.html:1854
+#: website/public/guides/browser/index.html:507
+#: website/public/guides/index.html:303
+#: website/public/guides/javascript/index.html:513
+#: website/public/guides/native/index.html:513
+#: website/public/guides/rl-environments/index.html:500
+#: website/public/index.html:1308 website/public/prompts/index.html:1530
+#: website/public/showcase/aegis/index.html:815
+#: website/public/showcase/ctf/index.html:777
+#: website/public/showcase/dx-ball/index.html:792
+#: website/public/showcase/index.html:338
+#: website/public/showcase/notion/index.html:631
+#: website/public/showcase/th04/index.html:802
+msgctxt "shared"
+msgid "Tensor RE Tool · Reverse Engineer Anything"
+msgstr "Tensor RE Tool · Merekayasa Balik Apa Pun"
+
+#: website/public/blog/index.html:85 website/public/blog/index.html:98
+#: website/public/blog/reverse-engineering-models/index.html:85
+#: website/public/blog/reverse-engineering-models/index.html:98
+#: website/public/blog/touhou-reconstruction/index.html:85
+#: website/public/blog/touhou-reconstruction/index.html:98
+#: website/public/examples/dino-lab/index.html:85
+#: website/public/examples/dino-lab/index.html:98
+#: website/public/faq/index.html:85 website/public/faq/index.html:98
+#: website/public/first-investigation/index.html:85
+#: website/public/first-investigation/index.html:98
+#: website/public/get-started/index.html:85
+#: website/public/get-started/index.html:98
+#: website/public/guides/browser/index.html:85
+#: website/public/guides/browser/index.html:98
+#: website/public/guides/index.html:85 website/public/guides/index.html:98
+#: website/public/guides/javascript/index.html:85
+#: website/public/guides/javascript/index.html:98
+#: website/public/guides/native/index.html:85
+#: website/public/guides/native/index.html:98
+#: website/public/guides/rl-environments/index.html:85
+#: website/public/guides/rl-environments/index.html:98
+#: website/public/index.html:85 website/public/index.html:98
+#: website/public/prompts/index.html:85 website/public/prompts/index.html:98
+#: website/public/showcase/aegis/index.html:85
+#: website/public/showcase/aegis/index.html:98
+#: website/public/showcase/ctf/index.html:85
+#: website/public/showcase/ctf/index.html:98
+#: website/public/showcase/dx-ball/index.html:85
+#: website/public/showcase/dx-ball/index.html:98
+#: website/public/showcase/index.html:85 website/public/showcase/index.html:98
+#: website/public/showcase/notion/index.html:85
+#: website/public/showcase/notion/index.html:98
+#: website/public/showcase/th04/index.html:85
+#: website/public/showcase/th04/index.html:98
+msgctxt "shared"
+msgid ""
+"Tensor RE Tool: Find out how software works. Reverse engineering with your "
+"coding agent."
+msgstr ""
+"Tensor RE Tool-Cari tahu cara kerja perangkat lunak. Rekayasa balik dengan"
+"agen pengkodean Anda."
+
+#: website/public/blog/index.html:118
+#: website/public/blog/reverse-engineering-models/index.html:118
+#: website/public/blog/touhou-reconstruction/index.html:118
+#: website/public/examples/dino-lab/index.html:119
+#: website/public/faq/index.html:118
+#: website/public/first-investigation/index.html:118
+#: website/public/get-started/index.html:118
+#: website/public/guides/browser/index.html:118
+#: website/public/guides/index.html:118
+#: website/public/guides/javascript/index.html:118
+#: website/public/guides/native/index.html:118
+#: website/public/guides/rl-environments/index.html:118
+#: website/public/index.html:120 website/public/prompts/index.html:118
+#: website/public/showcase/aegis/index.html:119
+#: website/public/showcase/ctf/index.html:118
+#: website/public/showcase/dx-ball/index.html:118
+#: website/public/showcase/index.html:118
+#: website/public/showcase/notion/index.html:118
+#: website/public/showcase/th04/index.html:118
+msgctxt "shared"
+msgid "Tensor RE Tool home"
+msgstr "Beranda Tensor RE Tool"
+
+#: website/public/blog/index.html:140
+#: website/public/blog/reverse-engineering-models/index.html:140
+#: website/public/blog/touhou-reconstruction/index.html:140
+#: website/public/examples/dino-lab/index.html:141
+#: website/public/faq/index.html:140
+#: website/public/first-investigation/index.html:140
+#: website/public/get-started/index.html:140
+#: website/public/guides/browser/index.html:140
+#: website/public/guides/index.html:140
+#: website/public/guides/javascript/index.html:140
+#: website/public/guides/native/index.html:140
+#: website/public/guides/rl-environments/index.html:140
+#: website/public/index.html:142 website/public/prompts/index.html:140
+#: website/public/showcase/aegis/index.html:141
+#: website/public/showcase/ctf/index.html:140
+#: website/public/showcase/dx-ball/index.html:140
+#: website/public/showcase/index.html:140
+#: website/public/showcase/notion/index.html:140
+#: website/public/showcase/th04/index.html:140
+msgctxt "shared"
+msgid "Tensor RE Tool on GitHub"
+msgstr "Tensor RE Tool di GitHub"
+
+#: website/public/blog/index.html:160
+#: website/public/blog/reverse-engineering-models/index.html:160
+#: website/public/blog/touhou-reconstruction/index.html:160
+#: website/public/examples/dino-lab/index.html:161
+#: website/public/faq/index.html:160
+#: website/public/first-investigation/index.html:160
+#: website/public/get-started/index.html:160
+#: website/public/guides/browser/index.html:160
+#: website/public/guides/index.html:160
+#: website/public/guides/javascript/index.html:160
+#: website/public/guides/native/index.html:160
+#: website/public/guides/rl-environments/index.html:160
+#: website/public/index.html:162 website/public/prompts/index.html:160
+#: website/public/showcase/aegis/index.html:161
+#: website/public/showcase/ctf/index.html:160
+#: website/public/showcase/dx-ball/index.html:160
+#: website/public/showcase/index.html:160
+#: website/public/showcase/notion/index.html:160
+#: website/public/showcase/th04/index.html:160
+msgctxt "shared"
+msgid "Join Tensor RE Tool on Discord"
+msgstr "Gabung Tensor RE Tool di Discord"
+
+#: website/public/blog/index.html:179
+#: website/public/blog/reverse-engineering-models/index.html:179
+#: website/public/blog/touhou-reconstruction/index.html:179
+#: website/public/examples/dino-lab/index.html:180
+#: website/public/faq/index.html:179
+#: website/public/first-investigation/index.html:179
+#: website/public/get-started/index.html:179
+#: website/public/guides/browser/index.html:179
+#: website/public/guides/index.html:179
+#: website/public/guides/javascript/index.html:179
+#: website/public/guides/native/index.html:179
+#: website/public/guides/rl-environments/index.html:179
+#: website/public/index.html:181 website/public/prompts/index.html:179
+#: website/public/showcase/aegis/index.html:180
+#: website/public/showcase/ctf/index.html:179
+#: website/public/showcase/dx-ball/index.html:179
+#: website/public/showcase/index.html:179
+#: website/public/showcase/notion/index.html:179
+#: website/public/showcase/th04/index.html:179
+msgctxt "shared"
+msgid "Follow Tensor RE Tool on X"
+msgstr "Ikuti Tensor RE Tool di X"
+
+#~ msgctxt "shared"
+#~ msgid "Tensor home"
+#~ msgstr "Beranda Tensor"
+
+#~ msgctxt "shared"
+#~ msgid "Tensor on GitHub"
+#~ msgstr "Tensor di GitHub"
+
+#~ msgctxt "shared"
+#~ msgid "Join Tensor on Discord"
+#~ msgstr "Gabung Tensor di Discord"
+
+#~ msgctxt "shared"
+#~ msgid "Follow Tensor on X"
+#~ msgstr "Ikuti Tensor di X"
+
+#~ msgctxt "shared"
+#~ msgid "Contributors"
+#~ msgstr "Kontributor"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Skip to content"
+#~ msgstr "Lewati ke konten"
+
+#, python-brace-format
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "{ph0}Home{ph1} / Contributors"
+#~ msgstr "{ph0}Beranda{ph1} / Kontributor"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Built together."
+#~ msgstr "Dibangun bersama."
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Thank you to everyone who helps make Tensor better."
+#~ msgstr "Terima kasih kepada semua yang membantu membuat Tensor lebih baik."
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid ""
+#~ "Code, documentation, tests, translations and ideas — there are many ways to "
+#~ "contribute."
+#~ msgstr ""
+#~ "Kode, dokumentasi, pengujian, terjemahan, dan ide — ada banyak cara untuk "
+#~ "berkontribusi."
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "How to contribute"
+#~ msgstr "Cara berkontribusi"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Join the conversation →"
+#~ msgstr "Ikut berdiskusi →"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Contributors"
+#~ msgstr "Kontributor"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Find a contributor"
+#~ msgstr "Cari kontributor"
+
+#, python-brace-format
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "From {ph0}GitHub’s contributor list{ph1} · Updated {ph2}."
+#~ msgstr "Dari {ph0}daftar kontributor GitHub{ph1} · Diperbarui pada {ph2}."
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "No matching contributors. Try another username."
+#~ msgstr "Tidak ada kontributor yang cocok. Coba nama pengguna lain."
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Contributors · Tensor"
+#~ msgstr "Kontributor · Tensor"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid ""
+#~ "Meet the people who contribute code, documentation, tests and ideas to "
+#~ "Tensor."
+#~ msgstr ""
+#~ "Kenali orang-orang yang menyumbangkan kode, dokumentasi, pengujian, dan ide "
+#~ "untuk Tensor."
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "GitHub username"
+#~ msgstr "Nama pengguna GitHub"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Back to top"
+#~ msgstr "Kembali ke atas"
+
+#, python-brace-format
+#~ msgctxt "runtime"
+#~ msgid "Contributors: {count}"
+#~ msgstr "Kontributor: {count}"
+
+#~ msgctxt "shared"
+#~ msgid ""
+#~ "Tensor: Find out how software works. Reverse engineering with your coding "
+#~ "agent."
+#~ msgstr ""
+#~ "Tensor-Cari tahu cara kerja perangkat lunak. Rekayasa balik dengan agen "
+#~ "pengkodean Anda."
 
 #, python-brace-format
 #~ msgctxt "page:get-started/index.html"
@@ -18630,8 +18647,8 @@ msgstr ""
 #~ msgstr "Ingin lebih dalam? {ph0}Baca Blognya →{ph1}"
 
 #~ msgctxt "page:blog/index.html"
-#~ msgid "By N0zoM1z0 · 13 October 2026 · Draft for review"
-#~ msgstr "Oleh N0zoM1z0 · 13 Oktober 2026 · Draf untuk ditinjau"
+#~ msgid "By Tensor · 13 October 2026 · Draft for review"
+#~ msgstr "Oleh Tensor · 13 Oktober 2026 · Draf untuk ditinjau"
 
 #~ msgctxt "page:index.html"
 #~ msgid "Setup guide"

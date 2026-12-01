@@ -226,8 +226,7 @@ Provider തിരഞ്ഞെടുക്കാൻ [CLI guide](../getting-start
 
 ഒരു sound call-നെ അതിന്റെ position-to-pan helper വരെ പിന്തുടരുക, instructions പരിശോധിക്കുക, അപൂർണ്ണമായ pseudocode-നെ C-യാക്കി മാറ്റുക. ഈ പുനർനിർമ്മാണം യഥാർത്ഥ x86-ലെ 3,205 test cases വിജയിക്കുകയും compile ചെയ്ത function-ന്റെ 63 bytes-ഉം അതേപടി പുനരുത്പാദിപ്പിക്കുകയും ചെയ്യുന്നു.
 
-[Case study വായിക്കുക](https://tensor-9.github.io/tensor/showcase/dx-ball/) ·
-[പുനർനിർമ്മാണ repository](https://github.com/N0zoM1z0/dx-ball)
+[Case study വായിക്കുക](https://tensor-9.github.io/tensor/showcase/dx-ball/)
 
 ### Notion: Electron clipboard bridge പിന്തുടരുക
 
@@ -239,8 +238,7 @@ Renderer-ന്റെ clipboard API കണ്ടെത്തി, അതിനെ
 
 യഥാർത്ഥ PC-98 game-ന്റെ 16-bit instructions പരിശോധിക്കുക, fixed, aimed angle കണക്കുകൂട്ടലുകൾ വീണ്ടെടുക്കുക, പുനർനിർമ്മിച്ച C++-നെ ചരിത്രപരമായ compiler output-ുമായി താരതമ്യം ചെയ്യുക.
 
-[Case study വായിക്കുക](https://tensor-9.github.io/tensor/showcase/th04/) ·
-[പുനർനിർമ്മാണ repository](https://github.com/N0zoM1z0/th04)
+[Case study വായിക്കുക](https://tensor-9.github.io/tensor/showcase/th04/)
 
 ### Tensor ഉപയോഗിച്ച് RL പരിതസ്ഥിതികൾ നിർമ്മിക്കുക
 

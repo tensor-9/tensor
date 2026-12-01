@@ -224,7 +224,7 @@ Với tệp nhị phân lớn, tăng hạn khởi động bằng `TENSOR_GHIDRA_
 
 Lần theo lời gọi âm thanh đến hàm hỗ trợ chuyển vị trí thành giá trị phân bố âm thanh, kiểm tra các lệnh và chuyển mã giả chưa đầy đủ sang C. Bản tái tạo vượt qua 3.205 trường hợp kiểm thử với x86 gốc và tái tạo đủ 63 byte của hàm đã biên dịch.
 
-[Đọc nghiên cứu điển hình](https://tensor-9.github.io/tensor/vi/showcase/dx-ball/) · [Kho mã tái tạo](https://github.com/N0zoM1z0/dx-ball)
+[Đọc nghiên cứu điển hình](https://tensor-9.github.io/tensor/vi/showcase/dx-ball/)
 
 ### Notion: lần theo cầu nối clipboard của Electron
 
@@ -236,7 +236,7 @@ Tìm API clipboard trong tiến trình kết xuất, lần theo qua preload và 
 
 Kiểm tra các lệnh 16 bit của trò chơi PC-98 gốc, khôi phục phép tính góc cố định và góc nhắm mục tiêu, rồi so sánh C++ được tái tạo với đầu ra của trình biên dịch thời đó.
 
-[Đọc nghiên cứu điển hình](https://tensor-9.github.io/tensor/vi/showcase/th04/) · [Kho mã tái tạo](https://github.com/N0zoM1z0/th04)
+[Đọc nghiên cứu điển hình](https://tensor-9.github.io/tensor/vi/showcase/th04/)
 
 ### Xây dựng môi trường RL bằng Tensor
 

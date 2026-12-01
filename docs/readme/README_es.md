@@ -224,7 +224,7 @@ Los formatos nativos y los sistemas anfitriones compatibles varían según el pr
 
 Sigue una llamada de sonido hasta la función auxiliar que convierte la posición en panoramización, inspecciona las instrucciones y transforma el pseudocódigo incompleto en C. La reconstrucción supera 3.205 casos con el x86 original y reproduce los 63 bytes de la función compilada.
 
-[Lee el caso práctico](https://tensor-9.github.io/tensor/es/showcase/dx-ball/) · [Repositorio de reconstrucción](https://github.com/N0zoM1z0/dx-ball)
+[Lee el caso práctico](https://tensor-9.github.io/tensor/es/showcase/dx-ball/)
 
 ### Notion: seguir el puente del portapapeles de Electron
 
@@ -236,7 +236,7 @@ Encuentra la API del portapapeles del proceso de renderizado, síguela a través
 
 Inspecciona las instrucciones de 16 bits del juego original para PC-98, recupera los cálculos de ángulos fijos y dirigidos, y compara el C++ reconstruido con la salida del compilador de la época.
 
-[Lee el caso práctico](https://tensor-9.github.io/tensor/es/showcase/th04/) · [Repositorio de reconstrucción](https://github.com/N0zoM1z0/th04)
+[Lee el caso práctico](https://tensor-9.github.io/tensor/es/showcase/th04/)
 
 ### Crear entornos de RL con Tensor
 

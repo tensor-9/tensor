@@ -224,7 +224,7 @@ Native Formate und unterstützte Hostsysteme unterscheiden sich je nach Provider
 
 Verfolge einen Sound-Aufruf zur Hilfsfunktion, die Positionen in Panning-Werte umrechnet, untersuche die Anweisungen und überführe unvollständigen Pseudocode in C. Die Rekonstruktion besteht 3.205 Tests mit dem ursprünglichen x86-Code und reproduziert alle 63 Bytes der kompilierten Funktion.
 
-[Fallstudie lesen](https://tensor-9.github.io/tensor/de/showcase/dx-ball/) · [Rekonstruktionsrepository](https://github.com/N0zoM1z0/dx-ball)
+[Fallstudie lesen](https://tensor-9.github.io/tensor/de/showcase/dx-ball/)
 
 ### Notion: Die Electron-Zwischenablagebrücke verfolgen
 
@@ -236,7 +236,7 @@ Finde die Zwischenablage-API des Renderers, verfolge sie über preload und IPC b
 
 Untersuche die 16-Bit-Anweisungen des ursprünglichen PC-98-Spiels, rekonstruiere die festen und zielgerichteten Winkelberechnungen und vergleiche das rekonstruierte C++ mit der Ausgabe des damaligen Compilers.
 
-[Fallstudie lesen](https://tensor-9.github.io/tensor/de/showcase/th04/) · [Rekonstruktionsrepository](https://github.com/N0zoM1z0/th04)
+[Fallstudie lesen](https://tensor-9.github.io/tensor/de/showcase/th04/)
 
 ### RL-Umgebungen mit Tensor erstellen
 

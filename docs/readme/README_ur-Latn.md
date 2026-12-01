@@ -274,8 +274,7 @@ karein aur adhoore pseudocode ko C mein badlein. Dobara banaya gaya code 3,205
 original-x86 cases pass karta hai aur compiled function ke tamam 63 bytes
 dobara hasil karta hai.
 
-[Case study parhein](https://tensor-9.github.io/tensor/showcase/dx-ball/) ·
-[Reconstruction repository](https://github.com/N0zoM1z0/dx-ball)
+[Case study parhein](https://tensor-9.github.io/tensor/showcase/dx-ball/)
 
 ### Notion: Electron clipboard bridge trace karein
 
@@ -290,8 +289,7 @@ Original PC-98 game ki 16-bit instructions inspect karein, fixed aur aimed angle
 calculations recover karein aur dobara banaye gaye C++ ko purane compiler ke
 output se compare karein.
 
-[Case study parhein](https://tensor-9.github.io/tensor/showcase/th04/) ·
-[Reconstruction repository](https://github.com/N0zoM1z0/th04)
+[Case study parhein](https://tensor-9.github.io/tensor/showcase/th04/)
 
 ### Tensor se RL environments banayein
 

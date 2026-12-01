@@ -57,31 +57,30 @@ msgstr "閱讀文章"
 
 #: website/public/blog/index.html:235
 msgctxt "page:blog/index.html"
-msgid "By N0zoM1z0 · 10 October 2026"
-msgstr "透過N0zoM1z0*10十月2026"
+msgid "By Tensor · 10 October 2026"
+msgstr "透過Tensor*10十月2026"
 
 #. {ph0}: <span aria-hidden="true">
 #. {ph1}: </span>
-#: website/public/blog/index.html:256
-#: website/public/blog/reverse-engineering-models/index.html:895
-#: website/public/blog/touhou-reconstruction/index.html:1092
-#: website/public/contributors/index.html:1143
-#: website/public/examples/dino-lab/index.html:487
-#: website/public/faq/index.html:588
-#: website/public/first-investigation/index.html:549
-#: website/public/get-started/index.html:1866
-#: website/public/guides/browser/index.html:519
-#: website/public/guides/index.html:315
-#: website/public/guides/javascript/index.html:525
-#: website/public/guides/native/index.html:525
-#: website/public/guides/rl-environments/index.html:512
-#: website/public/index.html:1320 website/public/prompts/index.html:1542
-#: website/public/showcase/aegis/index.html:827
-#: website/public/showcase/ctf/index.html:789
-#: website/public/showcase/dx-ball/index.html:804
-#: website/public/showcase/index.html:350
-#: website/public/showcase/notion/index.html:643
-#: website/public/showcase/th04/index.html:814
+#: website/public/blog/index.html:255
+#: website/public/blog/reverse-engineering-models/index.html:894
+#: website/public/blog/touhou-reconstruction/index.html:1091
+#: website/public/examples/dino-lab/index.html:486
+#: website/public/faq/index.html:587
+#: website/public/first-investigation/index.html:548
+#: website/public/get-started/index.html:1865
+#: website/public/guides/browser/index.html:518
+#: website/public/guides/index.html:314
+#: website/public/guides/javascript/index.html:524
+#: website/public/guides/native/index.html:524
+#: website/public/guides/rl-environments/index.html:511
+#: website/public/index.html:1319 website/public/prompts/index.html:1541
+#: website/public/showcase/aegis/index.html:826
+#: website/public/showcase/ctf/index.html:788
+#: website/public/showcase/dx-ball/index.html:803
+#: website/public/showcase/index.html:349
+#: website/public/showcase/notion/index.html:642
+#: website/public/showcase/th04/index.html:813
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}↑{ph1} Top"
@@ -99,34 +98,9 @@ msgid ""
 " and AI agents."
 msgstr "對逆向工程的思考，借鑑與 Tensor 和AI程式設計助手。"
 
-#: website/public/blog/index.html:118
-#: website/public/blog/reverse-engineering-models/index.html:118
-#: website/public/blog/touhou-reconstruction/index.html:118
-#: website/public/contributors/index.html:119
-#: website/public/examples/dino-lab/index.html:119
-#: website/public/faq/index.html:118
-#: website/public/first-investigation/index.html:118
-#: website/public/get-started/index.html:118
-#: website/public/guides/browser/index.html:118
-#: website/public/guides/index.html:118
-#: website/public/guides/javascript/index.html:118
-#: website/public/guides/native/index.html:118
-#: website/public/guides/rl-environments/index.html:118
-#: website/public/index.html:120 website/public/prompts/index.html:118
-#: website/public/showcase/aegis/index.html:119
-#: website/public/showcase/ctf/index.html:118
-#: website/public/showcase/dx-ball/index.html:118
-#: website/public/showcase/index.html:118
-#: website/public/showcase/notion/index.html:118
-#: website/public/showcase/th04/index.html:118
-msgctxt "shared"
-msgid "Tensor home"
-msgstr "Tensor 首頁"
-
 #: website/public/blog/index.html:122
 #: website/public/blog/reverse-engineering-models/index.html:122
 #: website/public/blog/touhou-reconstruction/index.html:122
-#: website/public/contributors/index.html:123
 #: website/public/examples/dino-lab/index.html:123
 #: website/public/faq/index.html:122
 #: website/public/first-investigation/index.html:122
@@ -147,79 +121,7 @@ msgctxt "shared"
 msgid "Main navigation"
 msgstr "主導航"
 
-#: website/public/blog/index.html:140
-#: website/public/blog/reverse-engineering-models/index.html:140
-#: website/public/blog/touhou-reconstruction/index.html:140
-#: website/public/contributors/index.html:141
-#: website/public/examples/dino-lab/index.html:141
-#: website/public/faq/index.html:140
-#: website/public/first-investigation/index.html:140
-#: website/public/get-started/index.html:140
-#: website/public/guides/browser/index.html:140
-#: website/public/guides/index.html:140
-#: website/public/guides/javascript/index.html:140
-#: website/public/guides/native/index.html:140
-#: website/public/guides/rl-environments/index.html:140
-#: website/public/index.html:142 website/public/prompts/index.html:140
-#: website/public/showcase/aegis/index.html:141
-#: website/public/showcase/ctf/index.html:140
-#: website/public/showcase/dx-ball/index.html:140
-#: website/public/showcase/index.html:140
-#: website/public/showcase/notion/index.html:140
-#: website/public/showcase/th04/index.html:140
-msgctxt "shared"
-msgid "Tensor on GitHub"
-msgstr "在 GitHub 檢視 Tensor"
-
-#: website/public/blog/index.html:160
-#: website/public/blog/reverse-engineering-models/index.html:160
-#: website/public/blog/touhou-reconstruction/index.html:160
-#: website/public/contributors/index.html:161
-#: website/public/examples/dino-lab/index.html:161
-#: website/public/faq/index.html:160
-#: website/public/first-investigation/index.html:160
-#: website/public/get-started/index.html:160
-#: website/public/guides/browser/index.html:160
-#: website/public/guides/index.html:160
-#: website/public/guides/javascript/index.html:160
-#: website/public/guides/native/index.html:160
-#: website/public/guides/rl-environments/index.html:160
-#: website/public/index.html:162 website/public/prompts/index.html:160
-#: website/public/showcase/aegis/index.html:161
-#: website/public/showcase/ctf/index.html:160
-#: website/public/showcase/dx-ball/index.html:160
-#: website/public/showcase/index.html:160
-#: website/public/showcase/notion/index.html:160
-#: website/public/showcase/th04/index.html:160
-msgctxt "shared"
-msgid "Join Tensor on Discord"
-msgstr "加入 Tensor 的 Discord 社群"
-
-#: website/public/blog/index.html:179
-#: website/public/blog/reverse-engineering-models/index.html:179
-#: website/public/blog/touhou-reconstruction/index.html:179
-#: website/public/contributors/index.html:180
-#: website/public/examples/dino-lab/index.html:180
-#: website/public/faq/index.html:179
-#: website/public/first-investigation/index.html:179
-#: website/public/get-started/index.html:179
-#: website/public/guides/browser/index.html:179
-#: website/public/guides/index.html:179
-#: website/public/guides/javascript/index.html:179
-#: website/public/guides/native/index.html:179
-#: website/public/guides/rl-environments/index.html:179
-#: website/public/index.html:181 website/public/prompts/index.html:179
-#: website/public/showcase/aegis/index.html:180
-#: website/public/showcase/ctf/index.html:179
-#: website/public/showcase/dx-ball/index.html:179
-#: website/public/showcase/index.html:179
-#: website/public/showcase/notion/index.html:179
-#: website/public/showcase/th04/index.html:179
-msgctxt "shared"
-msgid "Follow Tensor on X"
-msgstr "在 X 上關注 Tensor"
-
-#: website/public/blog/index.html:256
+#: website/public/blog/index.html:255
 msgctxt "page:blog/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -251,8 +153,8 @@ msgstr "逆向工程的工業革命。"
 
 #: website/public/blog/touhou-reconstruction/index.html:210
 msgctxt "page:blog/touhou-reconstruction/index.html"
-msgid "By N0zoM1z0 · 10 October 2026"
-msgstr "作者 N0zoM1z0 · 2026 年 10 月 10 日"
+msgid "By Tensor · 10 October 2026"
+msgstr "作者 Tensor · 2026 年 10 月 10 日"
 
 #: website/public/blog/touhou-reconstruction/index.html:212
 msgctxt "page:blog/touhou-reconstruction/index.html"
@@ -1551,10 +1453,9 @@ msgstr "逆向工程的工業革命-Tensor"
 #: website/public/blog/touhou-reconstruction/index.html:7
 msgctxt "page:blog/touhou-reconstruction/index.html"
 msgid ""
-"N0zoM1z0 reflects on manual reverse engineering, Touhou reconstruction with "
-"AI agents, and how knowledge compounds across TH08, TH095 and PC-98 TH04."
-msgstr ""
-"N0zoM1z0 回顧從手工逆向到程式設計助手參與的東方遊戲重建，以及經驗如何在 TH08、TH095 和 PC-98 TH04 之間積累。"
+"Tensor reflects on manual reverse engineering, Touhou reconstruction with AI"
+" agents, and how knowledge compounds across TH08, TH095 and PC-98 TH04."
+msgstr "Tensor 回顧從手工逆向到程式設計助手參與的東方遊戲重建，以及經驗如何在 TH08、TH095 和 PC-98 TH04 之間積累。"
 
 #: website/public/blog/touhou-reconstruction/index.html:360
 msgctxt "page:blog/touhou-reconstruction/index.html"
@@ -1571,7 +1472,7 @@ msgctxt "page:blog/touhou-reconstruction/index.html"
 msgid "Touhou reconstruction essay"
 msgstr "東方遊戲重建隨筆"
 
-#: website/public/blog/touhou-reconstruction/index.html:1092
+#: website/public/blog/touhou-reconstruction/index.html:1091
 msgctxt "page:blog/touhou-reconstruction/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -1936,7 +1837,7 @@ msgctxt "page:examples/dino-lab/index.html"
 msgid "Copy dinosaur analysis prompt"
 msgstr "複製恐龍分析提示"
 
-#: website/public/examples/dino-lab/index.html:487
+#: website/public/examples/dino-lab/index.html:486
 msgctxt "page:examples/dino-lab/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -2498,7 +2399,7 @@ msgctxt "page:faq/index.html"
 msgid "Copy scoped setup command"
 msgstr "複製作用域設定命令"
 
-#: website/public/faq/index.html:588
+#: website/public/faq/index.html:587
 msgctxt "page:faq/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -2843,7 +2744,7 @@ msgctxt "page:first-investigation/index.html"
 msgid "Copy formatter check command"
 msgstr "複製格式化程式檢查命令"
 
-#: website/public/first-investigation/index.html:549
+#: website/public/first-investigation/index.html:548
 msgctxt "page:first-investigation/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -2861,13 +2762,11 @@ msgctxt "page:get-started/index.html"
 msgid "{ph0}Home{ph1} / Get started"
 msgstr "{ph0}首頁{ph1} / 開始使用"
 
-# Adapted from Kaoru0822's Traditional Chinese draft in PR #1737.
 #: website/public/get-started/index.html:205
 msgctxt "page:get-started/index.html"
 msgid "Set up Tensor."
 msgstr "設定 Tensor。"
 
-# Adapted from Kaoru0822's Traditional Chinese draft in PR #1737.
 #: website/public/get-started/index.html:270
 msgctxt "page:get-started/index.html"
 msgid "Open a terminal and check:"
@@ -2917,7 +2816,6 @@ msgctxt "page:get-started/index.html"
 msgid "Copy"
 msgstr "複製"
 
-# Adapted from Kaoru0822's Traditional Chinese draft in PR #1737.
 #. {ph0}: <code>node -v</code>
 #: website/public/get-started/index.html:308
 #, python-brace-format
@@ -2927,7 +2825,6 @@ msgid ""
 "run {ph0}."
 msgstr "如果要求你接受條款，請輸入 Y。關閉 PowerShell 後重新開啟，再執行 {ph0}。"
 
-# Adapted from Kaoru0822's Traditional Chinese draft in PR #1737.
 #. {ph0}: <code>nodejs</code>
 #. {ph1}: <code>node -v</code>
 #: website/public/get-started/index.html:403
@@ -2938,7 +2835,6 @@ msgid ""
 "{ph1} if you use it instead."
 msgstr "發行版提供的 {ph0} 套件通常早於 22.23.4。如果使用它，請執行 {ph1} 確認版本。"
 
-# Adapted from Kaoru0822's Traditional Chinese draft in PR #1737.
 #. {ph0}: <a href="https://nodejs.org/en/download">
 #. {ph1}: </a>
 #: website/public/get-started/index.html:409
@@ -2989,7 +2885,6 @@ msgctxt "page:get-started/index.html"
 msgid "How do I open a terminal?"
 msgstr "怎麼開啟終端？"
 
-# Adapted from Kaoru0822's Traditional Chinese draft in PR #1737.
 #. {ph0}: <strong>
 #. {ph1}: </strong>
 #. {ph2}: <em>
@@ -3042,7 +2937,6 @@ msgid ""
 msgstr ""
 "用 {ph0} {ph1} 貼上命令（macOS：{ph2} {ph3}；Linux 終端：{ph4} {ph5} {ph6}），再按 Enter。"
 
-# Adapted from Kaoru0822's Traditional Chinese draft in PR #1737.
 #: website/public/get-started/index.html:867
 msgctxt "page:get-started/index.html"
 msgid ""
@@ -3363,13 +3257,11 @@ msgid ""
 msgstr ""
 "把 Tensor 連線到程式設計助手，或用終端檢查本地 JavaScript、Electron 應用。包含配置、首次提問和原生分析後端指南。"
 
-# Adapted from Kaoru0822's Traditional Chinese draft in PR #1737.
 #: website/public/get-started/index.html:274
 msgctxt "page:get-started/index.html"
 msgid "Copy Node.js version check"
 msgstr "複製 Node.js 版本檢查命令"
 
-# Adapted from Kaoru0822's Traditional Chinese draft in PR #1737.
 #: website/public/get-started/index.html:297
 msgctxt "page:get-started/index.html"
 msgid "Copy Node.js installation command for Windows"
@@ -3421,7 +3313,7 @@ msgctxt "page:get-started/index.html"
 msgid "Copy provider diagnosis command"
 msgstr "複製提供者診斷命令"
 
-#: website/public/get-started/index.html:1866
+#: website/public/get-started/index.html:1865
 msgctxt "page:get-started/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -3862,7 +3754,7 @@ msgctxt "page:guides/browser/index.html"
 msgid "Copy read the loaded scripts"
 msgstr "複製讀取載入的指令碼"
 
-#: website/public/guides/browser/index.html:519
+#: website/public/guides/browser/index.html:518
 msgctxt "page:guides/browser/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -3998,7 +3890,7 @@ msgid ""
 "Electron CSV export and a browser request."
 msgstr "透過簡短的示例學習Tensor：本機計算，Electron CSV匯出和瀏覽器請求。"
 
-#: website/public/guides/index.html:315
+#: website/public/guides/index.html:314
 msgctxt "page:guides/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -4401,7 +4293,7 @@ msgctxt "page:guides/javascript/index.html"
 msgid "Copy static application analysis"
 msgstr "複製靜態應用程式分析"
 
-#: website/public/guides/javascript/index.html:525
+#: website/public/guides/javascript/index.html:524
 msgctxt "page:guides/javascript/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -4909,7 +4801,7 @@ msgctxt "page:guides/native/index.html"
 msgid "Copy function analysis"
 msgstr "複製函式分析"
 
-#: website/public/guides/native/index.html:525
+#: website/public/guides/native/index.html:524
 msgctxt "page:guides/native/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -5646,7 +5538,7 @@ msgctxt "page:index.html"
 msgid "Copy Calculator analysis prompt"
 msgstr "複製計算器分析提示"
 
-#: website/public/index.html:1320
+#: website/public/index.html:1319
 msgctxt "page:index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -6344,7 +6236,7 @@ msgctxt "page:showcase/aegis/index.html"
 msgid "Copy APK inspection command"
 msgstr "複製APK檢查命令"
 
-#: website/public/showcase/aegis/index.html:827
+#: website/public/showcase/aegis/index.html:826
 msgctxt "page:showcase/aegis/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -7017,7 +6909,7 @@ msgctxt "page:showcase/ctf/index.html"
 msgid "Copy CTF solver commands"
 msgstr "複製CTF求解器命令"
 
-#: website/public/showcase/ctf/index.html:789
+#: website/public/showcase/ctf/index.html:788
 msgctxt "page:showcase/ctf/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -7791,7 +7683,7 @@ msgctxt "page:showcase/dx-ball/index.html"
 msgid "Copy DX-Ball analysis command"
 msgstr "複製DX-Ball分析命令"
 
-#: website/public/showcase/dx-ball/index.html:804
+#: website/public/showcase/dx-ball/index.html:803
 msgctxt "page:showcase/dx-ball/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -7971,7 +7863,7 @@ msgstr ""
 "跟我來 Tensor 透過程式碼、數字和演示進行調查：Android身份驗證器, DX-Ball, Notion, TH04 "
 "和一個DownUnderCTFflag 檢查器。"
 
-#: website/public/showcase/index.html:350
+#: website/public/showcase/index.html:349
 msgctxt "page:showcase/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -8563,7 +8455,7 @@ msgctxt "page:showcase/notion/index.html"
 msgid "Restoring rich clipboard data on paste"
 msgstr "在貼上上還原豐富的剪貼簿資料"
 
-#: website/public/showcase/notion/index.html:643
+#: website/public/showcase/notion/index.html:642
 msgctxt "page:showcase/notion/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -9354,7 +9246,7 @@ msgctxt "page:showcase/th04/index.html"
 msgid "Copy readable aimed-ring calculation"
 msgstr "複製可讀瞄準環計算"
 
-#: website/public/showcase/th04/index.html:814
+#: website/public/showcase/th04/index.html:813
 msgctxt "page:showcase/th04/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -9820,7 +9712,6 @@ msgstr "相同間距：256÷16=16角度單位=22.5°"
 #: website/public/blog/index.html:125
 #: website/public/blog/reverse-engineering-models/index.html:125
 #: website/public/blog/touhou-reconstruction/index.html:125
-#: website/public/contributors/index.html:126
 #: website/public/examples/dino-lab/index.html:126
 #: website/public/faq/index.html:125
 #: website/public/first-investigation/index.html:125
@@ -9844,7 +9735,6 @@ msgstr "案例展示"
 #: website/public/blog/index.html:126
 #: website/public/blog/reverse-engineering-models/index.html:126
 #: website/public/blog/touhou-reconstruction/index.html:126
-#: website/public/contributors/index.html:127
 #: website/public/examples/dino-lab/index.html:127
 #: website/public/faq/index.html:126
 #: website/public/first-investigation/index.html:126
@@ -9868,7 +9758,6 @@ msgstr "部落格"
 #: website/public/blog/index.html:123
 #: website/public/blog/reverse-engineering-models/index.html:123
 #: website/public/blog/touhou-reconstruction/index.html:123
-#: website/public/contributors/index.html:124
 #: website/public/examples/dino-lab/index.html:124
 #: website/public/faq/index.html:123
 #: website/public/first-investigation/index.html:123
@@ -9892,7 +9781,6 @@ msgstr "開始使用"
 #: website/public/blog/index.html:127
 #: website/public/blog/reverse-engineering-models/index.html:127
 #: website/public/blog/touhou-reconstruction/index.html:127
-#: website/public/contributors/index.html:128
 #: website/public/examples/dino-lab/index.html:128
 #: website/public/faq/index.html:127
 #: website/public/first-investigation/index.html:127
@@ -9913,10 +9801,32 @@ msgctxt "shared"
 msgid "Guides"
 msgstr "指南"
 
+#: website/public/blog/index.html:247
+#: website/public/blog/reverse-engineering-models/index.html:886
+#: website/public/blog/touhou-reconstruction/index.html:1083
+#: website/public/examples/dino-lab/index.html:478
+#: website/public/faq/index.html:579
+#: website/public/first-investigation/index.html:540
+#: website/public/get-started/index.html:1857
+#: website/public/guides/browser/index.html:510
+#: website/public/guides/index.html:306
+#: website/public/guides/javascript/index.html:516
+#: website/public/guides/native/index.html:516
+#: website/public/guides/rl-environments/index.html:503
+#: website/public/index.html:1311 website/public/prompts/index.html:1533
+#: website/public/showcase/aegis/index.html:818
+#: website/public/showcase/ctf/index.html:780
+#: website/public/showcase/dx-ball/index.html:795
+#: website/public/showcase/index.html:341
+#: website/public/showcase/notion/index.html:634
+#: website/public/showcase/th04/index.html:805
+msgctxt "shared"
+msgid "Source"
+msgstr "原始碼"
+
 #: website/public/blog/index.html:248
 #: website/public/blog/reverse-engineering-models/index.html:887
 #: website/public/blog/touhou-reconstruction/index.html:1084
-#: website/public/contributors/index.html:1135
 #: website/public/examples/dino-lab/index.html:479
 #: website/public/faq/index.html:580
 #: website/public/first-investigation/index.html:541
@@ -9934,13 +9844,12 @@ msgstr "指南"
 #: website/public/showcase/notion/index.html:635
 #: website/public/showcase/th04/index.html:806
 msgctxt "shared"
-msgid "Source"
-msgstr "原始碼"
+msgid "MIT license"
+msgstr "MIT 許可證"
 
 #: website/public/blog/index.html:249
 #: website/public/blog/reverse-engineering-models/index.html:888
 #: website/public/blog/touhou-reconstruction/index.html:1085
-#: website/public/contributors/index.html:1136
 #: website/public/examples/dino-lab/index.html:480
 #: website/public/faq/index.html:581
 #: website/public/first-investigation/index.html:542
@@ -9958,13 +9867,12 @@ msgstr "原始碼"
 #: website/public/showcase/notion/index.html:636
 #: website/public/showcase/th04/index.html:807
 msgctxt "shared"
-msgid "MIT license"
-msgstr "MIT 許可證"
+msgid "Join the community"
+msgstr "加入社群"
 
 #: website/public/blog/index.html:250
 #: website/public/blog/reverse-engineering-models/index.html:889
 #: website/public/blog/touhou-reconstruction/index.html:1086
-#: website/public/contributors/index.html:1137
 #: website/public/examples/dino-lab/index.html:481
 #: website/public/faq/index.html:582
 #: website/public/first-investigation/index.html:543
@@ -9981,30 +9889,6 @@ msgstr "MIT 許可證"
 #: website/public/showcase/index.html:344
 #: website/public/showcase/notion/index.html:637
 #: website/public/showcase/th04/index.html:808
-msgctxt "shared"
-msgid "Join the community"
-msgstr "加入社群"
-
-#: website/public/blog/index.html:251
-#: website/public/blog/reverse-engineering-models/index.html:890
-#: website/public/blog/touhou-reconstruction/index.html:1087
-#: website/public/contributors/index.html:1138
-#: website/public/examples/dino-lab/index.html:482
-#: website/public/faq/index.html:583
-#: website/public/first-investigation/index.html:544
-#: website/public/get-started/index.html:1861
-#: website/public/guides/browser/index.html:514
-#: website/public/guides/index.html:310
-#: website/public/guides/javascript/index.html:520
-#: website/public/guides/native/index.html:520
-#: website/public/guides/rl-environments/index.html:507
-#: website/public/index.html:1315 website/public/prompts/index.html:1537
-#: website/public/showcase/aegis/index.html:822
-#: website/public/showcase/ctf/index.html:784
-#: website/public/showcase/dx-ball/index.html:799
-#: website/public/showcase/index.html:345
-#: website/public/showcase/notion/index.html:638
-#: website/public/showcase/th04/index.html:809
 msgctxt "shared"
 msgid "Follow us on X"
 msgstr "在 X 上關注我們"
@@ -10879,8 +10763,8 @@ msgstr "從 Touhou 重建的經驗，探討通用模型、專用模型，以及�
 
 #: website/public/blog/index.html:220
 msgctxt "page:blog/index.html"
-msgid "By N0zoM1z0 · 13 October 2026"
-msgstr "作者 N0zoM1z0 · 2026 年 10 月 13 日"
+msgid "By Tensor · 13 October 2026"
+msgstr "作者 Tensor · 2026 年 10 月 13 日"
 
 #: website/public/blog/reverse-engineering-models/index.html:113
 msgctxt "page:blog/reverse-engineering-models/index.html"
@@ -10911,8 +10795,8 @@ msgstr "逆向工程需要更大的模型嗎？"
 
 #: website/public/blog/reverse-engineering-models/index.html:209
 msgctxt "page:blog/reverse-engineering-models/index.html"
-msgid "By N0zoM1z0 · 13 October 2026"
-msgstr "作者 N0zoM1z0 · 2026 年 10 月 13 日"
+msgid "By Tensor · 13 October 2026"
+msgstr "作者 Tensor · 2026 年 10 月 13 日"
 
 #: website/public/blog/reverse-engineering-models/index.html:211
 msgctxt "page:blog/reverse-engineering-models/index.html"
@@ -11977,7 +11861,7 @@ msgctxt "page:blog/reverse-engineering-models/index.html"
 msgid "Selected reconstruction experiments"
 msgstr "重建實驗選例"
 
-#: website/public/blog/reverse-engineering-models/index.html:895
+#: website/public/blog/reverse-engineering-models/index.html:894
 msgctxt "page:blog/reverse-engineering-models/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -13584,122 +13468,6 @@ msgid ""
 "to the code."
 msgstr "使用 Tensor 和我已設定的分析工具檢查 {ph0}。列出其中的函式和字串，然後說明處理使用者輸入的部分，並提供程式碼引用。"
 
-#: website/public/blog/index.html:247
-#: website/public/blog/reverse-engineering-models/index.html:886
-#: website/public/blog/touhou-reconstruction/index.html:1083
-#: website/public/contributors/index.html:1134
-#: website/public/examples/dino-lab/index.html:478
-#: website/public/faq/index.html:579
-#: website/public/first-investigation/index.html:540
-#: website/public/get-started/index.html:1857
-#: website/public/guides/browser/index.html:510
-#: website/public/guides/index.html:306
-#: website/public/guides/javascript/index.html:516
-#: website/public/guides/native/index.html:516
-#: website/public/guides/rl-environments/index.html:503
-#: website/public/index.html:1311 website/public/prompts/index.html:1533
-#: website/public/showcase/aegis/index.html:818
-#: website/public/showcase/ctf/index.html:780
-#: website/public/showcase/dx-ball/index.html:795
-#: website/public/showcase/index.html:341
-#: website/public/showcase/notion/index.html:634
-#: website/public/showcase/th04/index.html:805
-msgctxt "shared"
-msgid "Contributors"
-msgstr "貢獻者"
-
-#: website/public/contributors/index.html:114
-msgctxt "page:contributors/index.html"
-msgid "Skip to content"
-msgstr "跳轉到內容"
-
-#. {ph0}: <a href="../">
-#. {ph1}: </a>
-#: website/public/contributors/index.html:205
-#, python-brace-format
-msgctxt "page:contributors/index.html"
-msgid "{ph0}Home{ph1} / Contributors"
-msgstr "{ph0}首頁{ph1} / 貢獻者"
-
-#: website/public/contributors/index.html:206
-msgctxt "page:contributors/index.html"
-msgid "Built together."
-msgstr "一起打造。"
-
-#: website/public/contributors/index.html:207
-msgctxt "page:contributors/index.html"
-msgid "Thank you to everyone who helps make Tensor better."
-msgstr "感謝每一位讓 Tensor 變得更好的人。"
-
-#: website/public/contributors/index.html:208
-msgctxt "page:contributors/index.html"
-msgid ""
-"Code, documentation, tests, translations and ideas — there are many ways to "
-"contribute."
-msgstr "程式碼、文件、測試、翻譯和想法——你可以用許多方式參與。"
-
-#: website/public/contributors/index.html:213
-msgctxt "page:contributors/index.html"
-msgid "How to contribute"
-msgstr "如何參與貢獻"
-
-#: website/public/contributors/index.html:218
-msgctxt "page:contributors/index.html"
-msgid "Join the conversation →"
-msgstr "加入討論 →"
-
-#: website/public/contributors/index.html:228
-msgctxt "page:contributors/index.html"
-msgid "Contributors"
-msgstr "貢獻者"
-
-#: website/public/contributors/index.html:230
-msgctxt "page:contributors/index.html"
-msgid "Find a contributor"
-msgstr "尋找貢獻者"
-
-#. {ph0}: <a href="https://github.com/tensor-9/tensor/graphs/contributors">
-#. {ph1}: </a>
-#. {ph2}: <time datetime="2026-10-15" translate="no">2026-10-15</time>
-#: website/public/contributors/index.html:1117
-#, python-brace-format
-msgctxt "page:contributors/index.html"
-msgid "From {ph0}GitHub’s contributor list{ph1} · Updated {ph2}."
-msgstr "來自 {ph0}GitHub 貢獻者名單{ph1} · 更新於 {ph2}。"
-
-#: website/public/contributors/index.html:1122
-msgctxt "page:contributors/index.html"
-msgid "No matching contributors. Try another username."
-msgstr "找不到符合的貢獻者。試試其他使用者名稱。"
-
-#: website/public/contributors/index.html:6
-msgctxt "page:contributors/index.html"
-msgid "Contributors · Tensor"
-msgstr "貢獻者 · Tensor"
-
-#: website/public/contributors/index.html:7
-msgctxt "page:contributors/index.html"
-msgid ""
-"Meet the people who contribute code, documentation, tests and ideas to "
-"Tensor."
-msgstr "認識為 Tensor 貢獻程式碼、文件、測試和想法的人。"
-
-#: website/public/contributors/index.html:231
-msgctxt "page:contributors/index.html"
-msgid "GitHub username"
-msgstr "GitHub 使用者名稱"
-
-#: website/public/contributors/index.html:1143
-msgctxt "page:contributors/index.html"
-msgid "Back to top"
-msgstr "回到頂部"
-
-#: website/public/assets/contributors.js:21
-#, python-brace-format
-msgctxt "runtime"
-msgid "Contributors: {count}"
-msgstr "貢獻者: {count}"
-
 #: website/public/guides/index.html:279
 msgctxt "page:guides/index.html"
 msgid "RL environments"
@@ -14149,7 +13917,7 @@ msgctxt "page:guides/rl-environments/index.html"
 msgid "Copy task prompt"
 msgstr ""
 
-#: website/public/guides/rl-environments/index.html:512
+#: website/public/guides/rl-environments/index.html:511
 msgctxt "page:guides/rl-environments/index.html"
 msgid "Back to top"
 msgstr ""
@@ -14334,48 +14102,6 @@ msgctxt "page:index.html"
 msgid "Methods and reconstruction notes."
 msgstr "方法與軟體重建筆記。"
 
-#: website/public/blog/index.html:85 website/public/blog/index.html:98
-#: website/public/blog/reverse-engineering-models/index.html:85
-#: website/public/blog/reverse-engineering-models/index.html:98
-#: website/public/blog/touhou-reconstruction/index.html:85
-#: website/public/blog/touhou-reconstruction/index.html:98
-#: website/public/contributors/index.html:85
-#: website/public/contributors/index.html:98
-#: website/public/examples/dino-lab/index.html:85
-#: website/public/examples/dino-lab/index.html:98
-#: website/public/faq/index.html:85 website/public/faq/index.html:98
-#: website/public/first-investigation/index.html:85
-#: website/public/first-investigation/index.html:98
-#: website/public/get-started/index.html:85
-#: website/public/get-started/index.html:98
-#: website/public/guides/browser/index.html:85
-#: website/public/guides/browser/index.html:98
-#: website/public/guides/index.html:85 website/public/guides/index.html:98
-#: website/public/guides/javascript/index.html:85
-#: website/public/guides/javascript/index.html:98
-#: website/public/guides/native/index.html:85
-#: website/public/guides/native/index.html:98
-#: website/public/guides/rl-environments/index.html:85
-#: website/public/guides/rl-environments/index.html:98
-#: website/public/index.html:85 website/public/index.html:98
-#: website/public/prompts/index.html:85 website/public/prompts/index.html:98
-#: website/public/showcase/aegis/index.html:85
-#: website/public/showcase/aegis/index.html:98
-#: website/public/showcase/ctf/index.html:85
-#: website/public/showcase/ctf/index.html:98
-#: website/public/showcase/dx-ball/index.html:85
-#: website/public/showcase/dx-ball/index.html:98
-#: website/public/showcase/index.html:85 website/public/showcase/index.html:98
-#: website/public/showcase/notion/index.html:85
-#: website/public/showcase/notion/index.html:98
-#: website/public/showcase/th04/index.html:85
-#: website/public/showcase/th04/index.html:98
-msgctxt "shared"
-msgid ""
-"Tensor: Find out how software works. Reverse engineering with your coding "
-"agent."
-msgstr "Tensor-瞭解軟體的工作原理。 逆向工程與你的程式設計助手."
-
 #: website/public/index.html:362
 msgctxt "page:index.html"
 msgid ""
@@ -14528,7 +14254,6 @@ msgstr ""
 #: website/public/blog/index.html:124
 #: website/public/blog/reverse-engineering-models/index.html:124
 #: website/public/blog/touhou-reconstruction/index.html:124
-#: website/public/contributors/index.html:125
 #: website/public/examples/dino-lab/index.html:125
 #: website/public/faq/index.html:124
 #: website/public/first-investigation/index.html:124
@@ -16212,10 +15937,290 @@ msgctxt "page:prompts/index.html"
 msgid "Copy the reconstruct an application workflow"
 msgstr ""
 
-#: website/public/prompts/index.html:1542
+#: website/public/prompts/index.html:1541
 msgctxt "page:prompts/index.html"
 msgid "Back to top"
 msgstr ""
+
+#. {ph0}: <span class="brand-name">
+#. {ph1}: </span >
+#. {ph2}: <span class="brand-caption" data-i18n-skip>Reverse Engineer
+#. Anything</span>
+#: website/public/blog/index.html:118
+#: website/public/blog/reverse-engineering-models/index.html:118
+#: website/public/blog/touhou-reconstruction/index.html:118
+#: website/public/examples/dino-lab/index.html:119
+#: website/public/faq/index.html:118
+#: website/public/first-investigation/index.html:118
+#: website/public/get-started/index.html:118
+#: website/public/guides/browser/index.html:118
+#: website/public/guides/index.html:118
+#: website/public/guides/javascript/index.html:118
+#: website/public/guides/native/index.html:118
+#: website/public/guides/rl-environments/index.html:118
+#: website/public/index.html:120 website/public/prompts/index.html:118
+#: website/public/showcase/aegis/index.html:119
+#: website/public/showcase/ctf/index.html:118
+#: website/public/showcase/dx-ball/index.html:118
+#: website/public/showcase/index.html:118
+#: website/public/showcase/notion/index.html:118
+#: website/public/showcase/th04/index.html:118
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}Tensor RE Tool{ph1}{ph2}"
+msgstr "{ph0}Tensor RE Tool{ph1}{ph2}"
+
+#: website/public/blog/index.html:244
+#: website/public/blog/reverse-engineering-models/index.html:883
+#: website/public/blog/touhou-reconstruction/index.html:1080
+#: website/public/examples/dino-lab/index.html:475
+#: website/public/faq/index.html:576
+#: website/public/first-investigation/index.html:537
+#: website/public/get-started/index.html:1854
+#: website/public/guides/browser/index.html:507
+#: website/public/guides/index.html:303
+#: website/public/guides/javascript/index.html:513
+#: website/public/guides/native/index.html:513
+#: website/public/guides/rl-environments/index.html:500
+#: website/public/index.html:1308 website/public/prompts/index.html:1530
+#: website/public/showcase/aegis/index.html:815
+#: website/public/showcase/ctf/index.html:777
+#: website/public/showcase/dx-ball/index.html:792
+#: website/public/showcase/index.html:338
+#: website/public/showcase/notion/index.html:631
+#: website/public/showcase/th04/index.html:802
+msgctxt "shared"
+msgid "Tensor RE Tool · Reverse Engineer Anything"
+msgstr "Tensor RE Tool · Reverse Engineer Anything"
+
+#: website/public/blog/index.html:85 website/public/blog/index.html:98
+#: website/public/blog/reverse-engineering-models/index.html:85
+#: website/public/blog/reverse-engineering-models/index.html:98
+#: website/public/blog/touhou-reconstruction/index.html:85
+#: website/public/blog/touhou-reconstruction/index.html:98
+#: website/public/examples/dino-lab/index.html:85
+#: website/public/examples/dino-lab/index.html:98
+#: website/public/faq/index.html:85 website/public/faq/index.html:98
+#: website/public/first-investigation/index.html:85
+#: website/public/first-investigation/index.html:98
+#: website/public/get-started/index.html:85
+#: website/public/get-started/index.html:98
+#: website/public/guides/browser/index.html:85
+#: website/public/guides/browser/index.html:98
+#: website/public/guides/index.html:85 website/public/guides/index.html:98
+#: website/public/guides/javascript/index.html:85
+#: website/public/guides/javascript/index.html:98
+#: website/public/guides/native/index.html:85
+#: website/public/guides/native/index.html:98
+#: website/public/guides/rl-environments/index.html:85
+#: website/public/guides/rl-environments/index.html:98
+#: website/public/index.html:85 website/public/index.html:98
+#: website/public/prompts/index.html:85 website/public/prompts/index.html:98
+#: website/public/showcase/aegis/index.html:85
+#: website/public/showcase/aegis/index.html:98
+#: website/public/showcase/ctf/index.html:85
+#: website/public/showcase/ctf/index.html:98
+#: website/public/showcase/dx-ball/index.html:85
+#: website/public/showcase/dx-ball/index.html:98
+#: website/public/showcase/index.html:85 website/public/showcase/index.html:98
+#: website/public/showcase/notion/index.html:85
+#: website/public/showcase/notion/index.html:98
+#: website/public/showcase/th04/index.html:85
+#: website/public/showcase/th04/index.html:98
+msgctxt "shared"
+msgid ""
+"Tensor RE Tool: Find out how software works. Reverse engineering with your "
+"coding agent."
+msgstr "Tensor RE Tool-瞭解軟體的工作原理。 逆向工程與你的程式設計助手."
+
+#: website/public/blog/index.html:118
+#: website/public/blog/reverse-engineering-models/index.html:118
+#: website/public/blog/touhou-reconstruction/index.html:118
+#: website/public/examples/dino-lab/index.html:119
+#: website/public/faq/index.html:118
+#: website/public/first-investigation/index.html:118
+#: website/public/get-started/index.html:118
+#: website/public/guides/browser/index.html:118
+#: website/public/guides/index.html:118
+#: website/public/guides/javascript/index.html:118
+#: website/public/guides/native/index.html:118
+#: website/public/guides/rl-environments/index.html:118
+#: website/public/index.html:120 website/public/prompts/index.html:118
+#: website/public/showcase/aegis/index.html:119
+#: website/public/showcase/ctf/index.html:118
+#: website/public/showcase/dx-ball/index.html:118
+#: website/public/showcase/index.html:118
+#: website/public/showcase/notion/index.html:118
+#: website/public/showcase/th04/index.html:118
+msgctxt "shared"
+msgid "Tensor RE Tool home"
+msgstr "Tensor RE Tool 首頁"
+
+#: website/public/blog/index.html:140
+#: website/public/blog/reverse-engineering-models/index.html:140
+#: website/public/blog/touhou-reconstruction/index.html:140
+#: website/public/examples/dino-lab/index.html:141
+#: website/public/faq/index.html:140
+#: website/public/first-investigation/index.html:140
+#: website/public/get-started/index.html:140
+#: website/public/guides/browser/index.html:140
+#: website/public/guides/index.html:140
+#: website/public/guides/javascript/index.html:140
+#: website/public/guides/native/index.html:140
+#: website/public/guides/rl-environments/index.html:140
+#: website/public/index.html:142 website/public/prompts/index.html:140
+#: website/public/showcase/aegis/index.html:141
+#: website/public/showcase/ctf/index.html:140
+#: website/public/showcase/dx-ball/index.html:140
+#: website/public/showcase/index.html:140
+#: website/public/showcase/notion/index.html:140
+#: website/public/showcase/th04/index.html:140
+msgctxt "shared"
+msgid "Tensor RE Tool on GitHub"
+msgstr "在 GitHub 檢視 Tensor RE Tool"
+
+#: website/public/blog/index.html:160
+#: website/public/blog/reverse-engineering-models/index.html:160
+#: website/public/blog/touhou-reconstruction/index.html:160
+#: website/public/examples/dino-lab/index.html:161
+#: website/public/faq/index.html:160
+#: website/public/first-investigation/index.html:160
+#: website/public/get-started/index.html:160
+#: website/public/guides/browser/index.html:160
+#: website/public/guides/index.html:160
+#: website/public/guides/javascript/index.html:160
+#: website/public/guides/native/index.html:160
+#: website/public/guides/rl-environments/index.html:160
+#: website/public/index.html:162 website/public/prompts/index.html:160
+#: website/public/showcase/aegis/index.html:161
+#: website/public/showcase/ctf/index.html:160
+#: website/public/showcase/dx-ball/index.html:160
+#: website/public/showcase/index.html:160
+#: website/public/showcase/notion/index.html:160
+#: website/public/showcase/th04/index.html:160
+msgctxt "shared"
+msgid "Join Tensor RE Tool on Discord"
+msgstr "加入 Tensor RE Tool 的 Discord 社群"
+
+#: website/public/blog/index.html:179
+#: website/public/blog/reverse-engineering-models/index.html:179
+#: website/public/blog/touhou-reconstruction/index.html:179
+#: website/public/examples/dino-lab/index.html:180
+#: website/public/faq/index.html:179
+#: website/public/first-investigation/index.html:179
+#: website/public/get-started/index.html:179
+#: website/public/guides/browser/index.html:179
+#: website/public/guides/index.html:179
+#: website/public/guides/javascript/index.html:179
+#: website/public/guides/native/index.html:179
+#: website/public/guides/rl-environments/index.html:179
+#: website/public/index.html:181 website/public/prompts/index.html:179
+#: website/public/showcase/aegis/index.html:180
+#: website/public/showcase/ctf/index.html:179
+#: website/public/showcase/dx-ball/index.html:179
+#: website/public/showcase/index.html:179
+#: website/public/showcase/notion/index.html:179
+#: website/public/showcase/th04/index.html:179
+msgctxt "shared"
+msgid "Follow Tensor RE Tool on X"
+msgstr "在 X 上關注 Tensor RE Tool"
+
+#~ msgctxt "shared"
+#~ msgid "Tensor home"
+#~ msgstr "Tensor 首頁"
+
+#~ msgctxt "shared"
+#~ msgid "Tensor on GitHub"
+#~ msgstr "在 GitHub 檢視 Tensor"
+
+#~ msgctxt "shared"
+#~ msgid "Join Tensor on Discord"
+#~ msgstr "加入 Tensor 的 Discord 社群"
+
+#~ msgctxt "shared"
+#~ msgid "Follow Tensor on X"
+#~ msgstr "在 X 上關注 Tensor"
+
+#~ msgctxt "shared"
+#~ msgid "Contributors"
+#~ msgstr "貢獻者"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Skip to content"
+#~ msgstr "跳轉到內容"
+
+#, python-brace-format
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "{ph0}Home{ph1} / Contributors"
+#~ msgstr "{ph0}首頁{ph1} / 貢獻者"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Built together."
+#~ msgstr "一起打造。"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Thank you to everyone who helps make Tensor better."
+#~ msgstr "感謝每一位讓 Tensor 變得更好的人。"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid ""
+#~ "Code, documentation, tests, translations and ideas — there are many ways to "
+#~ "contribute."
+#~ msgstr "程式碼、文件、測試、翻譯和想法——你可以用許多方式參與。"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "How to contribute"
+#~ msgstr "如何參與貢獻"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Join the conversation →"
+#~ msgstr "加入討論 →"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Contributors"
+#~ msgstr "貢獻者"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Find a contributor"
+#~ msgstr "尋找貢獻者"
+
+#, python-brace-format
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "From {ph0}GitHub’s contributor list{ph1} · Updated {ph2}."
+#~ msgstr "來自 {ph0}GitHub 貢獻者名單{ph1} · 更新於 {ph2}。"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "No matching contributors. Try another username."
+#~ msgstr "找不到符合的貢獻者。試試其他使用者名稱。"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Contributors · Tensor"
+#~ msgstr "貢獻者 · Tensor"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid ""
+#~ "Meet the people who contribute code, documentation, tests and ideas to "
+#~ "Tensor."
+#~ msgstr "認識為 Tensor 貢獻程式碼、文件、測試和想法的人。"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "GitHub username"
+#~ msgstr "GitHub 使用者名稱"
+
+#~ msgctxt "page:contributors/index.html"
+#~ msgid "Back to top"
+#~ msgstr "回到頂部"
+
+#, python-brace-format
+#~ msgctxt "runtime"
+#~ msgid "Contributors: {count}"
+#~ msgstr "貢獻者: {count}"
+
+#~ msgctxt "shared"
+#~ msgid ""
+#~ "Tensor: Find out how software works. Reverse engineering with your coding "
+#~ "agent."
+#~ msgstr "Tensor-瞭解軟體的工作原理。 逆向工程與你的程式設計助手."
 
 #, python-brace-format
 #~ msgctxt "page:get-started/index.html"
@@ -16783,7 +16788,6 @@ msgstr ""
 #~ "terminal, open it again, then:"
 #~ msgstr "安裝程式需要 {ph0} 和 {ph1}（Debian/Ubuntu 上用 {ph2} 安裝）。關閉終端，重新開啟，然後執行："
 
-# Adapted from Kaoru0822's Traditional Chinese draft in PR #1737.
 #~ msgctxt "page:get-started/index.html"
 #~ msgid ""
 #~ "Connect Tensor to your coding agent, or inspect a local app from your "
@@ -16822,7 +16826,6 @@ msgstr ""
 #~ msgid "Connect your coding agent"
 #~ msgstr "連線程式設計助手"
 
-# Adapted from Kaoru0822's Traditional Chinese draft in PR #1737.
 #~ msgctxt "page:get-started/index.html"
 #~ msgid ""
 #~ "Run setup to connect Tensor to your coding agent. Client choices include "
@@ -17022,7 +17025,6 @@ msgstr ""
 #~ msgid "Check one client"
 #~ msgstr "檢查一個客戶端"
 
-# Adapted from Kaoru0822's Traditional Chinese draft in PR #1737.
 #~ msgctxt "page:get-started/index.html"
 #~ msgid "Copy PowerShell execution policy command"
 #~ msgstr "複製 PowerShell 執行原則命令"
@@ -17122,8 +17124,8 @@ msgstr ""
 #~ msgstr "想深入瞭解？{ph0}閱讀部落格 →{ph1}"
 
 #~ msgctxt "page:blog/index.html"
-#~ msgid "By N0zoM1z0 · 13 October 2026 · Draft for review"
-#~ msgstr "作者 N0zoM1z0 · 2026 年 10 月 13 日 · 待審草稿"
+#~ msgid "By Tensor · 13 October 2026 · Draft for review"
+#~ msgstr "作者 Tensor · 2026 年 10 月 13 日 · 待審草稿"
 
 #~ msgctxt "page:index.html"
 #~ msgid "Setup guide"
