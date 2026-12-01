@@ -87,7 +87,7 @@ const workspaceFixture = await VerifierFixture.open({
 const workspace = workspaceFixture.path;
 const project = join(workspace, "project");
 const target = join(workspace, "tensor-loader-relocation.elf");
-const provider = join(workspace, "librea-loader-provider.so");
+const provider = join(workspace, "libtensor-loader-provider.so");
 const fixture = fileURLToPath(
   new URL("../tests/conformance/ghidra/loader-relocation.c", import.meta.url),
 );

@@ -28,7 +28,7 @@ The recorded 526-byte block contains:
 - `50` and five final literal bytes.
 
 The decoded size is 1,031 bytes and its SHA-256 is
-`ac458e50176297b4a25ed74385e7781a8a8dca03177d89224f08799c4356645e`.
+`e1d07b4cdcd309d23f0f47fe9af01221cea8dee08b4cbe35bc6fcbd81ca8709d`.
 
 The CLI regression puts this raw block into the existing synthetic UnityFS
 carrier, leaving the directory uncompressed. It verifies the member's

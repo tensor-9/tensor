@@ -42,12 +42,12 @@ const extendedFirstAtomLength = (): Buffer => {
   expect(
     Buffer.compare(
       control.subarray(payloadOffset + 4, payloadOffset + 6),
-      Buffer.from([0x08, 0x10]),
+      Buffer.from([0x08, 0x13]),
     ),
   ).toBe(0);
   const payload = Buffer.concat([
     control.subarray(payloadOffset, payloadOffset + 4),
-    Buffer.from([0x18, 0x00, 0x10]),
+    Buffer.from([0x18, 0x00, 0x13]),
     control.subarray(payloadOffset + 6, payloadEnd),
   ]);
   const paddingBytes = (4 - (payload.length % 4)) % 4;
@@ -316,8 +316,9 @@ cliTest(
     expect(extended.normalized_result.imports).toEqual(
       control.normalized_result.imports,
     );
+    // The extended tag spends one extra byte, and the chunk padding follows the size.
     expect(extended.normalized_result.artifact.bytes).toBe(
-      control.normalized_result.artifact.bytes,
+      control.normalized_result.artifact.bytes + 4,
     );
     expect(extended.normalized_result.artifact.sha256).not.toBe(
       control.normalized_result.artifact.sha256,

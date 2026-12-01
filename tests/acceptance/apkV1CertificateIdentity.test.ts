@@ -34,7 +34,7 @@ const byKey = tlv(
   0x30,
   tlv(0x02, Uint8Array.of(3)),
   // SubjectKeyIdentifier of the independently produced OpenSSL leaf fixture.
-  tlv(0x80, Buffer.from("eeee4ca425e9750d7ab95429abcc7c66a10869f8", "hex")),
+  tlv(0x80, Buffer.from("017713490d6957e28e3cb4a69389e9bb5752a9db", "hex")),
   tlv(0x30, oid(OID_SHA256)),
   tlv(0x30, oid(OID_ECDSA_SHA256)),
   tlv(0x04, Uint8Array.of(1, 2, 3)),

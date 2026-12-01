@@ -18052,7 +18052,7 @@ msgstr ""
 
 #~ msgctxt "page:index.html"
 #~ msgid "Follow @tensortools on X"
-#~ msgstr "@ Reatools na X"
+#~ msgstr "@tensortools na X"
 
 #, python-brace-format
 #~ msgctxt "page:index.html"

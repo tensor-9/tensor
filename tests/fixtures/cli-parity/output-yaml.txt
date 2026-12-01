@@ -4,14 +4,14 @@ exit: 0
 normalized_result:
   blocks:
     - offset: 0
-      length: 20
-      entropy: 4.3219
+      length: 23
+      entropy: 4.1757
   thresholds:
     high: 7.2
     low: 1
   window:
     offset: 0
-    length: 20
+    length: 23
 
 <end>
 --- stderr

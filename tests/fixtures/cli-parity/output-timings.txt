@@ -4,7 +4,7 @@ exit: 0
 normalized_result:
   window:
     offset: 0
-    length: 20
+    length: 23
 <end>
 --- stderr
 {"tensor_timings":{"version":1,"command_ms":<ms>}}

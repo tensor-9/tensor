@@ -86,7 +86,7 @@ const transport = new StdioClientTransport({
 // The MCP server child reads files under the root until it has exited.
 root.releaseAfter(() => client.close());
 root.releaseAfter(() => transport.close());
-// Independently synthesize 9600-baud 8N1 samples at 1 MHz: bytes 52 45 41.
+// Independently synthesize 9600-baud 8N1 samples at 1 MHz: the ASCII payload below.
 const lines = [
   "$timescale 1 us $end",
   "$scope module logic $end",
@@ -97,7 +97,8 @@ const lines = [
   "1!",
 ];
 let tick = 1000;
-for (const byte of Buffer.from("Tensor")) {
+const payload = Buffer.from("Tensor");
+for (const byte of payload) {
   for (const bit of [
     0,
     ...Array.from({ length: 8 }, (_, i) => (byte >> i) & 1),
@@ -143,10 +144,12 @@ await withVerifierFixture(root, async () => {
       requireMcpOutput(response, "decode_signal_recording"),
     );
     const report = evidence.normalized_result;
-    for (const byte of ["52", "45", "41"])
+    for (const byte of payload)
       assert.match(
         report.annotations_text,
-        new RegExp(`\\d+-\\d+ uart-1: ${byte}\\n`),
+        new RegExp(
+          `\\d+-\\d+ uart-1: ${byte.toString(16).padStart(2, "0").toUpperCase()}\\n`,
+        ),
       );
     assert.equal(
       report.artifact.sha256,

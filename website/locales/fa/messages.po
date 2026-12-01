@@ -17850,7 +17850,7 @@ msgstr ""
 
 #~ msgctxt "page:index.html"
 #~ msgid "Follow @tensortools on X"
-#~ msgstr "@Reatools را در X دنبال کنید"
+#~ msgstr "@tensortools را در X دنبال کنید"
 
 #, python-brace-format
 #~ msgctxt "page:index.html"
