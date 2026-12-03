@@ -3535,12 +3535,6 @@ h4 {
 .cp-hero-inner {
   padding-block: clamp(2.5rem, 6vw, 5rem) clamp(2rem, 4vw, 3rem);
 }
-.cp-hero-logo {
-  display: block;
-  inline-size: clamp(9.5rem, 24vw, 19rem);
-  block-size: auto;
-  margin-block-end: clamp(1.5rem, 3.5vw, 2.6rem);
-}
 .cp-eyebrow {
   display: flex;
   flex-wrap: wrap;
@@ -4175,5 +4169,96 @@ html.mo-booting {
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
+  }
+}
+
+/* Interaction layer ----------------------------------------------------- */
+/* Reading position: a hairline that fills as the document scrolls, sitting
+   on the header rule so it reads as part of the page's grid. */
+.mo-progress {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline: 0;
+  z-index: 9997;
+  block-size: 2px;
+  background: transparent;
+  pointer-events: none;
+}
+.mo-progress span {
+  display: block;
+  block-size: 100%;
+  background: var(--ink);
+  opacity: 0.35;
+  transform: scaleX(var(--mo-progress, 0));
+  transform-origin: 0 50%;
+}
+html[dir="rtl"] .mo-progress span {
+  transform-origin: 100% 50%;
+}
+
+/* Navigation links draw their own underline, like a line being marked up. */
+.navigation a {
+  position: relative;
+}
+.navigation a::after {
+  content: "";
+  position: absolute;
+  inset-block-end: -0.35rem;
+  inset-inline: 0;
+  block-size: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.navigation a:hover::after,
+.navigation a:focus-visible::after,
+.navigation a[aria-current="page"]::after {
+  transform: scaleX(1);
+}
+
+/* Cards: a scan line passes over the surface while it is being read. */
+.cp-card {
+  position: relative;
+  overflow: hidden;
+}
+.cp-card::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  inset-block-start: 0;
+  block-size: 1px;
+  background: var(--page);
+  opacity: 0;
+  pointer-events: none;
+}
+.cp-card:hover::after,
+.cp-card:focus-within::after {
+  opacity: 0.55;
+  animation: mo-scan 1.05s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+@keyframes mo-scan {
+  from {
+    inset-block-start: 0;
+  }
+  to {
+    inset-block-start: calc(100% - 2px);
+  }
+}
+
+/* Text that is decoding keeps a steady rhythm while it resolves. */
+.mo-decoding {
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cp-card:hover::after,
+  .cp-card:focus-within::after {
+    animation: none;
+    opacity: 0;
+  }
+  .navigation a::after {
+    transition: none;
   }
 }

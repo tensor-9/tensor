@@ -1,5 +1,6 @@
 // Motion layer: a difference-blend cursor, word reveals for headlines, the
-// dithered hero field and a one-time entrance wipe. Everything is decoration:
+// dithered hero field, a one-time entrance wipe, labels that decode on hover,
+// a scroll-reactive ticker and a reading-progress hairline. Everything is decoration:
 // nothing here is required to read a page, every effect is skipped for
 // reduced-motion preferences, and touch devices keep their own cursor.
 
@@ -387,6 +388,145 @@ function initializeMagnetic() {
   });
 }
 
+/* Reading progress ------------------------------------------------------ */
+
+function initializeProgress() {
+  // A hairline on the header rule that fills with the document. Reading is
+  // the one interaction every page has, so it gets the quietest indicator.
+  const bar = document.createElement("div");
+  bar.className = "mo-progress";
+  bar.setAttribute("aria-hidden", "true");
+  const fill = document.createElement("span");
+  bar.append(fill);
+  document.body.append(bar);
+
+  let frame = 0;
+  const update = () => {
+    frame = 0;
+    const scrollable =
+      document.documentElement.scrollHeight - window.innerHeight;
+    const ratio =
+      scrollable <= 0
+        ? 0
+        : Math.min(1, Math.max(0, window.scrollY / scrollable));
+    fill.style.setProperty("--mo-progress", ratio.toFixed(4));
+  };
+  const schedule = () => {
+    if (frame === 0) frame = window.requestAnimationFrame(update);
+  };
+
+  window.addEventListener("scroll", schedule, { passive: true });
+  window.addEventListener("resize", schedule, { passive: true });
+  update();
+}
+
+/* Decoding labels ------------------------------------------------------- */
+
+function initializeDecoding() {
+  // Labels resolve out of machine glyphs on hover, as if the interface were
+  // reading the string back out of a binary. Only leaf, monospaced labels
+  // take part, so resolving text never reflows a paragraph.
+  if (!finePointer.matches) return;
+  const GLYPHS = "0123456789ABCDEF<>/\\|=+*#";
+  const targets = document.querySelectorAll(
+    ".navigation a, .footer-links a, .cp-btn, .cp-eyebrow > span",
+  );
+
+  targets.forEach((element) => {
+    if (element.childElementCount !== 0) return;
+    const original = element.textContent;
+    if (original.trim().length < 3) return;
+    let frame = 0;
+
+    const restore = () => {
+      if (frame !== 0) window.cancelAnimationFrame(frame);
+      frame = 0;
+      element.textContent = original;
+      element.classList.remove("mo-decoding");
+    };
+
+    const decode = () => {
+      if (reduceMotion.matches) return;
+      if (frame !== 0) window.cancelAnimationFrame(frame);
+      element.classList.add("mo-decoding");
+      const start = window.performance.now();
+      const duration = 360;
+      const characters = [...original];
+
+      const step = (now) => {
+        const progress = Math.min(1, (now - start) / duration);
+        const settled = Math.floor(progress * characters.length);
+        let text = "";
+        characters.forEach((character, index) => {
+          if (index < settled || character === " ") {
+            text += character;
+            return;
+          }
+          text += GLYPHS[Math.floor(Math.random() * GLYPHS.length)];
+        });
+        element.textContent = text;
+        if (progress < 1) {
+          frame = window.requestAnimationFrame(step);
+        } else {
+          restore();
+        }
+      };
+      frame = window.requestAnimationFrame(step);
+    };
+
+    element.addEventListener("pointerenter", decode);
+    element.addEventListener("pointerleave", restore);
+    element.addEventListener("focus", decode);
+    element.addEventListener("blur", restore);
+  });
+}
+
+/* Scroll-reactive ticker ------------------------------------------------ */
+
+function initializeTicker() {
+  // The marquee under the hero is driven by the scroll: it runs ahead while
+  // the page moves down, rewinds while it moves up, and settles to its own
+  // pace when the reader stops.
+  const track = document.querySelector(".cp-ticker-track");
+  if (track === null || typeof track.getAnimations !== "function") return;
+  const animation = track.getAnimations()[0];
+  if (animation === undefined) return;
+
+  let rate = 1;
+  let target = 1;
+  let frame = 0;
+  let idle = 0;
+  let last = window.scrollY;
+
+  const step = () => {
+    rate += (target - rate) * 0.16;
+    if (Math.abs(target - rate) < 0.01) rate = target;
+    animation.playbackRate = rate;
+    frame = rate === target ? 0 : window.requestAnimationFrame(step);
+  };
+  const kick = () => {
+    if (frame === 0) frame = window.requestAnimationFrame(step);
+  };
+
+  window.addEventListener(
+    "scroll",
+    () => {
+      const position = window.scrollY;
+      const distance = position - last;
+      last = position;
+      if (Math.abs(distance) < 1) return;
+      target = distance > 0 ? 2.4 : -1.8;
+      if (idle !== 0) window.clearTimeout(idle);
+      idle = window.setTimeout(() => {
+        target = 1;
+        kick();
+      }, 420);
+      kick();
+    },
+    { passive: true },
+  );
+}
+
 ready(() => {
   initializeCursor();
   if (reduceMotion.matches) return;
@@ -395,4 +535,7 @@ ready(() => {
   initializeDitherHero();
   initializeMagnetic();
   initializePageTransitions();
+  initializeProgress();
+  initializeDecoding();
+  initializeTicker();
 });
