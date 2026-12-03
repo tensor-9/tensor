@@ -74,7 +74,7 @@ msgstr "透過Tensor*10十月2026"
 #: website/public/guides/javascript/index.html:524
 #: website/public/guides/native/index.html:524
 #: website/public/guides/rl-environments/index.html:511
-#: website/public/index.html:526 website/public/prompts/index.html:1541
+#: website/public/index.html:564 website/public/prompts/index.html:1541
 #: website/public/showcase/aegis/index.html:826
 #: website/public/showcase/ctf/index.html:788
 #: website/public/showcase/dx-ball/index.html:803
@@ -110,7 +110,7 @@ msgstr "對逆向工程的思考，借鑑與 Tensor 和AI程式設計助手。"
 #: website/public/guides/javascript/index.html:122
 #: website/public/guides/native/index.html:122
 #: website/public/guides/rl-environments/index.html:122
-#: website/public/index.html:123 website/public/prompts/index.html:122
+#: website/public/index.html:125 website/public/prompts/index.html:122
 #: website/public/showcase/aegis/index.html:123
 #: website/public/showcase/ctf/index.html:122
 #: website/public/showcase/dx-ball/index.html:122
@@ -4806,22 +4806,22 @@ msgctxt "page:guides/native/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
 
-#: website/public/index.html:114
+#: website/public/index.html:116
 msgctxt "page:index.html"
 msgid "Skip to content"
 msgstr "跳轉到內容"
 
-#: website/public/index.html:436
+#: website/public/index.html:457
 msgctxt "page:index.html"
 msgid "Copy"
 msgstr "複製"
 
-#: website/public/index.html:436
+#: website/public/index.html:457
 msgctxt "page:index.html"
 msgid "Copy setup command"
 msgstr "複製安裝命令"
 
-#: website/public/index.html:526
+#: website/public/index.html:564
 msgctxt "page:index.html"
 msgid "Back to top"
 msgstr "回到頂部"
@@ -8534,27 +8534,27 @@ msgctxt "page:showcase/th04/index.html"
 msgid "Back to top"
 msgstr "回到頂部"
 
-#: website/public/assets/main.js:26
+#: website/public/assets/main.js:29
 msgctxt "runtime"
 msgid "Copied"
 msgstr "已複製"
 
-#: website/public/assets/main.js:37
+#: website/public/assets/main.js:40
 msgctxt "runtime"
 msgid "Selected"
 msgstr "已選中"
 
-#: website/public/assets/main.js:28
+#: website/public/assets/main.js:31
 msgctxt "runtime"
 msgid "Code copied to clipboard."
 msgstr "程式碼已複製到剪貼簿。"
 
-#: website/public/assets/main.js:39
+#: website/public/assets/main.js:42
 msgctxt "runtime"
 msgid "Code selected. Use your keyboard to copy it."
 msgstr "程式碼已選中，請用鍵盤快捷鍵複製。"
 
-#: website/public/assets/main.js:166
+#: website/public/assets/main.js:169
 #, python-brace-format
 msgctxt "runtime"
 msgid "Tensor on GitHub ({count})"
@@ -9004,7 +9004,7 @@ msgstr "相同間距：256÷16=16角度單位=22.5°"
 #: website/public/guides/javascript/index.html:125
 #: website/public/guides/native/index.html:125
 #: website/public/guides/rl-environments/index.html:125
-#: website/public/index.html:126 website/public/prompts/index.html:125
+#: website/public/index.html:128 website/public/prompts/index.html:125
 #: website/public/showcase/aegis/index.html:126
 #: website/public/showcase/ctf/index.html:125
 #: website/public/showcase/dx-ball/index.html:125
@@ -9027,7 +9027,7 @@ msgstr "案例展示"
 #: website/public/guides/javascript/index.html:126
 #: website/public/guides/native/index.html:126
 #: website/public/guides/rl-environments/index.html:126
-#: website/public/index.html:127 website/public/prompts/index.html:126
+#: website/public/index.html:129 website/public/prompts/index.html:126
 #: website/public/showcase/aegis/index.html:127
 #: website/public/showcase/ctf/index.html:126
 #: website/public/showcase/dx-ball/index.html:126
@@ -9050,7 +9050,7 @@ msgstr "部落格"
 #: website/public/guides/javascript/index.html:123
 #: website/public/guides/native/index.html:123
 #: website/public/guides/rl-environments/index.html:123
-#: website/public/index.html:124 website/public/prompts/index.html:123
+#: website/public/index.html:126 website/public/prompts/index.html:123
 #: website/public/showcase/aegis/index.html:124
 #: website/public/showcase/ctf/index.html:123
 #: website/public/showcase/dx-ball/index.html:123
@@ -9073,7 +9073,7 @@ msgstr "開始使用"
 #: website/public/guides/javascript/index.html:127
 #: website/public/guides/native/index.html:127
 #: website/public/guides/rl-environments/index.html:127
-#: website/public/index.html:128 website/public/prompts/index.html:127
+#: website/public/index.html:130 website/public/prompts/index.html:127
 #: website/public/showcase/aegis/index.html:128
 #: website/public/showcase/ctf/index.html:127
 #: website/public/showcase/dx-ball/index.html:127
@@ -9096,7 +9096,7 @@ msgstr "指南"
 #: website/public/guides/javascript/index.html:516
 #: website/public/guides/native/index.html:516
 #: website/public/guides/rl-environments/index.html:503
-#: website/public/index.html:518 website/public/prompts/index.html:1533
+#: website/public/index.html:556 website/public/prompts/index.html:1533
 #: website/public/showcase/aegis/index.html:818
 #: website/public/showcase/ctf/index.html:780
 #: website/public/showcase/dx-ball/index.html:795
@@ -9119,7 +9119,7 @@ msgstr "原始碼"
 #: website/public/guides/javascript/index.html:517
 #: website/public/guides/native/index.html:517
 #: website/public/guides/rl-environments/index.html:504
-#: website/public/index.html:519 website/public/prompts/index.html:1534
+#: website/public/index.html:557 website/public/prompts/index.html:1534
 #: website/public/showcase/aegis/index.html:819
 #: website/public/showcase/ctf/index.html:781
 #: website/public/showcase/dx-ball/index.html:796
@@ -9142,7 +9142,7 @@ msgstr "MIT 許可證"
 #: website/public/guides/javascript/index.html:518
 #: website/public/guides/native/index.html:518
 #: website/public/guides/rl-environments/index.html:505
-#: website/public/index.html:520 website/public/prompts/index.html:1535
+#: website/public/index.html:558 website/public/prompts/index.html:1535
 #: website/public/showcase/aegis/index.html:820
 #: website/public/showcase/ctf/index.html:782
 #: website/public/showcase/dx-ball/index.html:797
@@ -9165,7 +9165,7 @@ msgstr "加入社群"
 #: website/public/guides/javascript/index.html:519
 #: website/public/guides/native/index.html:519
 #: website/public/guides/rl-environments/index.html:506
-#: website/public/index.html:521 website/public/prompts/index.html:1536
+#: website/public/index.html:559 website/public/prompts/index.html:1536
 #: website/public/showcase/aegis/index.html:821
 #: website/public/showcase/ctf/index.html:783
 #: website/public/showcase/dx-ball/index.html:798
@@ -12185,7 +12185,7 @@ msgctxt "page:get-started/index.html"
 msgid "Then check Ghidra and save its paths for your client:"
 msgstr "然後檢查 Ghidra，並為用戶端儲存這些路徑："
 
-#: website/public/index.html:504
+#: website/public/index.html:538
 msgctxt "page:index.html"
 msgid "Get started"
 msgstr "開始使用"
@@ -12887,7 +12887,7 @@ msgstr ""
 #: website/public/guides/javascript/index.html:124
 #: website/public/guides/native/index.html:124
 #: website/public/guides/rl-environments/index.html:124
-#: website/public/index.html:125 website/public/prompts/index.html:124
+#: website/public/index.html:127 website/public/prompts/index.html:124
 #: website/public/showcase/aegis/index.html:125
 #: website/public/showcase/ctf/index.html:124
 #: website/public/showcase/dx-ball/index.html:124
@@ -14582,7 +14582,7 @@ msgstr ""
 #: website/public/guides/javascript/index.html:118
 #: website/public/guides/native/index.html:118
 #: website/public/guides/rl-environments/index.html:118
-#: website/public/index.html:119 website/public/prompts/index.html:118
+#: website/public/index.html:121 website/public/prompts/index.html:118
 #: website/public/showcase/aegis/index.html:119
 #: website/public/showcase/ctf/index.html:118
 #: website/public/showcase/dx-ball/index.html:118
@@ -14606,7 +14606,7 @@ msgstr "{ph0}Tensor RE Tool{ph1}{ph2}"
 #: website/public/guides/javascript/index.html:513
 #: website/public/guides/native/index.html:513
 #: website/public/guides/rl-environments/index.html:500
-#: website/public/index.html:515 website/public/prompts/index.html:1530
+#: website/public/index.html:553 website/public/prompts/index.html:1530
 #: website/public/showcase/aegis/index.html:815
 #: website/public/showcase/ctf/index.html:777
 #: website/public/showcase/dx-ball/index.html:792
@@ -14638,7 +14638,7 @@ msgstr "Tensor RE Tool · Reverse Engineer Anything"
 #: website/public/guides/native/index.html:98
 #: website/public/guides/rl-environments/index.html:85
 #: website/public/guides/rl-environments/index.html:98
-#: website/public/index.html:85 website/public/index.html:98
+#: website/public/index.html:87 website/public/index.html:100
 #: website/public/prompts/index.html:85 website/public/prompts/index.html:98
 #: website/public/showcase/aegis/index.html:85
 #: website/public/showcase/aegis/index.html:98
@@ -14669,7 +14669,7 @@ msgstr "Tensor RE Tool-瞭解軟體的工作原理。 逆向工程與你的程�
 #: website/public/guides/javascript/index.html:118
 #: website/public/guides/native/index.html:118
 #: website/public/guides/rl-environments/index.html:118
-#: website/public/index.html:119 website/public/prompts/index.html:118
+#: website/public/index.html:121 website/public/prompts/index.html:118
 #: website/public/showcase/aegis/index.html:119
 #: website/public/showcase/ctf/index.html:118
 #: website/public/showcase/dx-ball/index.html:118
@@ -14692,7 +14692,7 @@ msgstr "Tensor RE Tool 首頁"
 #: website/public/guides/javascript/index.html:131
 #: website/public/guides/native/index.html:131
 #: website/public/guides/rl-environments/index.html:131
-#: website/public/index.html:132 website/public/prompts/index.html:131
+#: website/public/index.html:134 website/public/prompts/index.html:131
 #: website/public/showcase/aegis/index.html:132
 #: website/public/showcase/ctf/index.html:131
 #: website/public/showcase/dx-ball/index.html:131
@@ -14715,7 +14715,7 @@ msgstr "在 GitHub 檢視 Tensor RE Tool"
 #: website/public/guides/javascript/index.html:151
 #: website/public/guides/native/index.html:151
 #: website/public/guides/rl-environments/index.html:151
-#: website/public/index.html:152 website/public/prompts/index.html:151
+#: website/public/index.html:154 website/public/prompts/index.html:151
 #: website/public/showcase/aegis/index.html:152
 #: website/public/showcase/ctf/index.html:151
 #: website/public/showcase/dx-ball/index.html:151
@@ -14738,7 +14738,7 @@ msgstr "加入 Tensor RE Tool 的 Discord 社群"
 #: website/public/guides/javascript/index.html:170
 #: website/public/guides/native/index.html:170
 #: website/public/guides/rl-environments/index.html:170
-#: website/public/index.html:171 website/public/prompts/index.html:170
+#: website/public/index.html:173 website/public/prompts/index.html:170
 #: website/public/showcase/aegis/index.html:171
 #: website/public/showcase/ctf/index.html:170
 #: website/public/showcase/dx-ball/index.html:170
@@ -14752,10 +14752,10 @@ msgstr "在 X 上關注 Tensor RE Tool"
 #. {ph0}: <span>
 #. {ph1}: </span>
 #. {ph2}: <span aria-hidden="true">
-#. {ph3}: </span>
+#. {ph3}: </span >
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:206
+#: website/public/index.html:208
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -14766,13 +14766,13 @@ msgstr ""
 #. {ph1}: <br />
 #. {ph2}: <span class="cp-h1-outline">
 #. {ph3}: </span>
-#: website/public/index.html:209
+#: website/public/index.html:212
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "Take the software{ph0}apart.{ph1} {ph2}Keep the knowledge.{ph3}"
 msgstr ""
 
-#: website/public/index.html:214
+#: website/public/index.html:217
 msgctxt "page:index.html"
 msgid ""
 "Tensor gives your coding agent the tools to open a program, read its code "
@@ -14780,64 +14780,64 @@ msgid ""
 " to a flight-control computer that outlived its source code."
 msgstr ""
 
-#: website/public/index.html:221
+#: website/public/index.html:224
 msgctxt "page:index.html"
 msgid "Start an investigation"
 msgstr ""
 
-#: website/public/index.html:222
+#: website/public/index.html:225
 msgctxt "page:index.html"
 msgid "See the toolkit"
 msgstr ""
 
-#: website/public/index.html:228 website/public/index.html:232
+#: website/public/index.html:231 website/public/index.html:235
 msgctxt "page:index.html"
 msgid "Binary analysis"
 msgstr ""
 
-#: website/public/index.html:228 website/public/index.html:232
+#: website/public/index.html:231 website/public/index.html:235
 msgctxt "page:index.html"
 msgid "Firmware"
 msgstr ""
 
-#: website/public/index.html:229 website/public/index.html:233
+#: website/public/index.html:232 website/public/index.html:236
 msgctxt "page:index.html"
 msgid "Avionics"
 msgstr ""
 
-#: website/public/index.html:229 website/public/index.html:233
+#: website/public/index.html:232 website/public/index.html:236
 msgctxt "page:index.html"
 msgid "Radar signal chains"
 msgstr ""
 
-#: website/public/index.html:230 website/public/index.html:234
+#: website/public/index.html:233 website/public/index.html:237
 msgctxt "page:index.html"
 msgid "Undocumented protocols"
 msgstr ""
 
-#: website/public/index.html:231 website/public/index.html:235
+#: website/public/index.html:234 website/public/index.html:238
 msgctxt "page:index.html"
 msgid "Evidence you can inspect"
 msgstr ""
 
-#: website/public/index.html:243
+#: website/public/index.html:246
 msgctxt "page:index.html"
 msgid "01 / Impact"
 msgstr ""
 
-#: website/public/index.html:244
+#: website/public/index.html:247
 msgctxt "page:index.html"
 msgid ""
 "Every machine that flies, fires or heals was understood before it was "
 "improved."
 msgstr ""
 
-#: website/public/index.html:245
+#: website/public/index.html:251
 msgctxt "page:index.html"
 msgid "Software · Embedded · Aerospace · Radar"
 msgstr ""
 
-#: website/public/index.html:249
+#: website/public/index.html:255
 msgctxt "page:index.html"
 msgid ""
 "Reverse engineering is how engineering moves forward. Someone reads a system"
@@ -14845,7 +14845,7 @@ msgid ""
 "says it does, and that reading becomes the foundation for the next design."
 msgstr ""
 
-#: website/public/index.html:255
+#: website/public/index.html:261
 msgctxt "page:index.html"
 msgid ""
 "The same discipline scales from a chat app to a fighter jet. The questions "
@@ -14853,12 +14853,12 @@ msgid ""
 "but the method does not: observe, decode, verify, document."
 msgstr ""
 
-#: website/public/index.html:266
+#: website/public/index.html:272
 msgctxt "page:index.html"
 msgid "Software & apps"
 msgstr ""
 
-#: website/public/index.html:267
+#: website/public/index.html:273
 msgctxt "page:index.html"
 msgid ""
 "Recover the behaviour behind a feature: the bundle that ships it, the "
@@ -14872,18 +14872,18 @@ msgstr ""
 #. {ph3}: </span>
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:272
+#: website/public/index.html:278
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}Electron{ph1}{ph2}JS bundles{ph3}{ph4}IPC{ph5}"
 msgstr ""
 
-#: website/public/index.html:276
+#: website/public/index.html:284
 msgctxt "page:index.html"
 msgid "Embedded & automotive"
 msgstr ""
 
-#: website/public/index.html:277
+#: website/public/index.html:285
 msgctxt "page:index.html"
 msgid ""
 "Read ECU firmware, decode CAN and LIN traffic, map calibration tables, and "
@@ -14894,21 +14894,21 @@ msgstr ""
 #. {ph0}: <span>
 #. {ph1}: </span>
 #. {ph2}: <span>
-#. {ph3}: </span>
+#. {ph3}: </span >
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:282
+#: website/public/index.html:290
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}Firmware{ph1}{ph2}CAN / LIN{ph3}{ph4}Calibration{ph5}"
 msgstr ""
 
-#: website/public/index.html:286
+#: website/public/index.html:297
 msgctxt "page:index.html"
 msgid "Aerospace & fighter jets"
 msgstr ""
 
-#: website/public/index.html:287
+#: website/public/index.html:298
 msgctxt "page:index.html"
 msgid ""
 "A modern fighter is a network of computers that happens to have wings. Fly-"
@@ -14921,21 +14921,21 @@ msgstr ""
 #. {ph0}: <span>
 #. {ph1}: </span>
 #. {ph2}: <span>
-#. {ph3}: </span>
+#. {ph3}: </span >
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:295
+#: website/public/index.html:306
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}Fly-by-wire{ph1}{ph2}Avionics buses{ph3}{ph4}Legacy firmware{ph5}"
 msgstr ""
 
-#: website/public/index.html:299
+#: website/public/index.html:313
 msgctxt "page:index.html"
 msgid "Radar & electronic systems"
 msgstr ""
 
-#: website/public/index.html:300
+#: website/public/index.html:314
 msgctxt "page:index.html"
 msgid ""
 "Radar is signal processing you can read. Pulse compression, Doppler "
@@ -14947,21 +14947,21 @@ msgstr ""
 #. {ph0}: <span>
 #. {ph1}: </span>
 #. {ph2}: <span>
-#. {ph3}: </span>
+#. {ph3}: </span >
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:307
+#: website/public/index.html:321
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}Pulse-Doppler{ph1}{ph2}Waveforms{ph3}{ph4}DSP chains{ph5}"
 msgstr ""
 
-#: website/public/index.html:311
+#: website/public/index.html:328
 msgctxt "page:index.html"
 msgid "Industrial & energy"
 msgstr ""
 
-#: website/public/index.html:312
+#: website/public/index.html:329
 msgctxt "page:index.html"
 msgid ""
 "PLC logic, SCADA protocols and control-room HMIs run plants whose "
@@ -14975,18 +14975,18 @@ msgstr ""
 #. {ph3}: </span>
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:317
+#: website/public/index.html:334
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}PLC{ph1}{ph2}SCADA{ph3}{ph4}Legacy HMI{ph5}"
 msgstr ""
 
-#: website/public/index.html:321
+#: website/public/index.html:340
 msgctxt "page:index.html"
 msgid "Security research"
 msgstr ""
 
-#: website/public/index.html:322
+#: website/public/index.html:341
 msgctxt "page:index.html"
 msgid ""
 "Follow a payload through obfuscation, identify the protocol behind a beacon,"
@@ -14999,205 +14999,205 @@ msgstr ""
 #. {ph3}: </span>
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:327
+#: website/public/index.html:346
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}Malware{ph1}{ph2}Protocols{ph3}{ph4}Reporting{ph5}"
 msgstr ""
 
-#: website/public/index.html:330
+#: website/public/index.html:351
 msgctxt "page:index.html"
 msgid ""
 "Analyse only systems you own or are authorised to examine. The examples "
 "above describe the engineering practice, not a menu of targets."
 msgstr ""
 
-#: website/public/index.html:341
+#: website/public/index.html:362
 msgctxt "page:index.html"
 msgid "02 / Toolkit"
 msgstr ""
 
-#: website/public/index.html:342
+#: website/public/index.html:363
 msgctxt "page:index.html"
 msgid "One toolkit, from a JavaScript bundle to a flight computer."
 msgstr ""
 
-#: website/public/index.html:343
+#: website/public/index.html:364
 msgctxt "page:index.html"
 msgid "MCP server · CLI · Coding agent"
 msgstr ""
 
-#: website/public/index.html:347
+#: website/public/index.html:368
 msgctxt "page:index.html"
 msgid "A"
 msgstr ""
 
-#: website/public/index.html:348
+#: website/public/index.html:369
 msgctxt "page:index.html"
 msgid "Binary & firmware analysis"
 msgstr ""
 
-#: website/public/index.html:349
+#: website/public/index.html:370
 msgctxt "page:index.html"
 msgid ""
 "Functions, cross-references, strings, control flow and data structures, read"
 " straight from a compiled image."
 msgstr ""
 
-#: website/public/index.html:355
+#: website/public/index.html:376
 msgctxt "page:index.html"
 msgid "B"
 msgstr ""
 
-#: website/public/index.html:356
+#: website/public/index.html:377
 msgctxt "page:index.html"
 msgid "Application internals"
 msgstr ""
 
-#: website/public/index.html:357
+#: website/public/index.html:378
 msgctxt "page:index.html"
 msgid ""
 "Chromium and Electron processes, JavaScript bundles, IPC channels and the "
 "storage a desktop app leaves behind."
 msgstr ""
 
-#: website/public/index.html:363
+#: website/public/index.html:384
 msgctxt "page:index.html"
 msgid "C"
 msgstr ""
 
-#: website/public/index.html:364
+#: website/public/index.html:385
 msgctxt "page:index.html"
 msgid "Protocol decoding"
 msgstr ""
 
-#: website/public/index.html:365
+#: website/public/index.html:386
 msgctxt "page:index.html"
 msgid ""
 "Capture traffic, diff it against a known-good run and document the fields "
 "nobody wrote down."
 msgstr ""
 
-#: website/public/index.html:371
+#: website/public/index.html:392
 msgctxt "page:index.html"
 msgid "D"
 msgstr ""
 
-#: website/public/index.html:372
+#: website/public/index.html:393
 msgctxt "page:index.html"
 msgid "Signal & telemetry chains"
 msgstr ""
 
-#: website/public/index.html:373
+#: website/public/index.html:394
 msgctxt "page:index.html"
 msgid ""
 "Trace a sample from capture to filtered output, including the constants, "
 "window sizes and tables in between."
 msgstr ""
 
-#: website/public/index.html:379
+#: website/public/index.html:400
 msgctxt "page:index.html"
 msgid "E"
 msgstr ""
 
-#: website/public/index.html:380
+#: website/public/index.html:401
 msgctxt "page:index.html"
 msgid "Evidence, not guesses"
 msgstr ""
 
-#: website/public/index.html:381
+#: website/public/index.html:402
 msgctxt "page:index.html"
 msgid ""
 "Every claim points at a file offset, a symbol, a request or a recorded value"
 " you can check yourself."
 msgstr ""
 
-#: website/public/index.html:387
+#: website/public/index.html:408
 msgctxt "page:index.html"
 msgid "F"
 msgstr ""
 
-#: website/public/index.html:388
+#: website/public/index.html:409
 msgctxt "page:index.html"
 msgid "Agent-native by design"
 msgstr ""
 
-#: website/public/index.html:389
+#: website/public/index.html:410
 msgctxt "page:index.html"
 msgid ""
 "Prompts, tools and skills your coding agent can call directly, so the "
 "investigation stays in the editor."
 msgstr ""
 
-#: website/public/index.html:401
+#: website/public/index.html:422
 msgctxt "page:index.html"
 msgid "03 / Workflow"
 msgstr ""
 
-#: website/public/index.html:402
+#: website/public/index.html:423
 msgctxt "page:index.html"
 msgid "Point. Ask. Verify."
 msgstr ""
 
-#: website/public/index.html:407
+#: website/public/index.html:428
 msgctxt "page:index.html"
 msgid "Step 01"
 msgstr ""
 
-#: website/public/index.html:408
+#: website/public/index.html:429
 msgctxt "page:index.html"
 msgid "Point Tensor at the target"
 msgstr ""
 
-#: website/public/index.html:409
+#: website/public/index.html:430
 msgctxt "page:index.html"
 msgid ""
 "Install it once and connect it to the coding agent you already use. Then "
 "hand over an app, a binary or a capture."
 msgstr ""
 
-#: website/public/index.html:415
+#: website/public/index.html:436
 msgctxt "page:index.html"
 msgid "Step 02"
 msgstr ""
 
-#: website/public/index.html:416
+#: website/public/index.html:437
 msgctxt "page:index.html"
 msgid "Ask the question you actually have"
 msgstr ""
 
-#: website/public/index.html:417
+#: website/public/index.html:438
 msgctxt "page:index.html"
 msgid ""
 "“How does this export work?” “Where does this timing constant come from?” "
 "The agent reads the code and answers with evidence."
 msgstr ""
 
-#: website/public/index.html:424
+#: website/public/index.html:445
 msgctxt "page:index.html"
 msgid "Step 03"
 msgstr ""
 
-#: website/public/index.html:425
+#: website/public/index.html:446
 msgctxt "page:index.html"
 msgid "Verify and rebuild"
 msgstr ""
 
-#: website/public/index.html:426
+#: website/public/index.html:447
 msgctxt "page:index.html"
 msgid ""
 "Check the cited offsets and values, then write the replacement or the report"
 " knowing what the original really did."
 msgstr ""
 
-#: website/public/index.html:433
+#: website/public/index.html:454
 msgctxt "page:index.html"
 msgid "Install in one command"
 msgstr ""
 
 #. {ph0}: <a href="get-started/">
 #. {ph1}: </a>
-#: website/public/index.html:445
+#: website/public/index.html:466
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -15205,20 +15205,20 @@ msgid ""
 "guide{ph1} if you are missing Node.js or an agent."
 msgstr ""
 
-#. {ph0}: <a href="first-investigation/">
-#. {ph1}: </a>
-#: website/public/index.html:450
+#. {ph0}: <a href="first-investigation/" >
+#. {ph1}: </a >
+#: website/public/index.html:471
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "Prefer to read first? {ph0}Walk through a first investigation{ph1}."
 msgstr ""
 
-#: website/public/index.html:462
+#: website/public/index.html:485
 msgctxt "page:index.html"
 msgid "04 / Reading"
 msgstr ""
 
-#: website/public/index.html:463
+#: website/public/index.html:486
 msgctxt "page:index.html"
 msgid "Investigations, methods and examples."
 msgstr ""
@@ -15227,11 +15227,11 @@ msgstr ""
 #. {ph1}: </span>
 #. {ph2}: <span class="cp-read-title">
 #. {ph3}: </span>
-#. {ph4}: <span class="cp-read-body">
-#. {ph5}: </span>
+#. {ph4}: <span class="cp-read-body" >
+#. {ph5}: </span >
 #. {ph6}: <span class="cp-read-arrow" aria-hidden="true">
 #. {ph7}: </span>
-#: website/public/index.html:466
+#: website/public/index.html:489
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -15243,11 +15243,11 @@ msgstr ""
 #. {ph1}: </span>
 #. {ph2}: <span class="cp-read-title">
 #. {ph3}: </span>
-#. {ph4}: <span class="cp-read-body">
-#. {ph5}: </span>
+#. {ph4}: <span class="cp-read-body" >
+#. {ph5}: </span >
 #. {ph6}: <span class="cp-read-arrow" aria-hidden="true">
 #. {ph7}: </span>
-#: website/public/index.html:472
+#: website/public/index.html:497
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -15259,11 +15259,11 @@ msgstr ""
 #. {ph1}: </span>
 #. {ph2}: <span class="cp-read-title">
 #. {ph3}: </span>
-#. {ph4}: <span class="cp-read-body">
-#. {ph5}: </span>
+#. {ph4}: <span class="cp-read-body" >
+#. {ph5}: </span >
 #. {ph6}: <span class="cp-read-arrow" aria-hidden="true">
 #. {ph7}: </span>
-#: website/public/index.html:478
+#: website/public/index.html:506
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -15275,11 +15275,11 @@ msgstr ""
 #. {ph1}: </span>
 #. {ph2}: <span class="cp-read-title">
 #. {ph3}: </span>
-#. {ph4}: <span class="cp-read-body">
-#. {ph5}: </span>
+#. {ph4}: <span class="cp-read-body" >
+#. {ph5}: </span >
 #. {ph6}: <span class="cp-read-arrow" aria-hidden="true">
 #. {ph7}: </span>
-#: website/public/index.html:484
+#: website/public/index.html:515
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -15287,24 +15287,24 @@ msgid ""
 "you do not know where to start.{ph5} {ph6}↗{ph7}"
 msgstr ""
 
-#: website/public/index.html:496
+#: website/public/index.html:530
 msgctxt "page:index.html"
 msgid "05 / Start"
 msgstr ""
 
-#: website/public/index.html:497
+#: website/public/index.html:531
 msgctxt "page:index.html"
 msgid "Bring the system you cannot open."
 msgstr ""
 
-#: website/public/index.html:498
+#: website/public/index.html:532
 msgctxt "page:index.html"
 msgid ""
 "Tensor is open source, runs on your machine and answers to your agent. Start"
 " with something small and see how far the code takes you."
 msgstr ""
 
-#: website/public/index.html:505
+#: website/public/index.html:539
 msgctxt "page:index.html"
 msgid "View the source"
 msgstr ""
@@ -15314,7 +15314,7 @@ msgctxt "page:index.html"
 msgid "Tensor RE Tool — Reverse Engineering from Software to Fighter Jets"
 msgstr ""
 
-#: website/public/index.html:7
+#: website/public/index.html:9
 msgctxt "page:index.html"
 msgid ""
 "Reverse engineer software, firmware and signal chains with your coding "

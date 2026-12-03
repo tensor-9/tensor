@@ -1,0 +1,398 @@
+// Motion layer: a difference-blend cursor, word reveals for headlines, the
+// dithered hero field and a one-time entrance wipe. Everything is decoration:
+// nothing here is required to read a page, every effect is skipped for
+// reduced-motion preferences, and touch devices keep their own cursor.
+
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+const finePointer = window.matchMedia("(pointer: fine)");
+
+function ready(callback) {
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", callback, { once: true });
+  } else {
+    callback();
+  }
+}
+
+/* Cursor ---------------------------------------------------------------- */
+
+function initializeCursor() {
+  if (!finePointer.matches) return;
+
+  const ring = document.createElement("div");
+  ring.className = "mo-cursor mo-cursor-ring";
+  ring.setAttribute("aria-hidden", "true");
+  const dot = document.createElement("div");
+  dot.className = "mo-cursor mo-cursor-dot";
+  dot.setAttribute("aria-hidden", "true");
+  const label = document.createElement("div");
+  label.className = "mo-cursor-label";
+  label.setAttribute("aria-hidden", "true");
+  document.body.append(ring, dot, label);
+
+  const state = { x: -100, y: -100, ringX: -100, ringY: -100, visible: false };
+  let frame = 0;
+
+  const render = () => {
+    state.ringX += (state.x - state.ringX) * 0.22;
+    state.ringY += (state.y - state.ringY) * 0.22;
+    ring.style.transform = `translate3d(${state.ringX}px, ${state.ringY}px, 0) translate(-50%, -50%)`;
+    dot.style.transform = `translate3d(${state.x}px, ${state.y}px, 0) translate(-50%, -50%)`;
+    label.style.transform = `translate3d(${state.ringX + 26}px, ${state.ringY + 20}px, 0)`;
+    const settled =
+      Math.abs(state.x - state.ringX) + Math.abs(state.y - state.ringY) < 0.2;
+    frame = settled ? 0 : window.requestAnimationFrame(render);
+  };
+
+  const schedule = () => {
+    if (frame === 0) frame = window.requestAnimationFrame(render);
+  };
+
+  const show = () => {
+    if (state.visible) return;
+    state.visible = true;
+    document.documentElement.classList.add("mo-has-cursor");
+    ring.classList.add("is-visible");
+    dot.classList.add("is-visible");
+  };
+
+  window.addEventListener(
+    "pointermove",
+    (event) => {
+      if (event.pointerType !== "mouse") return;
+      show();
+      state.x = event.clientX;
+      state.y = event.clientY;
+      schedule();
+    },
+    { passive: true },
+  );
+
+  document.addEventListener("pointerleave", () => {
+    ring.classList.remove("is-visible");
+    dot.classList.remove("is-visible");
+    label.classList.remove("is-visible");
+  });
+
+  const setLabel = (text) => {
+    if (text) {
+      label.textContent = text;
+      label.classList.add("is-visible");
+      ring.classList.add("is-active");
+    } else {
+      label.classList.remove("is-visible");
+      ring.classList.remove("is-active");
+    }
+  };
+
+  // Elements that change the cursor into a label, mirroring the reference
+  // site's "view" affordance over cards and links.
+  const targets = [
+    { selector: ".cp-read, .cp-card, .cp-tile, .cp-btn", text: "View" },
+    { selector: ".cp-ticker", text: "Scroll" },
+  ];
+
+  document.addEventListener("pointerover", (event) => {
+    const hit = targets.find((target) => event.target.closest(target.selector));
+    setLabel(hit ? hit.text : "");
+  });
+  document.addEventListener("pointerout", (event) => {
+    if (event.relatedTarget === null) setLabel("");
+  });
+}
+
+/* Headline reveals ------------------------------------------------------ */
+
+function initializeTextReveals() {
+  const elements = document.querySelectorAll(
+    ".cp-hero h1, .cp-sec-head h2, .cp-cta h2, .cp-hero .cp-lede",
+  );
+  if (elements.length === 0 || typeof IntersectionObserver !== "function") {
+    return;
+  }
+
+  // Wrap each word so it can rise out of its own box. Text nodes are walked
+  // rather than innerHTML, so inline spans and <br> survive untouched.
+  const wrapWords = (node, words) => {
+    [...node.childNodes].forEach((child) => {
+      if (child.nodeType === Node.TEXT_NODE) {
+        const parts = child.textContent.split(/(\s+)/);
+        if (!parts.some((part) => part.trim() !== "")) return;
+        const fragment = document.createDocumentFragment();
+        parts.forEach((part) => {
+          if (part.trim() === "") {
+            fragment.append(document.createTextNode(part));
+            return;
+          }
+          const outer = document.createElement("span");
+          outer.className = "mo-w";
+          const inner = document.createElement("span");
+          inner.className = "mo-i";
+          inner.textContent = part;
+          outer.append(inner);
+          words.push(inner);
+          fragment.append(outer);
+        });
+        child.replaceWith(fragment);
+      } else if (child.nodeType === Node.ELEMENT_NODE) {
+        wrapWords(child, words);
+      }
+    });
+  };
+
+  elements.forEach((element) => {
+    const words = [];
+    wrapWords(element, words);
+    if (words.length === 0) return;
+    words.forEach((word, index) => {
+      word.style.setProperty(
+        "--mo-delay",
+        `${Math.min(index, 18) * (element.matches(".cp-lede") ? 12 : 42)}ms`,
+      );
+    });
+    element.classList.add("mo-split");
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          element.classList.add("mo-in", "mo-animating");
+          observer.unobserve(element);
+          window.setTimeout(() => {
+            element.classList.remove("mo-animating");
+          }, 1600);
+        });
+      },
+      { rootMargin: "0px 0px -6% 0px", threshold: 0.15 },
+    );
+    observer.observe(element);
+  });
+}
+
+/* Dithered hero field --------------------------------------------------- */
+
+function initializeDitherHero() {
+  const hero = document.querySelector(".cp-hero");
+  if (hero === null) return;
+
+  const canvas = document.createElement("canvas");
+  canvas.className = "mo-dither";
+  canvas.setAttribute("aria-hidden", "true");
+  hero.prepend(canvas);
+
+  const context = canvas.getContext("2d", { alpha: true });
+  if (context === null) {
+    canvas.remove();
+    return;
+  }
+
+  const CELL = 4;
+  const BAYER = [
+    [0, 8, 2, 10],
+    [12, 4, 14, 6],
+    [3, 11, 1, 9],
+    [15, 7, 13, 5],
+  ];
+  let columns = 0;
+  let rows = 0;
+  let buffer = null;
+  let image = null;
+  let frame = 0;
+  let active = false;
+  let visible = false;
+  let lastPaint = 0;
+
+  const isDark = () => document.documentElement.dataset.theme !== "light";
+
+  const resize = () => {
+    const rect = hero.getBoundingClientRect();
+    columns = Math.max(1, Math.ceil(rect.width / CELL));
+    rows = Math.max(1, Math.ceil(rect.height / CELL));
+    canvas.width = columns;
+    canvas.height = rows;
+    buffer = context.createImageData(columns, rows);
+    image = buffer.data;
+  };
+
+  const paint = (time) => {
+    if (!active || !visible) {
+      frame = 0;
+      return;
+    }
+    if (time - lastPaint < 1000 / 24) {
+      frame = window.requestAnimationFrame(paint);
+      return;
+    }
+    lastPaint = time;
+
+    const t = time / 4200;
+    const dark = isDark();
+    const tone = dark ? 255 : 12;
+
+    for (let y = 0; y < rows; y += 1) {
+      const ny = y / rows;
+      for (let x = 0; x < columns; x += 1) {
+        const nx = x / columns;
+        // Three slow waves plus a broadening ridge: enough structure to read
+        // as a plasma, cheap enough to run on a laptop.
+        const value =
+          Math.sin(nx * 9 + t) * 0.5 +
+          Math.sin(ny * 13 - t * 0.8) * 0.35 +
+          Math.sin((nx + ny) * 6 + t * 0.55) * 0.3 +
+          Math.sin(Math.hypot(nx - 0.62, ny - 0.34) * 22 - t * 1.6) * 0.45;
+        const threshold = (BAYER[y % 4][x % 4] + 0.5) / 16;
+        const lit = value * 0.5 + 0.5 > threshold * 0.92 + 0.04;
+        const index = (y * columns + x) * 4;
+        image[index] = tone;
+        image[index + 1] = tone;
+        image[index + 2] = tone;
+        image[index + 3] = lit ? (dark ? 46 : 34) : 0;
+      }
+    }
+    context.putImageData(buffer, 0, 0);
+    frame = window.requestAnimationFrame(paint);
+  };
+
+  const start = () => {
+    if (active || !visible || reduceMotion.matches) return;
+    active = true;
+    frame = window.requestAnimationFrame(paint);
+  };
+
+  const stop = () => {
+    active = false;
+    if (frame !== 0) window.cancelAnimationFrame(frame);
+    frame = 0;
+  };
+
+  resize();
+  const observer = new IntersectionObserver(
+    (entries) => {
+      visible = entries.some((entry) => entry.isIntersecting);
+      if (visible) start();
+      else stop();
+    },
+    { threshold: 0 },
+  );
+  observer.observe(hero);
+
+  let resizeFrame = 0;
+  window.addEventListener(
+    "resize",
+    () => {
+      if (resizeFrame !== 0) return;
+      resizeFrame = window.requestAnimationFrame(() => {
+        resizeFrame = 0;
+        resize();
+        if (active) paint(performance.now());
+      });
+    },
+    { passive: true },
+  );
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") start();
+    else stop();
+  });
+  window.addEventListener("website-theme-change", () => {
+    resize();
+    if (active) paint(performance.now());
+  });
+}
+
+/* Entrance -------------------------------------------------------------- */
+
+function initializeEntrance() {
+  // Only the landing page gets the wipe; inner pages open straight away.
+  if (document.querySelector(".cp-hero") === null) return;
+  let seen = false;
+  try {
+    seen = window.sessionStorage.getItem("tensor-entrance") === "seen";
+    window.sessionStorage.setItem("tensor-entrance", "seen");
+  } catch {
+    // Without storage the wipe simply runs once per page load.
+  }
+  if (seen || reduceMotion.matches) return;
+
+  const boot = document.createElement("div");
+  boot.className = "mo-boot";
+  boot.setAttribute("aria-hidden", "true");
+  boot.innerHTML =
+    '<p class="mo-boot-label">Tensor RE Tool</p><span class="mo-boot-bar"></span>';
+  document.body.append(boot);
+  document.documentElement.classList.add("mo-booting");
+
+  window.requestAnimationFrame(() => boot.classList.add("is-running"));
+  window.setTimeout(() => {
+    boot.classList.add("is-leaving");
+    document.documentElement.classList.remove("mo-booting");
+  }, 900);
+  window.setTimeout(() => boot.remove(), 1900);
+}
+
+/* Page transitions ------------------------------------------------------ */
+
+function initializePageTransitions() {
+  // A short curtain on internal navigation, so following a link feels like one
+  // continuous document rather than a reload. Never intercepts modified
+  // clicks, new tabs, downloads, hash links or off-site destinations.
+  const wipe = document.createElement("div");
+  wipe.className = "mo-wipe";
+  wipe.setAttribute("aria-hidden", "true");
+  document.body.append(wipe);
+
+  const leave = (event) => {
+    const link = event.target.closest("a[href]");
+    if (link === null) return;
+    if (event.defaultPrevented || event.button !== 0) return;
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)
+      return;
+    if (link.target && link.target !== "_self") return;
+    if (link.hasAttribute("download")) return;
+    const url = new URL(link.href, window.location.href);
+    if (url.origin !== window.location.origin) return;
+    if (url.pathname === window.location.pathname && url.hash) return;
+    if (url.href === window.location.href) return;
+    if (!url.pathname.endsWith("/") && !url.pathname.endsWith(".html")) return;
+
+    event.preventDefault();
+    wipe.classList.add("is-leaving");
+    window.setTimeout(() => {
+      window.location.assign(url.href);
+    }, 320);
+  };
+
+  document.addEventListener("click", leave);
+  window.addEventListener("pageshow", (event) => {
+    if (event.persisted) wipe.classList.remove("is-leaving");
+  });
+}
+
+/* Magnetic buttons ------------------------------------------------------ */
+
+function initializeMagnetic() {
+  if (!finePointer.matches) return;
+  document.querySelectorAll(".cp-btn").forEach((button) => {
+    button.addEventListener("pointermove", (event) => {
+      const rect = button.getBoundingClientRect();
+      const x = (event.clientX - rect.left - rect.width / 2) * 0.18;
+      const y = (event.clientY - rect.top - rect.height / 2) * 0.3;
+      button.style.setProperty("--mo-pull-x", `${x.toFixed(1)}px`);
+      button.style.setProperty("--mo-pull-y", `${y.toFixed(1)}px`);
+    });
+    button.addEventListener("pointerleave", () => {
+      button.style.setProperty("--mo-pull-x", "0px");
+      button.style.setProperty("--mo-pull-y", "0px");
+    });
+  });
+}
+
+ready(() => {
+  initializeCursor();
+  if (reduceMotion.matches) return;
+  initializeEntrance();
+  initializeTextReveals();
+  initializeDitherHero();
+  initializeMagnetic();
+  initializePageTransitions();
+});

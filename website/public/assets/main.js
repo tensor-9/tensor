@@ -5,6 +5,9 @@ async function initializeWebsite() {
   import("./scene.js").catch((cause) => {
     console.error("Website motion failed to load", cause);
   });
+  import("./motion.js").catch((cause) => {
+    console.error("Website cursor and reveal layer failed to load", cause);
+  });
 
   function initializeCopyButtons() {
     document.querySelectorAll("[data-copy]").forEach((button) => {

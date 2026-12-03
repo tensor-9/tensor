@@ -1,8 +1,9 @@
-// Decorative motion for the website: a perspective grid behind the hero,
-// pointer depth, card tilt with a cursor sheen, scroll reveals and a slow
-// dark-mode depth field. Everything here is decoration: it is skipped for
-// reduced-motion preferences and coarse pointers, and every effect is built on
-// top of the existing colour tokens so light, dark and RTL pages stay in sync.
+// Decorative motion for the website: card tilt with a cursor sheen and
+// scroll reveals. Everything here is decoration: it is skipped for
+// reduced-motion preferences and coarse pointers, and every effect is
+// built on top of the existing colour tokens so light, dark and RTL
+// pages stay in sync. The cursor, headline reveals, hero field and
+// entrance wipe live in motion.js.
 
 const TILT_SELECTOR = ".home-case-card, .workflow-figure, .flywheel-diagram";
 const REVEAL_SELECTOR =
@@ -10,68 +11,9 @@ const REVEAL_SELECTOR =
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const finePointer = window.matchMedia("(pointer: fine)");
-const wideScreen = window.matchMedia("(min-width: 900px)");
 
 function clamp(value, min, max) {
   return Math.min(max, Math.max(min, value));
-}
-
-function createElement(tagName, className) {
-  const element = document.createElement(tagName);
-  element.className = className;
-  element.setAttribute("aria-hidden", "true");
-  return element;
-}
-
-function initializeHeroScene() {
-  const hero = document.querySelector(".hero");
-  if (hero === null) return;
-
-  const scene = createElement("div", "hero-scene");
-  scene.append(
-    createElement("div", "hero-scene-plane"),
-    createElement("div", "hero-scene-glow"),
-  );
-  hero.prepend(scene);
-
-  if (!finePointer.matches) return;
-
-  let targetX = 0;
-  let targetY = 0;
-  let currentX = 0;
-  let currentY = 0;
-  let frame = 0;
-
-  const render = () => {
-    currentX += (targetX - currentX) * 0.06;
-    currentY += (targetY - currentY) * 0.06;
-    scene.style.setProperty("--scene-x", currentX.toFixed(3));
-    scene.style.setProperty("--scene-y", currentY.toFixed(3));
-    frame =
-      Math.abs(targetX - currentX) + Math.abs(targetY - currentY) > 0.001
-        ? window.requestAnimationFrame(render)
-        : 0;
-  };
-
-  const schedule = () => {
-    if (frame === 0) frame = window.requestAnimationFrame(render);
-  };
-
-  window.addEventListener(
-    "pointermove",
-    (event) => {
-      targetX = clamp(event.clientX / window.innerWidth - 0.5, -0.5, 0.5) * 2;
-      targetY = clamp(event.clientY / window.innerHeight - 0.5, -0.5, 0.5) * 2;
-      schedule();
-    },
-    { passive: true },
-  );
-
-  document.addEventListener("pointerleave", () => {
-    targetX = 0;
-    targetY = 0;
-    schedule();
-  });
 }
 
 function initializeTilt() {
@@ -190,122 +132,11 @@ function initializeReveals() {
   });
 }
 
-const TOKENS = [
-  "0x7f45",
-  "call",
-  "strcmp",
-  "memcpy",
-  "push rbp",
-  "jmp",
-  "xor eax",
-  "0x1f",
-  "get_pan",
-  "0x4000",
-  "mov edx",
-  "cmp",
-  "ret",
-  "0x2a8",
-];
-
-function initializeDepthField() {
-  const canvas = createElement("canvas", "scene-field");
-  document.body.append(canvas);
-  const context = canvas.getContext("2d");
-  if (context === null) {
-    canvas.remove();
-    return;
-  }
-
-  const particles = TOKENS.map((text) => ({
-    text,
-    depth: 0.2 + Math.random() * 0.8,
-    x: Math.random(),
-    y: Math.random(),
-    drift: 0.004 + Math.random() * 0.008,
-  }));
-
-  let width = 0;
-  let height = 0;
-  let frame = 0;
-  let previous = 0;
-  let active = false;
-
-  const isDark = () => document.documentElement.dataset.theme === "dark";
-  const isVisible = () => document.visibilityState === "visible";
-
-  const resize = () => {
-    const ratio = Math.min(window.devicePixelRatio || 1, 2);
-    width = window.innerWidth;
-    height = window.innerHeight;
-    canvas.width = Math.round(width * ratio);
-    canvas.height = Math.round(height * ratio);
-    context.setTransform(ratio, 0, 0, ratio, 0, 0);
-  };
-
-  const draw = (time) => {
-    if (!active) return;
-    const delta = previous === 0 ? 0 : Math.min(time - previous, 48);
-    previous = time;
-    context.clearRect(0, 0, width, height);
-
-    particles.forEach((particle) => {
-      particle.y -= particle.drift * (delta / 1000);
-      if (particle.y < -0.06) {
-        particle.y = 1.06;
-        particle.x = Math.random();
-        particle.depth = 0.2 + Math.random() * 0.8;
-      }
-      const size = 9 + particle.depth * 5;
-      const alpha = 0.04 + particle.depth * 0.1;
-      context.font = `${size.toFixed(1)}px ui-monospace, "SFMono-Regular", "JetBrains Mono", monospace`;
-      context.fillStyle =
-        particle.depth > 0.62
-          ? `rgba(163, 166, 255, ${alpha.toFixed(3)})`
-          : `rgba(138, 143, 152, ${alpha.toFixed(3)})`;
-      context.fillText(particle.text, particle.x * width, particle.y * height);
-    });
-
-    frame = window.requestAnimationFrame(draw);
-  };
-
-  const start = () => {
-    if (active || !isDark() || !isVisible()) return;
-    resize();
-    active = true;
-    previous = 0;
-    frame = window.requestAnimationFrame(draw);
-  };
-
-  const stop = () => {
-    active = false;
-    if (frame !== 0) window.cancelAnimationFrame(frame);
-    frame = 0;
-    context.clearRect(0, 0, width, height);
-  };
-
-  window.addEventListener("resize", () => {
-    if (active) resize();
-  });
-  document.addEventListener("visibilitychange", () => {
-    if (isVisible()) start();
-    else stop();
-  });
-  window.addEventListener("website-theme-change", () => {
-    if (isDark()) start();
-    else stop();
-  });
-
-  start();
-}
-
 function initializeScene() {
   if (reduceMotion.matches) return;
 
-  initializeHeroScene();
   initializeTilt();
   initializeReveals();
-  // The depth field only suits wide screens; narrow pages keep the grid alone.
-  if (wideScreen.matches) initializeDepthField();
 
   reduceMotion.addEventListener("change", (event) => {
     if (!event.matches) return;
@@ -316,8 +147,6 @@ function initializeScene() {
         element.style.removeProperty("--tilt-x");
         element.style.removeProperty("--tilt-y");
       });
-    document.querySelector(".scene-field")?.remove();
-    document.querySelector(".hero-scene")?.remove();
   });
 }
 
