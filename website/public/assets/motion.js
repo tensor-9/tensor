@@ -447,6 +447,8 @@ function initializeDecoding() {
 
     const decode = () => {
       if (reduceMotion.matches) return;
+      // A focused label belongs to the keyboard, even if the pointer rests on it.
+      if (element === document.activeElement) return;
       if (frame !== 0) window.cancelAnimationFrame(frame);
       element.classList.add("mo-decoding");
       const start = window.performance.now();
@@ -474,10 +476,11 @@ function initializeDecoding() {
       frame = window.requestAnimationFrame(step);
     };
 
+    // Pointer only. Focus must never rewrite a label: a screen reader would be
+    // handed the scrambled characters, and the link's accessible name has to
+    // stay stable for keyboard users.
     element.addEventListener("pointerenter", decode);
     element.addEventListener("pointerleave", restore);
-    element.addEventListener("focus", decode);
-    element.addEventListener("blur", restore);
   });
 }
 
