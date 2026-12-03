@@ -3455,6 +3455,15 @@ h4 {
   background: var(--page);
   box-shadow: none;
 }
+.brand {
+  align-items: center;
+  gap: 0.7rem;
+}
+.brand-logo {
+  display: block;
+  block-size: clamp(1.75rem, 3vw, 2.5rem);
+  inline-size: auto;
+}
 .brand-name {
   font-size: 0.82rem;
   font-weight: 500;
@@ -3525,6 +3534,12 @@ h4 {
 }
 .cp-hero-inner {
   padding-block: clamp(2.5rem, 6vw, 5rem) clamp(2rem, 4vw, 3rem);
+}
+.cp-hero-logo {
+  display: block;
+  inline-size: clamp(9.5rem, 24vw, 19rem);
+  block-size: auto;
+  margin-block-end: clamp(1.5rem, 3.5vw, 2.6rem);
 }
 .cp-eyebrow {
   display: flex;
