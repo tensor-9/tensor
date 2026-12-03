@@ -224,6 +224,11 @@ def main():
     translations.add_argument("--strict", action="store_true", help="Fail on missing or fuzzy translations")
     serve = commands.add_parser("serve", help="Prepare and preview the static site")
     serve.add_argument("--port", type=int, default=4173)
+    serve.add_argument(
+        "--host",
+        default="127.0.0.1",
+        help="Bind address; use 0.0.0.0 to preview from another host or a container",
+    )
     serve.add_argument("--base-path", choices=("/", "/tensor/"), default="/")
     args = parser.parse_args()
     root = Path(__file__).resolve().parent.parent
@@ -257,8 +262,8 @@ def main():
             prefix = args.base_path
 
             handler = preview_handler(root / "website/_site", prefix)
-            with ThreadingHTTPServer(("127.0.0.1", args.port), handler) as server:
-                print(f"Preview: http://127.0.0.1:{server.server_port}{prefix}", flush=True)
+            with ThreadingHTTPServer((args.host, args.port), handler) as server:
+                print(f"Preview: http://{args.host}:{server.server_port}{prefix}", flush=True)
                 server.serve_forever()
     except (OSError, ValueError, KeyError) as error:
         print(str(error), file=sys.stderr)

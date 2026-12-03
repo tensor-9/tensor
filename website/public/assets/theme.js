@@ -15,7 +15,7 @@
   }
 
   const applyTheme = () => {
-    const theme = choice ?? (system.matches ? "dark" : "light");
+    const theme = choice ?? "dark";
     root.dataset.theme = theme;
     document.querySelector('meta[name="theme-color"]').content =
       theme === "dark" ? "#08090a" : "#ffffff";
