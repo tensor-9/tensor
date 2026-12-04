@@ -1,13 +1,15 @@
 async function initializeWebsite() {
-  const { t } = await import("./i18n.js");
-
   // Decorative motion is optional: a failed import must never block the page.
+  // Both start immediately so they download alongside the copy module rather
+  // than waiting for it.
   import("./scene.js").catch((cause) => {
     console.error("Website motion failed to load", cause);
   });
   import("./motion.js").catch((cause) => {
     console.error("Website cursor and reveal layer failed to load", cause);
   });
+
+  const { t } = await import("./i18n.js");
 
   function initializeCopyButtons() {
     document.querySelectorAll("[data-copy]").forEach((button) => {
@@ -124,10 +126,21 @@ async function initializeWebsite() {
     const link = document.querySelector(".back-to-top");
     if (link === null) return;
 
+    // Batched into a frame and only written when the state actually flips,
+    // so scrolling never queues a style change per event.
+    let frame = 0;
+    let hidden = link.hidden;
     const updateVisibility = () => {
-      link.hidden = window.scrollY < 400;
+      frame = 0;
+      const next = window.scrollY < 400;
+      if (next === hidden) return;
+      hidden = next;
+      link.hidden = next;
     };
-    window.addEventListener("scroll", updateVisibility, { passive: true });
+    const scheduleVisibility = () => {
+      if (frame === 0) frame = window.requestAnimationFrame(updateVisibility);
+    };
+    window.addEventListener("scroll", scheduleVisibility, { passive: true });
     updateVisibility();
 
     link.addEventListener("click", (event) => {

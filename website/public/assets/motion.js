@@ -198,7 +198,14 @@ function initializeDitherHero() {
   let columns = 0;
   let rows = 0;
   let buffer = null;
-  let image = null;
+  let pixels = null;
+  let xPhase = null;
+  let yPhase = null;
+  let wavePhase = null;
+  let ridgePhase = null;
+  let thresholds = null;
+  let columnTerm = null;
+  let rowTerm = null;
   let frame = 0;
   let active = false;
   let visible = false;
@@ -213,7 +220,31 @@ function initializeDitherHero() {
     canvas.width = columns;
     canvas.height = rows;
     buffer = context.createImageData(columns, rows);
-    image = buffer.data;
+    pixels = new Uint32Array(buffer.data.buffer);
+
+    // Everything that depends on the cell position but not on the clock is
+    // resolved once here, so a frame only evaluates the two sines that move
+    // with time. The tables stay in double precision, so the lit cells match
+    // the per-frame arithmetic exactly.
+    xPhase = new Float64Array(columns);
+    yPhase = new Float64Array(rows);
+    wavePhase = new Float64Array(columns * rows);
+    ridgePhase = new Float64Array(columns * rows);
+    thresholds = new Float64Array(columns * rows);
+    columnTerm = new Float64Array(columns);
+    rowTerm = new Float64Array(rows);
+    for (let x = 0; x < columns; x += 1) xPhase[x] = (x / columns) * 9;
+    for (let y = 0; y < rows; y += 1) {
+      const ny = y / rows;
+      yPhase[y] = ny * 13;
+      for (let x = 0; x < columns; x += 1) {
+        const nx = x / columns;
+        const index = y * columns + x;
+        wavePhase[index] = (nx + ny) * 6;
+        ridgePhase[index] = Math.hypot(nx - 0.62, ny - 0.34) * 22;
+        thresholds[index] = ((BAYER[y % 4][x % 4] + 0.5) / 16) * 0.92 + 0.04;
+      }
+    }
   };
 
   const paint = (time) => {
@@ -230,25 +261,44 @@ function initializeDitherHero() {
     const t = time / 4200;
     const dark = isDark();
     const tone = dark ? 255 : 12;
+    const rowT = t * 0.8;
+    const waveT = t * 0.55;
+    const ridgeT = t * 1.6;
+
+    // One 32-bit store writes a whole pixel, and the two sines per cell are
+    // all that is left to evaluate. The words carry the tone in both cases,
+    // so the buffer stays byte-for-byte what the per-channel writes produced.
+    const word = new Uint32Array(1);
+    const channels = new Uint8Array(word.buffer);
+    channels[0] = tone;
+    channels[1] = tone;
+    channels[2] = tone;
+    channels[3] = dark ? 46 : 34;
+    const litWord = word[0];
+    channels[3] = 0;
+    const unlitWord = word[0];
+
+    for (let x = 0; x < columns; x += 1) {
+      columnTerm[x] = Math.sin(xPhase[x] + t) * 0.5;
+    }
+    for (let y = 0; y < rows; y += 1) {
+      rowTerm[y] = Math.sin(yPhase[y] - rowT) * 0.35;
+    }
 
     for (let y = 0; y < rows; y += 1) {
-      const ny = y / rows;
+      const row = y * columns;
+      const rowValue = rowTerm[y];
       for (let x = 0; x < columns; x += 1) {
-        const nx = x / columns;
+        const index = row + x;
         // Three slow waves plus a broadening ridge: enough structure to read
         // as a plasma, cheap enough to run on a laptop.
         const value =
-          Math.sin(nx * 9 + t) * 0.5 +
-          Math.sin(ny * 13 - t * 0.8) * 0.35 +
-          Math.sin((nx + ny) * 6 + t * 0.55) * 0.3 +
-          Math.sin(Math.hypot(nx - 0.62, ny - 0.34) * 22 - t * 1.6) * 0.45;
-        const threshold = (BAYER[y % 4][x % 4] + 0.5) / 16;
-        const lit = value * 0.5 + 0.5 > threshold * 0.92 + 0.04;
-        const index = (y * columns + x) * 4;
-        image[index] = tone;
-        image[index + 1] = tone;
-        image[index + 2] = tone;
-        image[index + 3] = lit ? (dark ? 46 : 34) : 0;
+          columnTerm[x] +
+          rowValue +
+          Math.sin(wavePhase[index] + waveT) * 0.3 +
+          Math.sin(ridgePhase[index] - ridgeT) * 0.45;
+        pixels[index] =
+          value * 0.5 + 0.5 > thresholds[index] ? litWord : unlitWord;
       }
     }
     context.putImageData(buffer, 0, 0);
@@ -402,22 +452,39 @@ function initializeProgress() {
   document.body.append(bar);
 
   let frame = 0;
+  let scrollable = 0;
+  let painted = -1;
+
+  // The document height is read when content can actually change it, not on
+  // every scroll frame: reading it per frame forced a layout mid-scroll.
+  const measure = () => {
+    scrollable = document.documentElement.scrollHeight - window.innerHeight;
+  };
   const update = () => {
     frame = 0;
-    const scrollable =
-      document.documentElement.scrollHeight - window.innerHeight;
     const ratio =
       scrollable <= 0
         ? 0
         : Math.min(1, Math.max(0, window.scrollY / scrollable));
+    const rounded = Number(ratio.toFixed(4));
+    if (rounded === painted) return;
+    painted = rounded;
     fill.style.setProperty("--mo-progress", ratio.toFixed(4));
   };
   const schedule = () => {
     if (frame === 0) frame = window.requestAnimationFrame(update);
   };
+  const remeasure = () => {
+    measure();
+    schedule();
+  };
 
   window.addEventListener("scroll", schedule, { passive: true });
-  window.addEventListener("resize", schedule, { passive: true });
+  window.addEventListener("resize", remeasure, { passive: true });
+  if (typeof ResizeObserver === "function") {
+    new ResizeObserver(remeasure).observe(document.body);
+  }
+  measure();
   update();
 }
 

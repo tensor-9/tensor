@@ -3052,6 +3052,11 @@ pre code {
   transition:
     border-color 0.2s ease,
     box-shadow 0.2s ease;
+}
+/* Promote only while a card is actually answering the pointer, instead of
+   keeping a compositor layer per card for the whole visit. */
+.has-tilt:hover,
+.has-tilt.is-tilting {
   will-change: transform;
 }
 .home-case-card.has-tilt:hover,

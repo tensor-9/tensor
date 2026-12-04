@@ -95,12 +95,16 @@ function initializeHomeNavigation() {
           ? selected
           : entries[entries.length - 1];
     }
+    // Scroll fires many times per second; only touch the sticky bar when the
+    // reader actually reaches a different section.
     entries.forEach((entry) => {
-      if (entry === current)
-        entry.link.setAttribute("aria-current", "location");
+      const isCurrent = entry === current;
+      if (isCurrent === entry.link.hasAttribute("aria-current")) return;
+      if (isCurrent) entry.link.setAttribute("aria-current", "location");
       else entry.link.removeAttribute("aria-current");
     });
-    currentLabel.textContent = current.link.textContent;
+    const label = current.link.textContent;
+    if (currentLabel.textContent !== label) currentLabel.textContent = label;
   };
   const updateLayout = () => {
     const nextSidebarLayout =

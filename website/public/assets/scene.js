@@ -54,6 +54,10 @@ function initializeTilt() {
     if (frame === 0) frame = window.requestAnimationFrame(render);
   };
 
+  // Tracked so a move that is not near any card, and follows another such
+  // move, can return without touching every card's custom properties.
+  let hovered = null;
+
   document.addEventListener(
     "pointermove",
     (event) => {
@@ -61,9 +65,18 @@ function initializeTilt() {
         event.target instanceof Element
           ? event.target.closest(TILT_SELECTOR)
           : null;
+      if (target === null && hovered === null) return;
+      hovered = target;
 
       states.forEach((state, element) => {
         if (element !== target) {
+          if (
+            state.targetX === 0 &&
+            state.targetY === 0 &&
+            !element.classList.contains("is-tilting")
+          ) {
+            return;
+          }
           state.targetX = 0;
           state.targetY = 0;
           element.classList.remove("is-tilting");
@@ -86,6 +99,8 @@ function initializeTilt() {
   );
 
   document.addEventListener("pointerleave", () => {
+    if (hovered === null) return;
+    hovered = null;
     states.forEach((state, element) => {
       state.targetX = 0;
       state.targetY = 0;
