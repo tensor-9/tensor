@@ -8538,27 +8538,27 @@ msgctxt "page:showcase/th04/index.html"
 msgid "Back to top"
 msgstr "回到顶部"
 
-#: website/public/assets/main.js:29
+#: website/public/assets/main.js:31
 msgctxt "runtime"
 msgid "Copied"
 msgstr "已复制"
 
-#: website/public/assets/main.js:40
+#: website/public/assets/main.js:42
 msgctxt "runtime"
 msgid "Selected"
 msgstr "已选中"
 
-#: website/public/assets/main.js:31
+#: website/public/assets/main.js:33
 msgctxt "runtime"
 msgid "Code copied to clipboard."
 msgstr "代码已复制到剪贴板。"
 
-#: website/public/assets/main.js:42
+#: website/public/assets/main.js:44
 msgctxt "runtime"
 msgid "Code selected. Use your keyboard to copy it."
 msgstr "代码已选中，请用键盘快捷键复制。"
 
-#: website/public/assets/main.js:169
+#: website/public/assets/main.js:182
 #, python-brace-format
 msgctxt "runtime"
 msgid "Tensor on GitHub ({count})"

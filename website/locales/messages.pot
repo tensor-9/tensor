@@ -14460,27 +14460,27 @@ msgctxt "runtime"
 msgid "For multiplication, 10 becomes 0.1. Press = to multiply."
 msgstr ""
 
-#: website/public/assets/main.js:29
+#: website/public/assets/main.js:31
 msgctxt "runtime"
 msgid "Copied"
 msgstr ""
 
-#: website/public/assets/main.js:31
+#: website/public/assets/main.js:33
 msgctxt "runtime"
 msgid "Code copied to clipboard."
 msgstr ""
 
-#: website/public/assets/main.js:40
+#: website/public/assets/main.js:42
 msgctxt "runtime"
 msgid "Selected"
 msgstr ""
 
-#: website/public/assets/main.js:42
+#: website/public/assets/main.js:44
 msgctxt "runtime"
 msgid "Code selected. Use your keyboard to copy it."
 msgstr ""
 
-#: website/public/assets/main.js:169
+#: website/public/assets/main.js:182
 #, python-brace-format
 msgctxt "runtime"
 msgid "Tensor on GitHub ({count})"

@@ -9450,27 +9450,27 @@ msgctxt "page:showcase/th04/index.html"
 msgid "Back to top"
 msgstr "Torna in alto"
 
-#: website/public/assets/main.js:29
+#: website/public/assets/main.js:31
 msgctxt "runtime"
 msgid "Copied"
 msgstr "Copiare"
 
-#: website/public/assets/main.js:40
+#: website/public/assets/main.js:42
 msgctxt "runtime"
 msgid "Selected"
 msgstr "Selezionato"
 
-#: website/public/assets/main.js:31
+#: website/public/assets/main.js:33
 msgctxt "runtime"
 msgid "Code copied to clipboard."
 msgstr "Codice copiato negli appunti."
 
-#: website/public/assets/main.js:42
+#: website/public/assets/main.js:44
 msgctxt "runtime"
 msgid "Code selected. Use your keyboard to copy it."
 msgstr "Codice selezionato. Usa la tastiera per copiarlo."
 
-#: website/public/assets/main.js:169
+#: website/public/assets/main.js:182
 #, python-brace-format
 msgctxt "runtime"
 msgid "Tensor on GitHub ({count})"

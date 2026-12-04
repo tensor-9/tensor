@@ -12044,29 +12044,29 @@ msgstr ""
 "Στον πολλαπλασιασμό, το 10 γίνεται 0.1. Πατήστε = για να εκτελέσετε τον "
 "πολλαπλασιασμό."
 
-#: website/public/assets/main.js:29
+#: website/public/assets/main.js:31
 msgctxt "runtime"
 msgid "Copied"
 msgstr "Αντιγράφηκε"
 
-#: website/public/assets/main.js:31
+#: website/public/assets/main.js:33
 msgctxt "runtime"
 msgid "Code copied to clipboard."
 msgstr "Ο κώδικας αντιγράφηκε στο πρόχειρο."
 
-#: website/public/assets/main.js:40
+#: website/public/assets/main.js:42
 msgctxt "runtime"
 msgid "Selected"
 msgstr "Επιλέχθηκε"
 
-#: website/public/assets/main.js:42
+#: website/public/assets/main.js:44
 msgctxt "runtime"
 msgid "Code selected. Use your keyboard to copy it."
 msgstr ""
 "Ο κώδικας επιλέχθηκε. Χρησιμοποιήστε το πληκτρολόγιό σας για να τον "
 "αντιγράψετε."
 
-#: website/public/assets/main.js:169
+#: website/public/assets/main.js:182
 #, python-brace-format
 msgctxt "runtime"
 msgid "Tensor on GitHub ({count})"
