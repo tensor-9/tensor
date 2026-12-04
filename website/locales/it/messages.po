@@ -64,7 +64,7 @@ msgstr "Di Tensor * 10 ottobre 2026"
 
 #. {ph0}: <span aria-hidden="true">
 #. {ph1}: </span>
-#: website/public/agents/index.html:901 website/public/blog/index.html:262
+#: website/public/agents/index.html:903 website/public/blog/index.html:262
 #: website/public/blog/reverse-engineering-models/index.html:901
 #: website/public/blog/touhou-reconstruction/index.html:1098
 #: website/public/examples/dino-lab/index.html:493
@@ -76,7 +76,7 @@ msgstr "Di Tensor * 10 ottobre 2026"
 #: website/public/guides/javascript/index.html:531
 #: website/public/guides/native/index.html:531
 #: website/public/guides/rl-environments/index.html:518
-#: website/public/index.html:571 website/public/prompts/index.html:1548
+#: website/public/index.html:1244 website/public/prompts/index.html:1548
 #: website/public/showcase/aegis/index.html:833
 #: website/public/showcase/ctf/index.html:795
 #: website/public/showcase/dx-ball/index.html:810
@@ -5467,7 +5467,7 @@ msgctxt "page:index.html"
 msgid "Copy setup command"
 msgstr "Copia comando setup"
 
-#: website/public/index.html:571
+#: website/public/index.html:1244
 msgctxt "page:index.html"
 msgid "Back to top"
 msgstr "Torna in alto"
@@ -10024,7 +10024,7 @@ msgctxt "shared"
 msgid "Guides"
 msgstr "Guide"
 
-#: website/public/agents/index.html:893 website/public/blog/index.html:254
+#: website/public/agents/index.html:895 website/public/blog/index.html:254
 #: website/public/blog/reverse-engineering-models/index.html:893
 #: website/public/blog/touhou-reconstruction/index.html:1090
 #: website/public/examples/dino-lab/index.html:485
@@ -10036,7 +10036,7 @@ msgstr "Guide"
 #: website/public/guides/javascript/index.html:523
 #: website/public/guides/native/index.html:523
 #: website/public/guides/rl-environments/index.html:510
-#: website/public/index.html:563 website/public/prompts/index.html:1540
+#: website/public/index.html:1236 website/public/prompts/index.html:1540
 #: website/public/showcase/aegis/index.html:825
 #: website/public/showcase/ctf/index.html:787
 #: website/public/showcase/dx-ball/index.html:802
@@ -10047,7 +10047,7 @@ msgctxt "shared"
 msgid "Source"
 msgstr "Codice sorgente"
 
-#: website/public/agents/index.html:894 website/public/blog/index.html:255
+#: website/public/agents/index.html:896 website/public/blog/index.html:255
 #: website/public/blog/reverse-engineering-models/index.html:894
 #: website/public/blog/touhou-reconstruction/index.html:1091
 #: website/public/examples/dino-lab/index.html:486
@@ -10059,7 +10059,7 @@ msgstr "Codice sorgente"
 #: website/public/guides/javascript/index.html:524
 #: website/public/guides/native/index.html:524
 #: website/public/guides/rl-environments/index.html:511
-#: website/public/index.html:564 website/public/prompts/index.html:1541
+#: website/public/index.html:1237 website/public/prompts/index.html:1541
 #: website/public/showcase/aegis/index.html:826
 #: website/public/showcase/ctf/index.html:788
 #: website/public/showcase/dx-ball/index.html:803
@@ -10070,7 +10070,7 @@ msgctxt "shared"
 msgid "MIT license"
 msgstr "Licenza MIT"
 
-#: website/public/agents/index.html:895 website/public/blog/index.html:256
+#: website/public/agents/index.html:897 website/public/blog/index.html:256
 #: website/public/blog/reverse-engineering-models/index.html:895
 #: website/public/blog/touhou-reconstruction/index.html:1092
 #: website/public/examples/dino-lab/index.html:487
@@ -10082,7 +10082,7 @@ msgstr "Licenza MIT"
 #: website/public/guides/javascript/index.html:525
 #: website/public/guides/native/index.html:525
 #: website/public/guides/rl-environments/index.html:512
-#: website/public/index.html:565 website/public/prompts/index.html:1542
+#: website/public/index.html:1238 website/public/prompts/index.html:1542
 #: website/public/showcase/aegis/index.html:827
 #: website/public/showcase/ctf/index.html:789
 #: website/public/showcase/dx-ball/index.html:804
@@ -10093,7 +10093,7 @@ msgctxt "shared"
 msgid "Join the community"
 msgstr "Unisciti alla community"
 
-#: website/public/agents/index.html:896 website/public/blog/index.html:257
+#: website/public/agents/index.html:898 website/public/blog/index.html:257
 #: website/public/blog/reverse-engineering-models/index.html:896
 #: website/public/blog/touhou-reconstruction/index.html:1093
 #: website/public/examples/dino-lab/index.html:488
@@ -10105,7 +10105,7 @@ msgstr "Unisciti alla community"
 #: website/public/guides/javascript/index.html:526
 #: website/public/guides/native/index.html:526
 #: website/public/guides/rl-environments/index.html:513
-#: website/public/index.html:566 website/public/prompts/index.html:1543
+#: website/public/index.html:1239 website/public/prompts/index.html:1543
 #: website/public/showcase/aegis/index.html:828
 #: website/public/showcase/ctf/index.html:790
 #: website/public/showcase/dx-ball/index.html:805
@@ -13520,7 +13520,7 @@ msgctxt "page:get-started/index.html"
 msgid "Then check Ghidra and save its paths for your client:"
 msgstr "Poi controlla Ghidra e salva i suoi percorsi per l'applicazione:"
 
-#: website/public/index.html:545
+#: website/public/index.html:1218
 msgctxt "page:index.html"
 msgid "Get started"
 msgstr "Inizia"
@@ -15918,7 +15918,7 @@ msgctxt "page:prompts/index.html"
 msgid "Back to top"
 msgstr ""
 
-#: website/public/agents/index.html:890 website/public/blog/index.html:251
+#: website/public/agents/index.html:892 website/public/blog/index.html:251
 #: website/public/blog/reverse-engineering-models/index.html:890
 #: website/public/blog/touhou-reconstruction/index.html:1087
 #: website/public/examples/dino-lab/index.html:482
@@ -15930,7 +15930,7 @@ msgstr ""
 #: website/public/guides/javascript/index.html:520
 #: website/public/guides/native/index.html:520
 #: website/public/guides/rl-environments/index.html:507
-#: website/public/index.html:560 website/public/prompts/index.html:1537
+#: website/public/index.html:1233 website/public/prompts/index.html:1537
 #: website/public/showcase/aegis/index.html:822
 #: website/public/showcase/ctf/index.html:784
 #: website/public/showcase/dx-ball/index.html:799
@@ -16540,12 +16540,7 @@ msgctxt "page:index.html"
 msgid "Prefer to read first? {ph0}Walk through a first investigation{ph1}."
 msgstr ""
 
-#: website/public/index.html:492
-msgctxt "page:index.html"
-msgid "04 / Reading"
-msgstr ""
-
-#: website/public/index.html:493
+#: website/public/index.html:1166
 msgctxt "page:index.html"
 msgid "Investigations, methods and examples."
 msgstr ""
@@ -16558,7 +16553,7 @@ msgstr ""
 #. {ph5}: </span >
 #. {ph6}: <span class="cp-read-arrow" aria-hidden="true">
 #. {ph7}: </span>
-#: website/public/index.html:496
+#: website/public/index.html:1169
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -16574,7 +16569,7 @@ msgstr ""
 #. {ph5}: </span >
 #. {ph6}: <span class="cp-read-arrow" aria-hidden="true">
 #. {ph7}: </span>
-#: website/public/index.html:504
+#: website/public/index.html:1177
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -16590,7 +16585,7 @@ msgstr ""
 #. {ph5}: </span >
 #. {ph6}: <span class="cp-read-arrow" aria-hidden="true">
 #. {ph7}: </span>
-#: website/public/index.html:513
+#: website/public/index.html:1186
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -16606,7 +16601,7 @@ msgstr ""
 #. {ph5}: </span >
 #. {ph6}: <span class="cp-read-arrow" aria-hidden="true">
 #. {ph7}: </span>
-#: website/public/index.html:522
+#: website/public/index.html:1195
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -16614,24 +16609,19 @@ msgid ""
 "you do not know where to start.{ph5} {ph6}↗{ph7}"
 msgstr ""
 
-#: website/public/index.html:537
-msgctxt "page:index.html"
-msgid "05 / Start"
-msgstr ""
-
-#: website/public/index.html:538
+#: website/public/index.html:1211
 msgctxt "page:index.html"
 msgid "Bring the system you cannot open."
 msgstr ""
 
-#: website/public/index.html:539
+#: website/public/index.html:1212
 msgctxt "page:index.html"
 msgid ""
 "Tensor is open source, runs on your machine and answers to your agent. Start"
 " with something small and see how far the code takes you."
 msgstr ""
 
-#: website/public/index.html:546
+#: website/public/index.html:1219
 msgctxt "page:index.html"
 msgid "View the source"
 msgstr ""
@@ -16735,264 +16725,9 @@ msgctxt "page:agents/index.html"
 msgid "Desktop"
 msgstr ""
 
-#. {ph0}: <span>
-#. {ph1}: </span>
-#. {ph2}: <span>
-#. {ph3}: </span>
-#: website/public/agents/index.html:244 website/public/agents/index.html:286
-#, python-brace-format
-msgctxt "page:agents/index.html"
-msgid "{ph0}MCP{ph1}{ph2}Plugin{ph3}"
-msgstr ""
-
-#. {ph0}: <a href="../get-started/#choose-agent">
-#. {ph1}: </a>
-#: website/public/agents/index.html:280
-#, python-brace-format
-msgctxt "page:agents/index.html"
-msgid "{ph0}Claude Code{ph1}"
-msgstr ""
-
-#: website/public/agents/index.html:281
-msgctxt "page:agents/index.html"
-msgid ""
-"Tensor registers as an MCP server, and the Claude Code plugin adds Tensor's "
-"workflow guidance."
-msgstr ""
-
-#: website/public/agents/index.html:282 website/public/agents/index.html:324
-#: website/public/agents/index.html:366 website/public/agents/index.html:408
-#: website/public/agents/index.html:450 website/public/agents/index.html:492
-#: website/public/agents/index.html:534 website/public/agents/index.html:576
-#: website/public/agents/index.html:618 website/public/agents/index.html:660
-#: website/public/agents/index.html:702 website/public/agents/index.html:744
-#: website/public/agents/index.html:786 website/public/agents/index.html:828
-#: website/public/agents/index.html:870
-msgctxt "page:agents/index.html"
-msgid "View setup"
-msgstr ""
-
-#. {ph0}: <a href="../get-started/#choose-agent">
-#. {ph1}: </a>
-#: website/public/agents/index.html:322
-#, python-brace-format
-msgctxt "page:agents/index.html"
-msgid "{ph0}OpenAI Codex{ph1}"
-msgstr ""
-
-#: website/public/agents/index.html:323
-msgctxt "page:agents/index.html"
-msgid ""
-"Setup writes Tensor's server entry and the matching workflow files Codex "
-"reads."
-msgstr ""
-
-#. {ph0}: <span>
-#. {ph1}: </span>
-#. {ph2}: <span>
-#. {ph3}: </span>
-#: website/public/agents/index.html:328
-#, python-brace-format
-msgctxt "page:agents/index.html"
-msgid "{ph0}MCP{ph1}{ph2}Marketplace{ph3}"
-msgstr ""
-
-#. {ph0}: <a href="../get-started/#choose-agent">
-#. {ph1}: </a>
-#: website/public/agents/index.html:364
-#, python-brace-format
-msgctxt "page:agents/index.html"
-msgid "{ph0}Cursor{ph1}"
-msgstr ""
-
-#: website/public/agents/index.html:365
-msgctxt "page:agents/index.html"
-msgid ""
-"Install from the Cursor Marketplace or register the local server, then work "
-"in Agent mode."
-msgstr ""
-
-#. {ph0}: <a href="../get-started/#choose-agent">
-#. {ph1}: </a>
-#: website/public/agents/index.html:406
-#, python-brace-format
-msgctxt "page:agents/index.html"
-msgid "{ph0}Gemini CLI{ph1}"
-msgstr ""
-
-#: website/public/agents/index.html:407
-msgctxt "page:agents/index.html"
-msgid ""
-"A local MCP registration lets Gemini CLI call Tensor's analysis tools "
-"directly."
-msgstr ""
-
-#. {ph0}: <a href="../get-started/#choose-agent">
-#. {ph1}: </a>
-#: website/public/agents/index.html:448
-#, python-brace-format
-msgctxt "page:agents/index.html"
-msgid "{ph0}GitHub Copilot CLI{ph1}"
-msgstr ""
-
-#: website/public/agents/index.html:449
-msgctxt "page:agents/index.html"
-msgid ""
-"Setup adds the MCP entry Copilot CLI reads, with Tensor's instructions "
-"beside it."
-msgstr ""
-
-#. {ph0}: <a href="../get-started/#choose-agent">
-#. {ph1}: </a>
-#: website/public/agents/index.html:490
-#, python-brace-format
-msgctxt "page:agents/index.html"
-msgid "{ph0}VS Code{ph1}"
-msgstr ""
-
-#: website/public/agents/index.html:491
-msgctxt "page:agents/index.html"
-msgid ""
-"Connect Tensor through the editor's MCP support and keep the evidence in the"
-" chat."
-msgstr ""
-
-#. {ph0}: <a href="../get-started/#choose-agent">
-#. {ph1}: </a>
-#: website/public/agents/index.html:532
-#, python-brace-format
-msgctxt "page:agents/index.html"
-msgid "{ph0}Windsurf{ph1}"
-msgstr ""
-
-#: website/public/agents/index.html:533
-msgctxt "page:agents/index.html"
-msgid ""
-"Tensor appears as a local server inside Windsurf's agent panel, ready for "
-"the first task."
-msgstr ""
-
-#. {ph0}: <a href="../get-started/#choose-agent">
-#. {ph1}: </a>
-#: website/public/agents/index.html:574
-#, python-brace-format
-msgctxt "page:agents/index.html"
-msgid "{ph0}Cline{ph1}"
-msgstr ""
-
-#: website/public/agents/index.html:575
-msgctxt "page:agents/index.html"
-msgid ""
-"Works with the Cline CLI and its VS Code, Cursor and Windsurf integrations."
-msgstr ""
-
-#. {ph0}: <a href="../get-started/#choose-agent">
-#. {ph1}: </a>
-#: website/public/agents/index.html:616
-#, python-brace-format
-msgctxt "page:agents/index.html"
-msgid "{ph0}OpenCode{ph1}"
-msgstr ""
-
-#: website/public/agents/index.html:617
-msgctxt "page:agents/index.html"
-msgid ""
-"Setup adds Tensor's server and workflow instructions to OpenCode's own "
-"config."
-msgstr ""
-
-#. {ph0}: <a href="../get-started/#choose-agent">
-#. {ph1}: </a>
-#: website/public/agents/index.html:658
-#, python-brace-format
-msgctxt "page:agents/index.html"
-msgid "{ph0}Zed{ph1}"
-msgstr ""
-
-#: website/public/agents/index.html:659
-msgctxt "page:agents/index.html"
-msgid ""
-"Register the server once in Zed's agent panel and Tensor stays one call "
-"away."
-msgstr ""
-
-#. {ph0}: <a href="../get-started/#choose-agent">
-#. {ph1}: </a>
-#: website/public/agents/index.html:700
-#, python-brace-format
-msgctxt "page:agents/index.html"
-msgid "{ph0}Qwen Code{ph1}"
-msgstr ""
-
-#: website/public/agents/index.html:701
-msgctxt "page:agents/index.html"
-msgid ""
-"Tensor appears as a local MCP server with the same tool set as every other "
-"client."
-msgstr ""
-
-#. {ph0}: <a href="../get-started/#choose-agent">
-#. {ph1}: </a>
-#: website/public/agents/index.html:742
-#, python-brace-format
-msgctxt "page:agents/index.html"
-msgid "{ph0}Kimi Code{ph1}"
-msgstr ""
-
-#: website/public/agents/index.html:743
-msgctxt "page:agents/index.html"
-msgid ""
-"A local MCP registration plus Tensor's workflow guidance, written during "
-"setup."
-msgstr ""
-
-#. {ph0}: <a href="../get-started/#choose-agent">
-#. {ph1}: </a>
-#: website/public/agents/index.html:784
-#, python-brace-format
-msgctxt "page:agents/index.html"
-msgid "{ph0}Grok Build{ph1}"
-msgstr ""
-
-#: website/public/agents/index.html:785
-msgctxt "page:agents/index.html"
-msgid ""
-"Setup targets Grok Build directly; Grok Bot uses a manual hosted connector."
-msgstr ""
-
-#. {ph0}: <a href="../get-started/#choose-agent">
-#. {ph1}: </a>
-#: website/public/agents/index.html:826
-#, python-brace-format
-msgctxt "page:agents/index.html"
-msgid "{ph0}Claude Desktop{ph1}"
-msgstr ""
-
-#: website/public/agents/index.html:827
-msgctxt "page:agents/index.html"
-msgid ""
-"The desktop client points at the same local server, so no terminal is "
-"needed."
-msgstr ""
-
-#. {ph0}: <a href="../get-started/#choose-agent">
-#. {ph1}: </a>
-#: website/public/agents/index.html:868
-#, python-brace-format
-msgctxt "page:agents/index.html"
-msgid "{ph0}LM Studio{ph1}"
-msgstr ""
-
-#: website/public/agents/index.html:869
-msgctxt "page:agents/index.html"
-msgid ""
-"Register Tensor's server with LM Studio and run the whole loop against a "
-"local model."
-msgstr ""
-
 #. {ph0}: <a href="../get-started/">
 #. {ph1}: </a>
-#: website/public/agents/index.html:875
+#: website/public/agents/index.html:877
 #, python-brace-format
 msgctxt "page:agents/index.html"
 msgid ""
@@ -17023,85 +16758,891 @@ msgctxt "page:agents/index.html"
 msgid "Supported agents"
 msgstr ""
 
-#: website/public/agents/index.html:245
-msgctxt "page:agents/index.html"
-msgid "Set up Tensor with Claude Code"
-msgstr ""
-
-#: website/public/agents/index.html:287
-msgctxt "page:agents/index.html"
-msgid "Set up Tensor with OpenAI Codex"
-msgstr ""
-
-#: website/public/agents/index.html:329
-msgctxt "page:agents/index.html"
-msgid "Set up Tensor with Cursor"
-msgstr ""
-
-#: website/public/agents/index.html:371
-msgctxt "page:agents/index.html"
-msgid "Set up Tensor with Gemini CLI"
-msgstr ""
-
-#: website/public/agents/index.html:413
-msgctxt "page:agents/index.html"
-msgid "Set up Tensor with GitHub Copilot CLI"
-msgstr ""
-
-#: website/public/agents/index.html:455
-msgctxt "page:agents/index.html"
-msgid "Set up Tensor with VS Code"
-msgstr ""
-
-#: website/public/agents/index.html:497
-msgctxt "page:agents/index.html"
-msgid "Set up Tensor with Windsurf"
-msgstr ""
-
-#: website/public/agents/index.html:539
-msgctxt "page:agents/index.html"
-msgid "Set up Tensor with Cline"
-msgstr ""
-
-#: website/public/agents/index.html:581
-msgctxt "page:agents/index.html"
-msgid "Set up Tensor with OpenCode"
-msgstr ""
-
-#: website/public/agents/index.html:623
-msgctxt "page:agents/index.html"
-msgid "Set up Tensor with Zed"
-msgstr ""
-
-#: website/public/agents/index.html:665
-msgctxt "page:agents/index.html"
-msgid "Set up Tensor with Qwen Code"
-msgstr ""
-
-#: website/public/agents/index.html:707
-msgctxt "page:agents/index.html"
-msgid "Set up Tensor with Kimi Code"
-msgstr ""
-
-#: website/public/agents/index.html:749
-msgctxt "page:agents/index.html"
-msgid "Set up Tensor with Grok Build"
-msgstr ""
-
-#: website/public/agents/index.html:791
-msgctxt "page:agents/index.html"
-msgid "Set up Tensor with Claude Desktop"
-msgstr ""
-
-#: website/public/agents/index.html:833
-msgctxt "page:agents/index.html"
-msgid "Set up Tensor with LM Studio"
-msgstr ""
-
-#: website/public/agents/index.html:901
+#: website/public/agents/index.html:903
 msgctxt "page:agents/index.html"
 msgid "Back to top"
 msgstr ""
+
+#: website/public/index.html:492
+msgctxt "page:index.html"
+msgid "04 / Agents"
+msgstr ""
+
+#: website/public/index.html:493
+msgctxt "page:index.html"
+msgid "Your agent already has the tools."
+msgstr ""
+
+#: website/public/index.html:494
+msgctxt "page:index.html"
+msgid "MCP server · Plugin · 15 clients"
+msgstr ""
+
+#: website/public/index.html:496
+msgctxt "page:index.html"
+msgid ""
+"Tensor runs on your machine and speaks MCP, so the agent you already work in"
+" can open a binary, read its code, compare builds and keep the evidence. "
+"Spin the shelf to find yours."
+msgstr ""
+
+#: website/public/index.html:1145
+msgctxt "page:index.html"
+msgid "Drag to spin the shelf"
+msgstr ""
+
+#. {ph0}: <a href="agents/">
+#. {ph1}: </a>
+#: website/public/index.html:1156
+#, python-brace-format
+msgctxt "page:index.html"
+msgid "{ph0}Every agent, with the setup for each{ph1}"
+msgstr ""
+
+#: website/public/index.html:1165
+msgctxt "page:index.html"
+msgid "05 / Reading"
+msgstr ""
+
+#: website/public/index.html:1210
+msgctxt "page:index.html"
+msgid "06 / Start"
+msgstr ""
+
+#: website/public/index.html:502
+msgctxt "page:index.html"
+msgid "Supported agents. Drag, scroll or use the arrow keys to browse."
+msgstr ""
+
+#: website/public/index.html:1147
+msgctxt "page:index.html"
+msgid "Show previous agents"
+msgstr ""
+
+#: website/public/index.html:1150
+msgctxt "page:index.html"
+msgid "Show next agents"
+msgstr ""
+
+#. {ph0}: <span>
+#. {ph1}: </span>
+#. {ph2}: <span>
+#. {ph3}: </span>
+#: website/public/agents/index.html:245 website/public/agents/index.html:287
+#: website/public/index.html:512 website/public/index.html:554
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}MCP{ph1}{ph2}Plugin{ph3}"
+msgstr ""
+
+#. {ph0}: <a href="../get-started/#choose-agent">
+#. {ph1}: </a>
+#: website/public/agents/index.html:281 website/public/index.html:548
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}Claude Code{ph1}"
+msgstr ""
+
+#: website/public/agents/index.html:282 website/public/index.html:549
+msgctxt "shared"
+msgid ""
+"Tensor registers as an MCP server, and the Claude Code plugin adds Tensor's "
+"workflow guidance."
+msgstr ""
+
+#: website/public/agents/index.html:283 website/public/agents/index.html:325
+#: website/public/agents/index.html:367 website/public/agents/index.html:409
+#: website/public/agents/index.html:451 website/public/agents/index.html:493
+#: website/public/agents/index.html:535 website/public/agents/index.html:577
+#: website/public/agents/index.html:619 website/public/agents/index.html:661
+#: website/public/agents/index.html:703 website/public/agents/index.html:745
+#: website/public/agents/index.html:787 website/public/agents/index.html:829
+#: website/public/agents/index.html:871 website/public/index.html:550
+#: website/public/index.html:592 website/public/index.html:634
+#: website/public/index.html:676 website/public/index.html:718
+#: website/public/index.html:760 website/public/index.html:802
+#: website/public/index.html:844 website/public/index.html:886
+#: website/public/index.html:928 website/public/index.html:970
+#: website/public/index.html:1012 website/public/index.html:1054
+#: website/public/index.html:1096 website/public/index.html:1138
+msgctxt "shared"
+msgid "View setup"
+msgstr ""
+
+#. {ph0}: <a href="../get-started/#choose-agent">
+#. {ph1}: </a>
+#: website/public/agents/index.html:323 website/public/index.html:590
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}OpenAI Codex{ph1}"
+msgstr ""
+
+#: website/public/agents/index.html:324 website/public/index.html:591
+msgctxt "shared"
+msgid ""
+"Setup writes Tensor's server entry and the matching workflow files Codex "
+"reads."
+msgstr ""
+
+#. {ph0}: <span>
+#. {ph1}: </span>
+#. {ph2}: <span>
+#. {ph3}: </span>
+#: website/public/agents/index.html:329 website/public/index.html:596
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}MCP{ph1}{ph2}Marketplace{ph3}"
+msgstr ""
+
+#. {ph0}: <a href="../get-started/#choose-agent">
+#. {ph1}: </a>
+#: website/public/agents/index.html:365 website/public/index.html:632
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}Cursor{ph1}"
+msgstr ""
+
+#: website/public/agents/index.html:366 website/public/index.html:633
+msgctxt "shared"
+msgid ""
+"Install from the Cursor Marketplace or register the local server, then work "
+"in Agent mode."
+msgstr ""
+
+#. {ph0}: <a href="../get-started/#choose-agent">
+#. {ph1}: </a>
+#: website/public/agents/index.html:407 website/public/index.html:674
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}Gemini CLI{ph1}"
+msgstr ""
+
+#: website/public/agents/index.html:408 website/public/index.html:675
+msgctxt "shared"
+msgid ""
+"A local MCP registration lets Gemini CLI call Tensor's analysis tools "
+"directly."
+msgstr ""
+
+#. {ph0}: <a href="../get-started/#choose-agent">
+#. {ph1}: </a>
+#: website/public/agents/index.html:449 website/public/index.html:716
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}GitHub Copilot CLI{ph1}"
+msgstr ""
+
+#: website/public/agents/index.html:450 website/public/index.html:717
+msgctxt "shared"
+msgid ""
+"Setup adds the MCP entry Copilot CLI reads, with Tensor's instructions "
+"beside it."
+msgstr ""
+
+#. {ph0}: <a href="../get-started/#choose-agent">
+#. {ph1}: </a>
+#: website/public/agents/index.html:491 website/public/index.html:758
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}VS Code{ph1}"
+msgstr ""
+
+#: website/public/agents/index.html:492 website/public/index.html:759
+msgctxt "shared"
+msgid ""
+"Connect Tensor through the editor's MCP support and keep the evidence in the"
+" chat."
+msgstr ""
+
+#. {ph0}: <a href="../get-started/#choose-agent">
+#. {ph1}: </a>
+#: website/public/agents/index.html:533 website/public/index.html:800
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}Windsurf{ph1}"
+msgstr ""
+
+#: website/public/agents/index.html:534 website/public/index.html:801
+msgctxt "shared"
+msgid ""
+"Tensor appears as a local server inside Windsurf's agent panel, ready for "
+"the first task."
+msgstr ""
+
+#. {ph0}: <a href="../get-started/#choose-agent">
+#. {ph1}: </a>
+#: website/public/agents/index.html:575 website/public/index.html:842
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}Cline{ph1}"
+msgstr ""
+
+#: website/public/agents/index.html:576 website/public/index.html:843
+msgctxt "shared"
+msgid ""
+"Works with the Cline CLI and its VS Code, Cursor and Windsurf integrations."
+msgstr ""
+
+#. {ph0}: <a href="../get-started/#choose-agent">
+#. {ph1}: </a>
+#: website/public/agents/index.html:617 website/public/index.html:884
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}OpenCode{ph1}"
+msgstr ""
+
+#: website/public/agents/index.html:618 website/public/index.html:885
+msgctxt "shared"
+msgid ""
+"Setup adds Tensor's server and workflow instructions to OpenCode's own "
+"config."
+msgstr ""
+
+#. {ph0}: <a href="../get-started/#choose-agent">
+#. {ph1}: </a>
+#: website/public/agents/index.html:659 website/public/index.html:926
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}Zed{ph1}"
+msgstr ""
+
+#: website/public/agents/index.html:660 website/public/index.html:927
+msgctxt "shared"
+msgid ""
+"Register the server once in Zed's agent panel and Tensor stays one call "
+"away."
+msgstr ""
+
+#. {ph0}: <a href="../get-started/#choose-agent">
+#. {ph1}: </a>
+#: website/public/agents/index.html:701 website/public/index.html:968
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}Qwen Code{ph1}"
+msgstr ""
+
+#: website/public/agents/index.html:702 website/public/index.html:969
+msgctxt "shared"
+msgid ""
+"Tensor appears as a local MCP server with the same tool set as every other "
+"client."
+msgstr ""
+
+#. {ph0}: <a href="../get-started/#choose-agent">
+#. {ph1}: </a>
+#: website/public/agents/index.html:743 website/public/index.html:1010
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}Kimi Code{ph1}"
+msgstr ""
+
+#: website/public/agents/index.html:744 website/public/index.html:1011
+msgctxt "shared"
+msgid ""
+"A local MCP registration plus Tensor's workflow guidance, written during "
+"setup."
+msgstr ""
+
+#. {ph0}: <a href="../get-started/#choose-agent">
+#. {ph1}: </a>
+#: website/public/agents/index.html:785 website/public/index.html:1052
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}Grok Build{ph1}"
+msgstr ""
+
+#: website/public/agents/index.html:786 website/public/index.html:1053
+msgctxt "shared"
+msgid ""
+"Setup targets Grok Build directly; Grok Bot uses a manual hosted connector."
+msgstr ""
+
+#. {ph0}: <a href="../get-started/#choose-agent">
+#. {ph1}: </a>
+#: website/public/agents/index.html:827 website/public/index.html:1094
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}Claude Desktop{ph1}"
+msgstr ""
+
+#: website/public/agents/index.html:828 website/public/index.html:1095
+msgctxt "shared"
+msgid ""
+"The desktop client points at the same local server, so no terminal is "
+"needed."
+msgstr ""
+
+#. {ph0}: <a href="../get-started/#choose-agent">
+#. {ph1}: </a>
+#: website/public/agents/index.html:869 website/public/index.html:1136
+#, python-brace-format
+msgctxt "shared"
+msgid "{ph0}LM Studio{ph1}"
+msgstr ""
+
+#: website/public/agents/index.html:870 website/public/index.html:1137
+msgctxt "shared"
+msgid ""
+"Register Tensor's server with LM Studio and run the whole loop against a "
+"local model."
+msgstr ""
+
+#: website/public/agents/index.html:246 website/public/index.html:513
+msgctxt "shared"
+msgid "Set up Tensor with Claude Code"
+msgstr ""
+
+#: website/public/agents/index.html:288 website/public/index.html:555
+msgctxt "shared"
+msgid "Set up Tensor with OpenAI Codex"
+msgstr ""
+
+#: website/public/agents/index.html:330 website/public/index.html:597
+msgctxt "shared"
+msgid "Set up Tensor with Cursor"
+msgstr ""
+
+#: website/public/agents/index.html:372 website/public/index.html:639
+msgctxt "shared"
+msgid "Set up Tensor with Gemini CLI"
+msgstr ""
+
+#: website/public/agents/index.html:414 website/public/index.html:681
+msgctxt "shared"
+msgid "Set up Tensor with GitHub Copilot CLI"
+msgstr ""
+
+#: website/public/agents/index.html:456 website/public/index.html:723
+msgctxt "shared"
+msgid "Set up Tensor with VS Code"
+msgstr ""
+
+#: website/public/agents/index.html:498 website/public/index.html:765
+msgctxt "shared"
+msgid "Set up Tensor with Windsurf"
+msgstr ""
+
+#: website/public/agents/index.html:540 website/public/index.html:807
+msgctxt "shared"
+msgid "Set up Tensor with Cline"
+msgstr ""
+
+#: website/public/agents/index.html:582 website/public/index.html:849
+msgctxt "shared"
+msgid "Set up Tensor with OpenCode"
+msgstr ""
+
+#: website/public/agents/index.html:624 website/public/index.html:891
+msgctxt "shared"
+msgid "Set up Tensor with Zed"
+msgstr ""
+
+#: website/public/agents/index.html:666 website/public/index.html:933
+msgctxt "shared"
+msgid "Set up Tensor with Qwen Code"
+msgstr ""
+
+#: website/public/agents/index.html:708 website/public/index.html:975
+msgctxt "shared"
+msgid "Set up Tensor with Kimi Code"
+msgstr ""
+
+#: website/public/agents/index.html:750 website/public/index.html:1017
+msgctxt "shared"
+msgid "Set up Tensor with Grok Build"
+msgstr ""
+
+#: website/public/agents/index.html:792 website/public/index.html:1059
+msgctxt "shared"
+msgid "Set up Tensor with Claude Desktop"
+msgstr ""
+
+#: website/public/agents/index.html:834 website/public/index.html:1101
+msgctxt "shared"
+msgid "Set up Tensor with LM Studio"
+msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:agents/index.html"
+#~ msgid "{ph0}MCP{ph1}{ph2}Plugin{ph3}"
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:agents/index.html"
+#~ msgid "{ph0}Claude Code{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid ""
+#~ "Tensor registers as an MCP server, and the Claude Code plugin adds Tensor's "
+#~ "workflow guidance."
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid "View setup"
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:agents/index.html"
+#~ msgid "{ph0}OpenAI Codex{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid ""
+#~ "Setup writes Tensor's server entry and the matching workflow files Codex "
+#~ "reads."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:agents/index.html"
+#~ msgid "{ph0}MCP{ph1}{ph2}Marketplace{ph3}"
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:agents/index.html"
+#~ msgid "{ph0}Cursor{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid ""
+#~ "Install from the Cursor Marketplace or register the local server, then work "
+#~ "in Agent mode."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:agents/index.html"
+#~ msgid "{ph0}Gemini CLI{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid ""
+#~ "A local MCP registration lets Gemini CLI call Tensor's analysis tools "
+#~ "directly."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:agents/index.html"
+#~ msgid "{ph0}GitHub Copilot CLI{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid ""
+#~ "Setup adds the MCP entry Copilot CLI reads, with Tensor's instructions "
+#~ "beside it."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:agents/index.html"
+#~ msgid "{ph0}VS Code{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid ""
+#~ "Connect Tensor through the editor's MCP support and keep the evidence in the"
+#~ " chat."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:agents/index.html"
+#~ msgid "{ph0}Windsurf{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid ""
+#~ "Tensor appears as a local server inside Windsurf's agent panel, ready for "
+#~ "the first task."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:agents/index.html"
+#~ msgid "{ph0}Cline{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid ""
+#~ "Works with the Cline CLI and its VS Code, Cursor and Windsurf integrations."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:agents/index.html"
+#~ msgid "{ph0}OpenCode{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid ""
+#~ "Setup adds Tensor's server and workflow instructions to OpenCode's own "
+#~ "config."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:agents/index.html"
+#~ msgid "{ph0}Zed{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid ""
+#~ "Register the server once in Zed's agent panel and Tensor stays one call "
+#~ "away."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:agents/index.html"
+#~ msgid "{ph0}Qwen Code{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid ""
+#~ "Tensor appears as a local MCP server with the same tool set as every other "
+#~ "client."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:agents/index.html"
+#~ msgid "{ph0}Kimi Code{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid ""
+#~ "A local MCP registration plus Tensor's workflow guidance, written during "
+#~ "setup."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:agents/index.html"
+#~ msgid "{ph0}Grok Build{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid ""
+#~ "Setup targets Grok Build directly; Grok Bot uses a manual hosted connector."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:agents/index.html"
+#~ msgid "{ph0}Claude Desktop{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid ""
+#~ "The desktop client points at the same local server, so no terminal is "
+#~ "needed."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:agents/index.html"
+#~ msgid "{ph0}LM Studio{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid ""
+#~ "Register Tensor's server with LM Studio and run the whole loop against a "
+#~ "local model."
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid "Set up Tensor with Claude Code"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid "Set up Tensor with OpenAI Codex"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid "Set up Tensor with Cursor"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid "Set up Tensor with Gemini CLI"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid "Set up Tensor with GitHub Copilot CLI"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid "Set up Tensor with VS Code"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid "Set up Tensor with Windsurf"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid "Set up Tensor with Cline"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid "Set up Tensor with OpenCode"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid "Set up Tensor with Zed"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid "Set up Tensor with Qwen Code"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid "Set up Tensor with Kimi Code"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid "Set up Tensor with Grok Build"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid "Set up Tensor with Claude Desktop"
+#~ msgstr ""
+
+#~ msgctxt "page:agents/index.html"
+#~ msgid "Set up Tensor with LM Studio"
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "{ph0}MCP{ph1}{ph2}Plugin{ph3}"
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "{ph0}Claude Code{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid ""
+#~ "Tensor registers as an MCP server, and the Claude Code plugin adds Tensor's "
+#~ "workflow guidance."
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "View setup"
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "{ph0}OpenAI Codex{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid ""
+#~ "Setup writes Tensor's server entry and the matching workflow files Codex "
+#~ "reads."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "{ph0}MCP{ph1}{ph2}Marketplace{ph3}"
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "{ph0}Cursor{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid ""
+#~ "Install from the Cursor Marketplace or register the local server, then work "
+#~ "in Agent mode."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "{ph0}Gemini CLI{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid ""
+#~ "A local MCP registration lets Gemini CLI call Tensor's analysis tools "
+#~ "directly."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "{ph0}GitHub Copilot CLI{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid ""
+#~ "Setup adds the MCP entry Copilot CLI reads, with Tensor's instructions "
+#~ "beside it."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "{ph0}VS Code{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid ""
+#~ "Connect Tensor through the editor's MCP support and keep the evidence in the"
+#~ " chat."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "{ph0}Windsurf{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid ""
+#~ "Tensor appears as a local server inside Windsurf's agent panel, ready for "
+#~ "the first task."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "{ph0}Cline{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid ""
+#~ "Works with the Cline CLI and its VS Code, Cursor and Windsurf integrations."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "{ph0}OpenCode{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid ""
+#~ "Setup adds Tensor's server and workflow instructions to OpenCode's own "
+#~ "config."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "{ph0}Zed{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid ""
+#~ "Register the server once in Zed's agent panel and Tensor stays one call "
+#~ "away."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "{ph0}Qwen Code{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid ""
+#~ "Tensor appears as a local MCP server with the same tool set as every other "
+#~ "client."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "{ph0}Kimi Code{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid ""
+#~ "A local MCP registration plus Tensor's workflow guidance, written during "
+#~ "setup."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "{ph0}Grok Build{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid ""
+#~ "Setup targets Grok Build directly; Grok Bot uses a manual hosted connector."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "{ph0}Claude Desktop{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid ""
+#~ "The desktop client points at the same local server, so no terminal is "
+#~ "needed."
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "{ph0}LM Studio{ph1}"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid ""
+#~ "Register Tensor's server with LM Studio and run the whole loop against a "
+#~ "local model."
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Set up Tensor with Claude Code"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Set up Tensor with OpenAI Codex"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Set up Tensor with Cursor"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Set up Tensor with Gemini CLI"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Set up Tensor with GitHub Copilot CLI"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Set up Tensor with VS Code"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Set up Tensor with Windsurf"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Set up Tensor with Cline"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Set up Tensor with OpenCode"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Set up Tensor with Zed"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Set up Tensor with Qwen Code"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Set up Tensor with Kimi Code"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Set up Tensor with Grok Build"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Set up Tensor with Claude Desktop"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Set up Tensor with LM Studio"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "04 / Reading"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "05 / Start"
+#~ msgstr ""
 
 #, python-brace-format
 #~ msgctxt "shared"

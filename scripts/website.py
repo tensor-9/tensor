@@ -127,7 +127,25 @@ def shared_blocks(root, path, source):
         name: indent(Template((templates / f"{name}.html.tmpl").read_text(encoding="utf-8")).substitute(values), "    ")
         for name in ("sharing", "theme", "header", "footer")
     }
+    # The agents shelf is shared by the archive and the home page, so its card
+    # markup lives once; only the pages that ask for the region receive it.
+    blocks["agents"] = indent(
+        Template((templates / "agents.html.tmpl").read_text(encoding="utf-8")).substitute(values), "    "
+    )
     return blocks
+
+
+OPTIONAL_BLOCKS = {"agents"}
+
+
+def rebase(block, prefix):
+    """Re-indent a four-space shared block to the depth its region sits at."""
+    if prefix == "    ":
+        return block
+    return "".join(
+        prefix + line[4:] if line.startswith("    ") else line
+        for line in block.splitlines(keepends=True)
+    )
 
 
 def sync_pages(root, check=False):
@@ -140,15 +158,20 @@ def sync_pages(root, check=False):
         original = path.read_text(encoding="utf-8")
         source = original
         for name, block in shared_blocks(root, path, source).items():
-            start = f"    <!-- website:{name}:start -->\n"
-            end = f"    <!-- website:{name}:end -->"
+            start = f"<!-- website:{name}:start -->"
+            end = f"<!-- website:{name}:end -->"
+            if name in OPTIONAL_BLOCKS and start not in source:
+                continue
             if source.count(start) != 1 or source.count(end) != 1:
                 raise ValueError(f"{path.relative_to(site)}: needs one {name} region; use new-page for a new reading page")
             before, _, remaining = source.partition(start)
             _, found, after = remaining.partition(end)
             if not found:
                 raise ValueError(f"{path.relative_to(site)}: {name} region is out of order")
-            source = before + start + block + end + after
+            prefix = before[before.rfind("\n") + 1:]
+            end_line = remaining.rfind("\n", 0, remaining.find(end))
+            end_prefix = remaining[end_line + 1:remaining.find(end)]
+            source = before + start + "\n" + rebase(block, prefix) + end_prefix + end + after
         if source != original:
             changes.append((path, source))
     if check and changes:

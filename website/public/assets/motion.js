@@ -601,7 +601,7 @@ function initializeTicker() {
 /* Agents archive -------------------------------------------------------- */
 
 function initializeAgentArchive() {
-  const grid = document.querySelector("[data-agents-grid]");
+  const grid = document.querySelector("[data-agents-grid] .agents-grid");
   if (grid === null) return;
   const cards = [...grid.querySelectorAll(".agent-card")];
 
@@ -710,6 +710,208 @@ function initializeAgentArchive() {
   });
 }
 
+/* Home page shelf ------------------------------------------------------- */
+
+// The home shelf arranges the same cards on a wide circle, so dragging spins
+// the arc the way the reference shelf does. Without this script the cards fall
+// back to a plain grid, so nothing depends on it.
+function initializeAgentArc() {
+  const arc = document.querySelector("[data-agents-arc]");
+  if (arc === null) return;
+  const viewport = arc.querySelector(".agents-arc__viewport");
+  const ring = arc.querySelector(".agents-grid");
+  if (viewport === null || ring === null) return;
+  const cards = [...ring.querySelectorAll(".agent-card")];
+  if (cards.length === 0) return;
+
+  const stepSize = () =>
+    parseFloat(window.getComputedStyle(arc).getPropertyValue("--arc-step")) ||
+    10;
+  let step = stepSize();
+  const degreesPerPixel = 0.16;
+  cards.forEach((card, index) => {
+    card.style.setProperty("--slot", String(index));
+  });
+  arc.classList.add("is-ready");
+
+  // Start with the middle card in front, so the shelf reads as a full arc.
+  let rotation = -Math.round((cards.length - 1) / 2) * step;
+  let frame = 0;
+  let dragging = false;
+  let suppressClick = false;
+  let pointerId = null;
+  let startX = 0;
+  let startRotation = 0;
+  let travel = 0;
+  let lastX = 0;
+  let lastTime = 0;
+  let velocity = 0;
+  let settle = 0;
+
+  // Cards beyond the sides of the arc face away from the reader: hide them so
+  // they leave the tab order and stop taking clicks.
+  const render = () => {
+    arc.style.setProperty("--arc-rot", `${rotation.toFixed(2)}deg`);
+    const radian = Math.PI / 180;
+    cards.forEach((card, index) => {
+      const facing = Math.cos((index * step + rotation) * radian);
+      card.style.zIndex = String(Math.round((facing + 1) * 100));
+      card.style.visibility = facing > 0.08 ? "" : "hidden";
+      card.style.pointerEvents = facing > 0.4 ? "" : "none";
+    });
+  };
+
+  const glideTo = (value, duration) => {
+    window.cancelAnimationFrame(frame);
+    const from = rotation;
+    const distance = value - from;
+    if (reduceMotion.matches) {
+      rotation = value;
+      render();
+      return;
+    }
+    const started = window.performance.now();
+    const tick = (now) => {
+      const progress = Math.min(1, (now - started) / duration);
+      const remaining = 1 - progress;
+      rotation = from + distance * (1 - remaining * remaining * remaining);
+      render();
+      frame = progress < 1 ? window.requestAnimationFrame(tick) : 0;
+    };
+    frame = window.requestAnimationFrame(tick);
+  };
+
+  const snap = () => glideTo(Math.round(rotation / step) * step, 520);
+  const stepBy = (count) =>
+    glideTo(Math.round(rotation / step) * step + count * step, 420);
+
+  // The move and release listeners live on the window so a drag keeps working
+  // outside the shelf, while a plain click still reaches the card's own link.
+  viewport.addEventListener("pointerdown", (event) => {
+    if (event.button !== 0) return;
+    pointerId = event.pointerId;
+    dragging = true;
+    travel = 0;
+    startX = event.clientX;
+    startRotation = rotation;
+    lastX = event.clientX;
+    lastTime = event.timeStamp;
+    velocity = 0;
+    window.cancelAnimationFrame(frame);
+    frame = 0;
+    arc.classList.add("is-dragging");
+  });
+
+  window.addEventListener(
+    "pointermove",
+    (event) => {
+      if (!dragging || event.pointerId !== pointerId) return;
+      const distance = event.clientX - startX;
+      travel = Math.max(travel, Math.abs(distance));
+      rotation = startRotation + distance * degreesPerPixel;
+      const elapsed = event.timeStamp - lastTime;
+      if (elapsed > 0) {
+        velocity = ((event.clientX - lastX) / elapsed) * degreesPerPixel;
+        lastX = event.clientX;
+        lastTime = event.timeStamp;
+      }
+      render();
+    },
+    { passive: true },
+  );
+
+  const release = (event) => {
+    if (
+      !dragging ||
+      (event.pointerId !== undefined && event.pointerId !== pointerId)
+    )
+      return;
+    dragging = false;
+    pointerId = null;
+    arc.classList.remove("is-dragging");
+    // A drag should never open the card the reader started the drag on.
+    if (travel > 8) {
+      suppressClick = true;
+      window.setTimeout(() => {
+        suppressClick = false;
+      }, 180);
+    }
+    if (Math.abs(velocity) > 0.12) {
+      glideTo(Math.round((rotation + velocity * 260) / step) * step, 640);
+    } else {
+      snap();
+    }
+  };
+
+  window.addEventListener("pointerup", release);
+  window.addEventListener("pointercancel", release);
+
+  viewport.addEventListener(
+    "click",
+    (event) => {
+      if (!suppressClick) return;
+      event.preventDefault();
+      event.stopPropagation();
+      suppressClick = false;
+    },
+    true,
+  );
+
+  // A trackpad swipe across the shelf spins it; vertical scrolling stays with
+  // the page so the section never traps the reader.
+  viewport.addEventListener(
+    "wheel",
+    (event) => {
+      const horizontal =
+        Math.abs(event.deltaX) > Math.abs(event.deltaY)
+          ? event.deltaX
+          : event.shiftKey
+            ? event.deltaY
+            : 0;
+      if (horizontal === 0) return;
+      event.preventDefault();
+      window.cancelAnimationFrame(frame);
+      frame = 0;
+      rotation -= horizontal * 0.12;
+      render();
+      window.clearTimeout(settle);
+      settle = window.setTimeout(snap, 140);
+    },
+    { passive: false },
+  );
+
+  viewport.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowRight") {
+      event.preventDefault();
+      stepBy(1);
+    } else if (event.key === "ArrowLeft") {
+      event.preventDefault();
+      stepBy(-1);
+    }
+  });
+
+  const previous = arc.querySelector("[data-agents-arc-prev]");
+  const next = arc.querySelector("[data-agents-arc-next]");
+  if (previous !== null) previous.addEventListener("click", () => stepBy(-1));
+  if (next !== null) next.addEventListener("click", () => stepBy(1));
+
+  // The arc tightens on narrow screens, which changes the step; realign so
+  // the shelf still settles on a card after a resize across that boundary.
+  window.addEventListener(
+    "resize",
+    () => {
+      const next = stepSize();
+      if (next === step) return;
+      step = next;
+      rotation = Math.round(rotation / step) * step;
+      render();
+    },
+    { passive: true },
+  );
+
+  render();
+}
+
 ready(() => {
   initializeCursor();
   if (reduceMotion.matches) return;
@@ -722,4 +924,5 @@ ready(() => {
   initializeDecoding();
   initializeTicker();
   initializeAgentArchive();
+  initializeAgentArc();
 });

@@ -4513,3 +4513,167 @@ html[dir="rtl"] .mo-progress span {
     display: none;
   }
 }
+
+/* Home page shelf ------------------------------------------------------- */
+/* The same cards as the agents archive, arranged on a wide circle. Dragging
+   spins the ring; without the motion script the cards stay a plain grid. */
+.agents-home__lede {
+  margin: clamp(1.2rem, 2.4vw, 1.8rem) 0 0;
+  max-inline-size: 62ch;
+  font-size: clamp(0.95rem, 1.05vw, 1.05rem);
+  line-height: 1.6;
+  color: var(--muted);
+}
+.agents-arc {
+  --arc-radius: 2200px;
+  --arc-step: 10deg;
+  --arc-card-w: clamp(150px, 14vw, 186px);
+  --arc-rot: 0deg;
+  position: relative;
+  margin-block-start: clamp(2rem, 4vw, 3rem);
+}
+.agents-arc__viewport {
+  position: relative;
+  touch-action: pan-y;
+}
+.agents-arc__viewport:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 6px;
+}
+.agents-arc:not(.is-ready) .agents-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(148px, 1fr));
+  gap: 2rem 1.2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.agents-arc.is-ready {
+  cursor: grab;
+}
+.agents-arc.is-ready.is-dragging {
+  cursor: grabbing;
+}
+.agents-arc.is-ready .agents-arc__viewport {
+  overflow: hidden;
+  block-size: clamp(380px, 32vw, 470px);
+  /* Fade the ends so the cards leaving the arc look deliberate. */
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    #000 6%,
+    #000 94%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0,
+    #000 6%,
+    #000 94%,
+    transparent 100%
+  );
+}
+.agents-arc.is-ready .agents-grid {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  inline-size: var(--arc-card-w);
+  margin: 0 0 0 calc(var(--arc-card-w) / -2);
+  padding: 0;
+  display: block;
+  list-style: none;
+  transform-origin: 50% var(--arc-radius);
+  transform: rotate(var(--arc-rot));
+  will-change: transform;
+}
+.agents-arc.is-ready .agent-card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  inline-size: 100%;
+  block-size: var(--arc-radius);
+  transform-origin: 50% var(--arc-radius);
+  transform: rotate(calc(var(--slot, 0) * var(--arc-step)));
+  will-change: transform, opacity;
+}
+.agents-arc.is-ready .agents-grid a,
+.agents-arc.is-ready .agents-grid img {
+  -webkit-user-drag: none;
+  user-select: none;
+}
+.agents-arc.is-ready .agent-card__subtitle {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+.agents-arc__controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-block-start: 1.4rem;
+  padding-block-start: 1rem;
+  border-block-start: 1px solid var(--line);
+}
+.agents-arc__hint {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.agents-arc__buttons {
+  display: flex;
+  gap: 0.4rem;
+}
+.agents-arc__buttons button {
+  inline-size: 2.4rem;
+  block-size: 2.4rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--ink);
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition:
+    background 0.18s ease,
+    color 0.18s ease,
+    border-color 0.18s ease;
+}
+.agents-arc__buttons button:hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--page);
+}
+.agents-arc__more {
+  margin: clamp(1.2rem, 2.4vw, 1.8rem) 0 0;
+  font-size: 0.85rem;
+}
+.agents-arc__more a {
+  color: var(--ink);
+  text-underline-offset: 0.22em;
+}
+@media (max-width: 42rem) {
+  .agents-arc {
+    --arc-radius: 1100px;
+    --arc-step: 13deg;
+    --arc-card-w: clamp(128px, 40vw, 156px);
+  }
+  .agents-arc.is-ready .agents-arc__viewport {
+    block-size: 380px;
+  }
+  .agents-arc.is-ready .agent-card__subtitle {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .agents-arc.is-ready .agents-grid,
+  .agents-arc.is-ready .agent-card {
+    will-change: auto;
+  }
+}

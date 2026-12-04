@@ -234,7 +234,9 @@ def prose_units(source, path):
     units = []
 
     def context(start):
-        for name in ("sharing", "header", "footer"):
+        # The agents shelf is rendered on more than one page, so its strings are
+        # shared units rather than a copy per page.
+        for name in ("sharing", "header", "footer", "agents"):
             begin, end = source.find(f"<!-- website:{name}:start -->"), source.find(f"<!-- website:{name}:end -->")
             if begin >= 0 and begin < start < end:
                 return "shared"
@@ -283,7 +285,13 @@ def attribute_units(source, path):
         for name in names:
             text = node.attrs.get(name)
             if text and translatable(text):
-                context = "shared" if "<!-- website:header:start -->" in source[:node.start] and "<!-- website:header:end -->" not in source[:node.start] else "page:" + path
+                context = "page:" + path
+                for region in ("header", "agents"):
+                    begin = source.find(f"<!-- website:{region}:start -->")
+                    end = source.find(f"<!-- website:{region}:end -->")
+                    if 0 <= begin < node.start < end:
+                        context = "shared"
+                        break
                 if name == "content" and node.attrs.get("name") != "description":
                     context = "shared"
                 units.append((context, text, {}, node, name))
