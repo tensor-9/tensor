@@ -90,6 +90,7 @@ function initializeCursor() {
   // site's "view" affordance over cards and links.
   const targets = [
     { selector: ".cp-read, .cp-card, .cp-tile, .cp-btn", text: "View" },
+    { selector: ".agent-card__cover", text: "Open" },
     { selector: ".cp-ticker", text: "Scroll" },
   ];
 
@@ -429,7 +430,7 @@ function initializeDecoding() {
   if (!finePointer.matches) return;
   const GLYPHS = "0123456789ABCDEF<>/\\|=+*#";
   const targets = document.querySelectorAll(
-    ".navigation a, .footer-links a, .cp-btn, .cp-eyebrow > span",
+    ".navigation a, .footer-links a, .cp-btn, .cp-eyebrow > span, .agent-card__title a, .agent-card__link",
   );
 
   targets.forEach((element) => {
@@ -530,6 +531,118 @@ function initializeTicker() {
   );
 }
 
+/* Agents archive -------------------------------------------------------- */
+
+function initializeAgentArchive() {
+  const grid = document.querySelector("[data-agents-grid]");
+  if (grid === null) return;
+  const cards = [...grid.querySelectorAll(".agent-card")];
+
+  // Rows rise in as they reach the viewport, staggered by column so each row
+  // resolves left to right the way the reference shelf does.
+  if (!reduceMotion.matches && typeof IntersectionObserver === "function") {
+    grid.classList.add("is-reveal-ready");
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("is-in");
+          observer.unobserve(entry.target);
+        });
+      },
+      { rootMargin: "0px 0px -8% 0px", threshold: 0.1 },
+    );
+    cards.forEach((card, index) => {
+      card.style.setProperty("--reveal-step", String(index % 5));
+      observer.observe(card);
+    });
+  }
+
+  const filters = [...document.querySelectorAll("[data-agent-filter]")];
+  const count = document.getElementById("agents-count");
+  const nouns = {
+    all: "agents",
+    terminal: "terminal agents",
+    editor: "editor agents",
+    desktop: "desktop agents",
+  };
+  filters.forEach((button) => {
+    button.addEventListener("click", () => {
+      const filter = button.dataset.agentFilter;
+      filters.forEach((other) => {
+        other.setAttribute("aria-pressed", String(other === button));
+      });
+      let shown = 0;
+      cards.forEach((card) => {
+        const match = filter === "all" || card.dataset.kind === filter;
+        card.hidden = !match;
+        if (!match) return;
+        shown += 1;
+        card.style.setProperty("--reveal-step", "0");
+        card.classList.add("is-in");
+      });
+      if (count !== null) {
+        count.textContent =
+          filter === "all"
+            ? `Showing all ${shown} agents`
+            : `Showing ${shown} ${nouns[filter]}`;
+      }
+    });
+  });
+
+  // Covers answer the pointer with a small tilt and a moving glare.
+  if (!finePointer.matches) return;
+  grid.querySelectorAll(".agent-card__cover").forEach((cover) => {
+    const surface = cover.querySelector(".agent-card__surface");
+    if (surface === null) return;
+    let tiltX = 0;
+    let tiltY = 0;
+    let targetX = 0;
+    let targetY = 0;
+    let frame = 0;
+
+    const render = () => {
+      tiltX += (targetX - tiltX) * 0.16;
+      tiltY += (targetY - tiltY) * 0.16;
+      surface.style.setProperty("--tilt-x", `${tiltX.toFixed(2)}deg`);
+      surface.style.setProperty("--tilt-y", `${tiltY.toFixed(2)}deg`);
+      if (Math.abs(targetX - tiltX) + Math.abs(targetY - tiltY) < 0.02) {
+        surface.style.setProperty("--tilt-x", `${targetX}deg`);
+        surface.style.setProperty("--tilt-y", `${targetY}deg`);
+        frame = 0;
+        return;
+      }
+      frame = window.requestAnimationFrame(render);
+    };
+    const schedule = () => {
+      if (frame === 0) frame = window.requestAnimationFrame(render);
+    };
+
+    cover.addEventListener(
+      "pointermove",
+      (event) => {
+        if (reduceMotion.matches) return;
+        const rect = cover.getBoundingClientRect();
+        const x = (event.clientX - rect.left) / rect.width;
+        const y = (event.clientY - rect.top) / rect.height;
+        targetX = (0.5 - y) * 12;
+        targetY = (x - 0.5) * 14;
+        cover.style.setProperty("--glare-x", `${(x * 100).toFixed(1)}%`);
+        cover.style.setProperty("--glare-y", `${(y * 100).toFixed(1)}%`);
+        cover.style.setProperty("--tilt-scale", "1.03");
+        schedule();
+      },
+      { passive: true },
+    );
+    cover.addEventListener("pointerleave", () => {
+      targetX = 0;
+      targetY = 0;
+      cover.style.setProperty("--tilt-scale", "1");
+      schedule();
+    });
+  });
+}
+
 ready(() => {
   initializeCursor();
   if (reduceMotion.matches) return;
@@ -541,4 +654,5 @@ ready(() => {
   initializeProgress();
   initializeDecoding();
   initializeTicker();
+  initializeAgentArchive();
 });

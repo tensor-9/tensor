@@ -21,6 +21,7 @@ NOTES_FIXTURES = {"examples/notes-electron/index.html", "examples/notes-web/inde
 NAVIGATION = (
     ("Get started", "get-started/"),
     ("Prompts", "prompts/"),
+    ("Agents", "agents/"),
     ("Showcases", "showcase/"),
     ("Blog", "blog/"),
     ("Guides", "guides/"),

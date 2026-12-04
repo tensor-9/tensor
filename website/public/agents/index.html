@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agents — Tensor</title>
+    <meta name="description" content="The coding agents Tensor plugs into: local MCP setup for Claude Code, Codex, Cursor, Gemini CLI, Copilot, Windsurf, Cline and more." />
+    <!-- website:sharing:start -->
+    <!-- prettier-ignore -->
+    <link rel="canonical" href="https://tensor-9.github.io/tensor/agents/" />
+    <!-- website:languages:start -->
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="en" href="https://tensor-9.github.io/tensor/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="zh-CN" href="https://tensor-9.github.io/tensor/zh-CN/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="zh-TW" href="https://tensor-9.github.io/tensor/zh-TW/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="ja" href="https://tensor-9.github.io/tensor/ja/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="ko" href="https://tensor-9.github.io/tensor/ko/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="tr" href="https://tensor-9.github.io/tensor/tr/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="ru" href="https://tensor-9.github.io/tensor/ru/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="vi" href="https://tensor-9.github.io/tensor/vi/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="th" href="https://tensor-9.github.io/tensor/th/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="de" href="https://tensor-9.github.io/tensor/de/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="es" href="https://tensor-9.github.io/tensor/es/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="fr" href="https://tensor-9.github.io/tensor/fr/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="uk" href="https://tensor-9.github.io/tensor/uk/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="pl" href="https://tensor-9.github.io/tensor/pl/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="pt-BR" href="https://tensor-9.github.io/tensor/pt-BR/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="ar" href="https://tensor-9.github.io/tensor/ar/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="fa" href="https://tensor-9.github.io/tensor/fa/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="id" href="https://tensor-9.github.io/tensor/id/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="it" href="https://tensor-9.github.io/tensor/it/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="el" href="https://tensor-9.github.io/tensor/el/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="ml" href="https://tensor-9.github.io/tensor/ml/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="ur-Latn" href="https://tensor-9.github.io/tensor/ur-Latn/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="ro" href="https://tensor-9.github.io/tensor/ro/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="bg" href="https://tensor-9.github.io/tensor/bg/agents/" />
+    <!-- prettier-ignore -->
+    <link rel="alternate" hreflang="x-default" href="https://tensor-9.github.io/tensor/agents/" />
+    <!-- website:languages:end -->
+    <!-- prettier-ignore -->
+    <meta property="og:type" content="website" />
+    <!-- prettier-ignore -->
+    <meta property="og:site_name" content="Tensor RE Tool" />
+    <!-- prettier-ignore -->
+    <meta property="og:title" content="Agents — Tensor" />
+    <!-- prettier-ignore -->
+    <meta property="og:description" content="The coding agents Tensor plugs into: local MCP setup for Claude Code, Codex, Cursor, Gemini CLI, Copilot, Windsurf, Cline and more." />
+    <!-- prettier-ignore -->
+    <meta property="og:url" content="https://tensor-9.github.io/tensor/agents/" />
+    <!-- prettier-ignore -->
+    <meta property="og:image" content="https://tensor-9.github.io/tensor/assets/social-card.png" />
+    <!-- prettier-ignore -->
+    <meta property="og:image:type" content="image/png" />
+    <!-- prettier-ignore -->
+    <meta property="og:image:width" content="1200" />
+    <!-- prettier-ignore -->
+    <meta property="og:image:height" content="630" />
+    <!-- prettier-ignore -->
+    <meta
+      property="og:image:alt"
+      content="Tensor RE Tool: Find out how software works. Reverse engineering with your coding agent."
+    />
+    <!-- prettier-ignore -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- prettier-ignore -->
+    <meta name="twitter:title" content="Agents — Tensor" />
+    <!-- prettier-ignore -->
+    <meta name="twitter:description" content="The coding agents Tensor plugs into: local MCP setup for Claude Code, Codex, Cursor, Gemini CLI, Copilot, Windsurf, Cline and more." />
+    <!-- prettier-ignore -->
+    <meta name="twitter:image" content="https://tensor-9.github.io/tensor/assets/social-card.png" />
+    <!-- prettier-ignore -->
+    <meta
+      name="twitter:image:alt"
+      content="Tensor RE Tool: Find out how software works. Reverse engineering with your coding agent."
+    />
+    <!-- website:sharing:end -->
+    <!-- website:theme:start -->
+    <meta name="theme-color" content="#ffffff" />
+    <!-- Apply the saved theme before styles load, to avoid a flash on navigation. -->
+    <script src="../assets/theme.js"></script>
+    <!-- website:theme:end -->
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="../assets/styles.css" />
+    <script src="../assets/main.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <!-- website:header:start -->
+    <!-- prettier-ignore -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="../" aria-label="Tensor RE Tool home"
+          ><img
+            class="brand-logo"
+            src="../assets/tensor-wordmark.png"
+            alt="Tensor"
+            width="600"
+            height="232"
+            decoding="async"
+          /><span class="brand-caption" data-i18n-skip>Reverse Engineer Anything</span></a
+        >
+        <nav class="navigation" aria-label="Main navigation">
+          <a href="../get-started/" class="nav-start">Get started</a>
+          <a href="../prompts/">Prompts</a>
+          <a href="../agents/" aria-current="page">Agents</a>
+          <a href="../showcase/">Showcases</a>
+          <a href="../blog/">Blog</a>
+          <a href="../guides/">Guides</a>
+        </nav>
+        <div class="header-social">
+          <details class="language-picker" data-i18n-skip><summary><span aria-hidden="true">文 / A</span> <span>English</span></summary><nav aria-label="English"><a href="../agents/" lang="en" dir="ltr" data-language="en" aria-current="true">English</a><a href="../zh-CN/agents/" lang="zh-CN" dir="ltr" data-language="zh-CN">简体中文</a><a href="../zh-TW/agents/" lang="zh-TW" dir="ltr" data-language="zh-TW">繁體中文</a><a href="../ja/agents/" lang="ja" dir="ltr" data-language="ja">日本語</a><a href="../ko/agents/" lang="ko" dir="ltr" data-language="ko">한국어</a><a href="../tr/agents/" lang="tr" dir="ltr" data-language="tr">Türkçe</a><a href="../ru/agents/" lang="ru" dir="ltr" data-language="ru">Русский</a><a href="../vi/agents/" lang="vi" dir="ltr" data-language="vi">Tiếng Việt</a><a href="../th/agents/" lang="th" dir="ltr" data-language="th">ไทย</a><a href="../de/agents/" lang="de" dir="ltr" data-language="de">Deutsch</a><a href="../es/agents/" lang="es" dir="ltr" data-language="es">Español</a><a href="../fr/agents/" lang="fr" dir="ltr" data-language="fr">Français</a><a href="../uk/agents/" lang="uk" dir="ltr" data-language="uk">Українська</a><a href="../pl/agents/" lang="pl" dir="ltr" data-language="pl">Polski</a><a href="../pt-BR/agents/" lang="pt-BR" dir="ltr" data-language="pt-BR">Português (Brasil)</a><a href="../ar/agents/" lang="ar" dir="rtl" data-language="ar">العربية</a><a href="../fa/agents/" lang="fa" dir="rtl" data-language="fa">فارسی</a><a href="../id/agents/" lang="id" dir="ltr" data-language="id">Bahasa Indonesia</a><a href="../it/agents/" lang="it" dir="ltr" data-language="it">Italiano</a><a href="../el/agents/" lang="el" dir="ltr" data-language="el">Ελληνικά</a><a href="../ml/agents/" lang="ml" dir="ltr" data-language="ml">മലയാളം</a><a href="../ur-Latn/agents/" lang="ur-Latn" dir="ltr" data-language="ur-Latn">Roman Urdu</a><a href="../ro/agents/" lang="ro" dir="ltr" data-language="ro">Română</a><a href="../bg/agents/" lang="bg" dir="ltr" data-language="bg">Български</a></nav></details>
+          <a
+            class="nav-github"
+            href="https://github.com/tensor-9/tensor"
+            aria-label="Tensor RE Tool on GitHub"
+            title="Tensor RE Tool on GitHub"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 16 16"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path
+                fill="currentColor"
+                d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"
+              />
+            </svg>
+            <span class="nav-github-count" hidden aria-hidden="true"></span>
+          </a>
+          <a
+            class="nav-discord"
+            href="https://discord.gg/GkcryMnJDM"
+            aria-label="Join Tensor RE Tool on Discord"
+            title="Join Tensor RE Tool on Discord"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path
+                fill="currentColor"
+                d="M20.317 4.3698a19.7913 19.7913 0 0 0-4.8851-1.5152.0741.0741 0 0 0-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 0 0-.0785-.037 19.7363 19.7363 0 0 0-4.8852 1.515.0699.0699 0 0 0-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 0 0 .0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 0 0 .0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 0 0-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 0 1-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 0 1 .0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 0 1 .0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 0 1-.0066.1276 12.2986 12.2986 0 0 1-1.873.8914.0766.0766 0 0 0-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 0 0 .0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 0 0 .0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 0 0-.0312-.0286ZM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189Zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"
+              />
+            </svg>
+          </a>
+          <a
+            class="nav-x"
+            href="https://x.com/tensortools"
+            aria-label="Follow Tensor RE Tool on X"
+            title="Follow Tensor RE Tool on X"
+          >
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path
+                fill="currentColor"
+                d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"
+              />
+            </svg>
+          </a>
+          <button class="theme-toggle" type="button" data-theme-toggle hidden>
+            <svg class="theme-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M20.9 13a9 9 0 0 1-9.9-9.9A9 9 0 1 0 20.9 13Z" />
+            </svg>
+            <svg class="theme-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <!-- website:header:end -->
+    <main id="main" class="agents-page">
+      <section class="agents-head">
+        <div class="container">
+          <p class="breadcrumb"><a href="../">Home</a> / Agents</p>
+          <p class="cp-eyebrow">
+            <span>Agents</span><span aria-hidden="true">/</span
+            ><span>The clients Tensor plugs into</span>
+          </p>
+          <h1>Bring your own agent. Keep the same toolkit.</h1>
+          <p class="cp-lede">
+            Tensor runs on your machine and speaks MCP, so the agent you already
+            work in can open a binary, read its code, compare builds and keep the
+            evidence. Setup writes the server entry and the workflow instructions
+            for you.
+          </p>
+          <div class="agents-bar">
+            <p class="agents-count" id="agents-count" role="status" aria-live="polite">
+              Showing all 15 agents
+            </p>
+            <div class="agents-filters" role="group" aria-label="Filter agents">
+              <button type="button" data-agent-filter="all" aria-pressed="true">All</button>
+              <button type="button" data-agent-filter="terminal" aria-pressed="false">
+                Terminal
+              </button>
+              <button type="button" data-agent-filter="editor" aria-pressed="false">
+                Editor
+              </button>
+              <button type="button" data-agent-filter="desktop" aria-pressed="false">
+                Desktop
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="agents-shelf" aria-label="Supported agents">
+        <div class="container">
+          <ol class="agents-grid" data-agents-grid>
+<li class="agent-card" data-kind="terminal" style="--agent-accent: #e0362a">
+            <p class="agent-card__tags"><span>MCP</span><span>Plugin</span></p>
+            <a
+              class="agent-card__cover"
+              href="../get-started/#choose-agent"
+              aria-label="Set up Tensor with Claude Code"
+              tabindex="-1"
+            >
+              <span class="agent-card__surface">
+                <svg class="agent-cover" viewBox="0 0 320 480" aria-hidden="true" focusable="false">
+                <defs>
+                  <pattern id="c1d" width="6" height="6" patternUnits="userSpaceOnUse">
+                    <circle cx="3" cy="3" r="1.55" fill="#e0362a"/>
+                  </pattern>
+                  <linearGradient id="c1g" x1="0" y1="1" x2="0.85" y2="0">
+                    <stop offset="0" stop-color="#e0362a"/>
+                    <stop offset=".62" stop-color="#e0362a" stop-opacity=".45"/>
+                    <stop offset="1" stop-color="#e0362a" stop-opacity="0"/>
+                  </linearGradient>
+                  <pattern id="c1n" width="16" height="16" patternUnits="userSpaceOnUse">
+                    <path d="M0 16 16 0" stroke="#e0362a" stroke-width=".6" opacity=".35"/>
+                  </pattern>
+                </defs>
+                <rect width="320" height="480" fill="#0b0c0f"/>
+                <rect width="320" height="480" fill="url(#c1n)" opacity=".5"/>
+                <rect y="150" width="320" height="380" fill="url(#c1g)" opacity=".9" transform="rotate(-14 160 340)"/><rect width="320" height="480" fill="url(#c1d)" opacity=".4"/>
+                <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">TENSOR / TERMINAL</text>
+                <text x="296" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">01</text>
+                <text x="24" y="352" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">CLAUDE</text><text x="24" y="412" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">CODE</text>
+                <rect x="24" y="450" width="40" height="2" fill="#e0362a"/>
+                <text x="24" y="468" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">MCP SERVER</text>
+                <text x="296" y="468" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f5f3ec" opacity=".8">TENSOR</text>
+              </svg>
+                <span class="agent-card__glare" aria-hidden="true"></span>
+              </span>
+            </a>
+            <div class="agent-card__text">
+              <h2 class="agent-card__title"><a href="../get-started/#choose-agent">Claude Code</a></h2>
+              <p class="agent-card__subtitle">Tensor registers as an MCP server, and the Claude Code plugin adds Tensor&#x27;s workflow guidance.</p>
+              <a class="agent-card__link" href="../get-started/#choose-agent" tabindex="-1">View setup</a>
+            </div>
+          </li>
+<li class="agent-card" data-kind="terminal" style="--agent-accent: #2f9e7a">
+            <p class="agent-card__tags"><span>MCP</span><span>Plugin</span></p>
+            <a
+              class="agent-card__cover"
+              href="../get-started/#choose-agent"
+              aria-label="Set up Tensor with OpenAI Codex"
+              tabindex="-1"
+            >
+              <span class="agent-card__surface">
+                <svg class="agent-cover" viewBox="0 0 320 480" aria-hidden="true" focusable="false">
+                <defs>
+                  <pattern id="c2d" width="6" height="6" patternUnits="userSpaceOnUse">
+                    <circle cx="3" cy="3" r="1.55" fill="#2f9e7a"/>
+                  </pattern>
+                  <linearGradient id="c2g" x1="0" y1="1" x2="0.85" y2="0">
+                    <stop offset="0" stop-color="#2f9e7a"/>
+                    <stop offset=".62" stop-color="#2f9e7a" stop-opacity=".45"/>
+                    <stop offset="1" stop-color="#2f9e7a" stop-opacity="0"/>
+                  </linearGradient>
+                  <pattern id="c2n" width="16" height="16" patternUnits="userSpaceOnUse">
+                    <path d="M0 16 16 0" stroke="#2f9e7a" stroke-width=".6" opacity=".35"/>
+                  </pattern>
+                </defs>
+                <rect width="320" height="480" fill="#f3f0e7"/>
+                <rect width="320" height="480" fill="url(#c2n)" opacity=".5"/>
+                <rect x="24" y="112" width="272" height="300" fill="url(#c2g)" opacity=".5"/><rect x="24" y="112" width="272" height="300" fill="url(#c2d)" opacity=".52"/><rect x="24" y="112" width="272" height="300" fill="none" stroke="#0b0c0f" stroke-opacity=".16"/>
+                <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#0b0c0f" opacity=".72">TENSOR / TERMINAL</text>
+                <text x="296" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#0b0c0f" opacity=".72">02</text>
+                <text x="24" y="236" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#0b0c0f">OPENAI</text><text x="24" y="296" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="none" stroke="#0b0c0f" stroke-width="2.2">CODEX</text>
+                <rect x="24" y="356" width="40" height="2" fill="#2f9e7a"/>
+                <text x="24" y="372" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#0b0c0f" opacity=".72">MCP SERVER</text>
+                <text x="296" y="468" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0b0c0f" opacity=".8">TENSOR</text>
+              </svg>
+                <span class="agent-card__glare" aria-hidden="true"></span>
+              </span>
+            </a>
+            <div class="agent-card__text">
+              <h2 class="agent-card__title"><a href="../get-started/#choose-agent">OpenAI Codex</a></h2>
+              <p class="agent-card__subtitle">Setup writes Tensor&#x27;s server entry and the matching workflow files Codex reads.</p>
+              <a class="agent-card__link" href="../get-started/#choose-agent" tabindex="-1">View setup</a>
+            </div>
+          </li>
+<li class="agent-card" data-kind="editor" style="--agent-accent: #5a63c9">
+            <p class="agent-card__tags"><span>MCP</span><span>Marketplace</span></p>
+            <a
+              class="agent-card__cover"
+              href="../get-started/#choose-agent"
+              aria-label="Set up Tensor with Cursor"
+              tabindex="-1"
+            >
+              <span class="agent-card__surface">
+                <svg class="agent-cover" viewBox="0 0 320 480" aria-hidden="true" focusable="false">
+                <defs>
+                  <pattern id="c3d" width="6" height="6" patternUnits="userSpaceOnUse">
+                    <circle cx="3" cy="3" r="1.55" fill="#5a63c9"/>
+                  </pattern>
+                  <linearGradient id="c3g" x1="0" y1="1" x2="0.85" y2="0">
+                    <stop offset="0" stop-color="#5a63c9"/>
+                    <stop offset=".62" stop-color="#5a63c9" stop-opacity=".45"/>
+                    <stop offset="1" stop-color="#5a63c9" stop-opacity="0"/>
+                  </linearGradient>
+                  <pattern id="c3n" width="16" height="16" patternUnits="userSpaceOnUse">
+                    <path d="M0 16 16 0" stroke="#5a63c9" stroke-width=".6" opacity=".35"/>
+                  </pattern>
+                </defs>
+                <rect width="320" height="480" fill="#0b0c0f"/>
+                <rect width="320" height="480" fill="url(#c3n)" opacity=".5"/>
+                <rect x="-40" y="190" width="420" height="330" fill="url(#c3g)" opacity=".85" transform="rotate(8 160 320)"/><rect width="320" height="480" fill="url(#c3d)" opacity=".4"/><text x="296" y="332" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="200" font-weight="800" fill="#f5f3ec" opacity=".07">03</text>
+                <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">TENSOR / EDITOR</text>
+                <text x="296" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">03</text>
+                <text x="24" y="156" font-family="Inter, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">CURSOR</text>
+                <rect x="24" y="360" width="40" height="2" fill="#5a63c9"/>
+                <text x="24" y="376" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">MCP SERVER</text>
+                <text x="296" y="468" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f5f3ec" opacity=".8">TENSOR</text>
+              </svg>
+                <span class="agent-card__glare" aria-hidden="true"></span>
+              </span>
+            </a>
+            <div class="agent-card__text">
+              <h2 class="agent-card__title"><a href="../get-started/#choose-agent">Cursor</a></h2>
+              <p class="agent-card__subtitle">Install from the Cursor Marketplace or register the local server, then work in Agent mode.</p>
+              <a class="agent-card__link" href="../get-started/#choose-agent" tabindex="-1">View setup</a>
+            </div>
+          </li>
+<li class="agent-card" data-kind="terminal" style="--agent-accent: #38a8b8">
+            <p class="agent-card__tags"><span>MCP</span></p>
+            <a
+              class="agent-card__cover"
+              href="../get-started/#choose-agent"
+              aria-label="Set up Tensor with Gemini CLI"
+              tabindex="-1"
+            >
+              <span class="agent-card__surface">
+                <svg class="agent-cover" viewBox="0 0 320 480" aria-hidden="true" focusable="false">
+                <defs>
+                  <pattern id="c4d" width="6" height="6" patternUnits="userSpaceOnUse">
+                    <circle cx="3" cy="3" r="1.55" fill="#38a8b8"/>
+                  </pattern>
+                  <linearGradient id="c4g" x1="0" y1="1" x2="0.85" y2="0">
+                    <stop offset="0" stop-color="#38a8b8"/>
+                    <stop offset=".62" stop-color="#38a8b8" stop-opacity=".45"/>
+                    <stop offset="1" stop-color="#38a8b8" stop-opacity="0"/>
+                  </linearGradient>
+                  <pattern id="c4n" width="16" height="16" patternUnits="userSpaceOnUse">
+                    <path d="M0 16 16 0" stroke="#38a8b8" stroke-width=".6" opacity=".35"/>
+                  </pattern>
+                </defs>
+                <rect width="320" height="480" fill="#0b0c0f"/>
+                <rect width="320" height="480" fill="url(#c4n)" opacity=".5"/>
+                <rect y="150" width="320" height="380" fill="url(#c4g)" opacity=".9" transform="rotate(-14 160 340)"/><rect width="320" height="480" fill="url(#c4d)" opacity=".4"/>
+                <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">TENSOR / TERMINAL</text>
+                <text x="296" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">04</text>
+                <text x="24" y="352" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">GEMINI</text><text x="24" y="412" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">CLI</text>
+                <rect x="24" y="450" width="40" height="2" fill="#38a8b8"/>
+                <text x="24" y="468" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">MCP SERVER</text>
+                <text x="296" y="468" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f5f3ec" opacity=".8">TENSOR</text>
+              </svg>
+                <span class="agent-card__glare" aria-hidden="true"></span>
+              </span>
+            </a>
+            <div class="agent-card__text">
+              <h2 class="agent-card__title"><a href="../get-started/#choose-agent">Gemini CLI</a></h2>
+              <p class="agent-card__subtitle">A local MCP registration lets Gemini CLI call Tensor&#x27;s analysis tools directly.</p>
+              <a class="agent-card__link" href="../get-started/#choose-agent" tabindex="-1">View setup</a>
+            </div>
+          </li>
+<li class="agent-card" data-kind="terminal" style="--agent-accent: #8b6fd6">
+            <p class="agent-card__tags"><span>MCP</span></p>
+            <a
+              class="agent-card__cover"
+              href="../get-started/#choose-agent"
+              aria-label="Set up Tensor with GitHub Copilot CLI"
+              tabindex="-1"
+            >
+              <span class="agent-card__surface">
+                <svg class="agent-cover" viewBox="0 0 320 480" aria-hidden="true" focusable="false">
+                <defs>
+                  <pattern id="c5d" width="6" height="6" patternUnits="userSpaceOnUse">
+                    <circle cx="3" cy="3" r="1.55" fill="#8b6fd6"/>
+                  </pattern>
+                  <linearGradient id="c5g" x1="0" y1="1" x2="0.85" y2="0">
+                    <stop offset="0" stop-color="#8b6fd6"/>
+                    <stop offset=".62" stop-color="#8b6fd6" stop-opacity=".45"/>
+                    <stop offset="1" stop-color="#8b6fd6" stop-opacity="0"/>
+                  </linearGradient>
+                  <pattern id="c5n" width="16" height="16" patternUnits="userSpaceOnUse">
+                    <path d="M0 16 16 0" stroke="#8b6fd6" stroke-width=".6" opacity=".35"/>
+                  </pattern>
+                </defs>
+                <rect width="320" height="480" fill="#f3f0e7"/>
+                <rect width="320" height="480" fill="url(#c5n)" opacity=".5"/>
+                <rect x="24" y="112" width="272" height="300" fill="url(#c5g)" opacity=".5"/><rect x="24" y="112" width="272" height="300" fill="url(#c5d)" opacity=".52"/><rect x="24" y="112" width="272" height="300" fill="none" stroke="#0b0c0f" stroke-opacity=".16"/>
+                <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#0b0c0f" opacity=".72">TENSOR / TERMINAL</text>
+                <text x="296" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#0b0c0f" opacity=".72">05</text>
+                <text x="24" y="236" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#0b0c0f">COPILOT</text><text x="24" y="296" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="none" stroke="#0b0c0f" stroke-width="2.2">CLI</text>
+                <rect x="24" y="356" width="40" height="2" fill="#8b6fd6"/>
+                <text x="24" y="372" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#0b0c0f" opacity=".72">MCP SERVER</text>
+                <text x="296" y="468" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0b0c0f" opacity=".8">TENSOR</text>
+              </svg>
+                <span class="agent-card__glare" aria-hidden="true"></span>
+              </span>
+            </a>
+            <div class="agent-card__text">
+              <h2 class="agent-card__title"><a href="../get-started/#choose-agent">GitHub Copilot CLI</a></h2>
+              <p class="agent-card__subtitle">Setup adds the MCP entry Copilot CLI reads, with Tensor&#x27;s instructions beside it.</p>
+              <a class="agent-card__link" href="../get-started/#choose-agent" tabindex="-1">View setup</a>
+            </div>
+          </li>
+<li class="agent-card" data-kind="editor" style="--agent-accent: #2f7fd0">
+            <p class="agent-card__tags"><span>MCP</span></p>
+            <a
+              class="agent-card__cover"
+              href="../get-started/#choose-agent"
+              aria-label="Set up Tensor with VS Code"
+              tabindex="-1"
+            >
+              <span class="agent-card__surface">
+                <svg class="agent-cover" viewBox="0 0 320 480" aria-hidden="true" focusable="false">
+                <defs>
+                  <pattern id="c6d" width="6" height="6" patternUnits="userSpaceOnUse">
+                    <circle cx="3" cy="3" r="1.55" fill="#2f7fd0"/>
+                  </pattern>
+                  <linearGradient id="c6g" x1="0" y1="1" x2="0.85" y2="0">
+                    <stop offset="0" stop-color="#2f7fd0"/>
+                    <stop offset=".62" stop-color="#2f7fd0" stop-opacity=".45"/>
+                    <stop offset="1" stop-color="#2f7fd0" stop-opacity="0"/>
+                  </linearGradient>
+                  <pattern id="c6n" width="16" height="16" patternUnits="userSpaceOnUse">
+                    <path d="M0 16 16 0" stroke="#2f7fd0" stroke-width=".6" opacity=".35"/>
+                  </pattern>
+                </defs>
+                <rect width="320" height="480" fill="#0b0c0f"/>
+                <rect width="320" height="480" fill="url(#c6n)" opacity=".5"/>
+                <rect y="150" width="320" height="380" fill="url(#c6g)" opacity=".9" transform="rotate(-14 160 340)"/><rect width="320" height="480" fill="url(#c6d)" opacity=".4"/>
+                <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">TENSOR / EDITOR</text>
+                <text x="296" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">06</text>
+                <text x="24" y="352" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">VS</text><text x="24" y="412" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">CODE</text>
+                <rect x="24" y="450" width="40" height="2" fill="#2f7fd0"/>
+                <text x="24" y="468" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">MCP SERVER</text>
+                <text x="296" y="468" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f5f3ec" opacity=".8">TENSOR</text>
+              </svg>
+                <span class="agent-card__glare" aria-hidden="true"></span>
+              </span>
+            </a>
+            <div class="agent-card__text">
+              <h2 class="agent-card__title"><a href="../get-started/#choose-agent">VS Code</a></h2>
+              <p class="agent-card__subtitle">Connect Tensor through the editor&#x27;s MCP support and keep the evidence in the chat.</p>
+              <a class="agent-card__link" href="../get-started/#choose-agent" tabindex="-1">View setup</a>
+            </div>
+          </li>
+<li class="agent-card" data-kind="editor" style="--agent-accent: #9bbf4a">
+            <p class="agent-card__tags"><span>MCP</span></p>
+            <a
+              class="agent-card__cover"
+              href="../get-started/#choose-agent"
+              aria-label="Set up Tensor with Windsurf"
+              tabindex="-1"
+            >
+              <span class="agent-card__surface">
+                <svg class="agent-cover" viewBox="0 0 320 480" aria-hidden="true" focusable="false">
+                <defs>
+                  <pattern id="c7d" width="6" height="6" patternUnits="userSpaceOnUse">
+                    <circle cx="3" cy="3" r="1.55" fill="#9bbf4a"/>
+                  </pattern>
+                  <linearGradient id="c7g" x1="0" y1="1" x2="0.85" y2="0">
+                    <stop offset="0" stop-color="#9bbf4a"/>
+                    <stop offset=".62" stop-color="#9bbf4a" stop-opacity=".45"/>
+                    <stop offset="1" stop-color="#9bbf4a" stop-opacity="0"/>
+                  </linearGradient>
+                  <pattern id="c7n" width="16" height="16" patternUnits="userSpaceOnUse">
+                    <path d="M0 16 16 0" stroke="#9bbf4a" stroke-width=".6" opacity=".35"/>
+                  </pattern>
+                </defs>
+                <rect width="320" height="480" fill="#0b0c0f"/>
+                <rect width="320" height="480" fill="url(#c7n)" opacity=".5"/>
+                <rect x="-40" y="190" width="420" height="330" fill="url(#c7g)" opacity=".85" transform="rotate(8 160 320)"/><rect width="320" height="480" fill="url(#c7d)" opacity=".4"/><text x="296" y="332" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="200" font-weight="800" fill="#f5f3ec" opacity=".07">07</text>
+                <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">TENSOR / EDITOR</text>
+                <text x="296" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">07</text>
+                <text x="24" y="156" font-family="Inter, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">WINDSURF</text>
+                <rect x="24" y="360" width="40" height="2" fill="#9bbf4a"/>
+                <text x="24" y="376" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">MCP SERVER</text>
+                <text x="296" y="468" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f5f3ec" opacity=".8">TENSOR</text>
+              </svg>
+                <span class="agent-card__glare" aria-hidden="true"></span>
+              </span>
+            </a>
+            <div class="agent-card__text">
+              <h2 class="agent-card__title"><a href="../get-started/#choose-agent">Windsurf</a></h2>
+              <p class="agent-card__subtitle">Tensor appears as a local server inside Windsurf&#x27;s agent panel, ready for the first task.</p>
+              <a class="agent-card__link" href="../get-started/#choose-agent" tabindex="-1">View setup</a>
+            </div>
+          </li>
+<li class="agent-card" data-kind="editor" style="--agent-accent: #e8a33d">
+            <p class="agent-card__tags"><span>MCP</span></p>
+            <a
+              class="agent-card__cover"
+              href="../get-started/#choose-agent"
+              aria-label="Set up Tensor with Cline"
+              tabindex="-1"
+            >
+              <span class="agent-card__surface">
+                <svg class="agent-cover" viewBox="0 0 320 480" aria-hidden="true" focusable="false">
+                <defs>
+                  <pattern id="c8d" width="6" height="6" patternUnits="userSpaceOnUse">
+                    <circle cx="3" cy="3" r="1.55" fill="#e8a33d"/>
+                  </pattern>
+                  <linearGradient id="c8g" x1="0" y1="1" x2="0.85" y2="0">
+                    <stop offset="0" stop-color="#e8a33d"/>
+                    <stop offset=".62" stop-color="#e8a33d" stop-opacity=".45"/>
+                    <stop offset="1" stop-color="#e8a33d" stop-opacity="0"/>
+                  </linearGradient>
+                  <pattern id="c8n" width="16" height="16" patternUnits="userSpaceOnUse">
+                    <path d="M0 16 16 0" stroke="#e8a33d" stroke-width=".6" opacity=".35"/>
+                  </pattern>
+                </defs>
+                <rect width="320" height="480" fill="#f3f0e7"/>
+                <rect width="320" height="480" fill="url(#c8n)" opacity=".5"/>
+                <rect x="24" y="112" width="272" height="300" fill="url(#c8g)" opacity=".5"/><rect x="24" y="112" width="272" height="300" fill="url(#c8d)" opacity=".52"/><rect x="24" y="112" width="272" height="300" fill="none" stroke="#0b0c0f" stroke-opacity=".16"/>
+                <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#0b0c0f" opacity=".72">TENSOR / EDITOR</text>
+                <text x="296" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#0b0c0f" opacity=".72">08</text>
+                <text x="24" y="296" font-family="Inter, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#0b0c0f">CLINE</text>
+                <rect x="24" y="356" width="40" height="2" fill="#e8a33d"/>
+                <text x="24" y="372" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#0b0c0f" opacity=".72">MCP SERVER</text>
+                <text x="296" y="468" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0b0c0f" opacity=".8">TENSOR</text>
+              </svg>
+                <span class="agent-card__glare" aria-hidden="true"></span>
+              </span>
+            </a>
+            <div class="agent-card__text">
+              <h2 class="agent-card__title"><a href="../get-started/#choose-agent">Cline</a></h2>
+              <p class="agent-card__subtitle">Works with the Cline CLI and its VS Code, Cursor and Windsurf integrations.</p>
+              <a class="agent-card__link" href="../get-started/#choose-agent" tabindex="-1">View setup</a>
+            </div>
+          </li>
+<li class="agent-card" data-kind="terminal" style="--agent-accent: #d95f8a">
+            <p class="agent-card__tags"><span>MCP</span></p>
+            <a
+              class="agent-card__cover"
+              href="../get-started/#choose-agent"
+              aria-label="Set up Tensor with OpenCode"
+              tabindex="-1"
+            >
+              <span class="agent-card__surface">
+                <svg class="agent-cover" viewBox="0 0 320 480" aria-hidden="true" focusable="false">
+                <defs>
+                  <pattern id="c9d" width="6" height="6" patternUnits="userSpaceOnUse">
+                    <circle cx="3" cy="3" r="1.55" fill="#d95f8a"/>
+                  </pattern>
+                  <linearGradient id="c9g" x1="0" y1="1" x2="0.85" y2="0">
+                    <stop offset="0" stop-color="#d95f8a"/>
+                    <stop offset=".62" stop-color="#d95f8a" stop-opacity=".45"/>
+                    <stop offset="1" stop-color="#d95f8a" stop-opacity="0"/>
+                  </linearGradient>
+                  <pattern id="c9n" width="16" height="16" patternUnits="userSpaceOnUse">
+                    <path d="M0 16 16 0" stroke="#d95f8a" stroke-width=".6" opacity=".35"/>
+                  </pattern>
+                </defs>
+                <rect width="320" height="480" fill="#0b0c0f"/>
+                <rect width="320" height="480" fill="url(#c9n)" opacity=".5"/>
+                <rect y="150" width="320" height="380" fill="url(#c9g)" opacity=".9" transform="rotate(-14 160 340)"/><rect width="320" height="480" fill="url(#c9d)" opacity=".4"/>
+                <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">TENSOR / TERMINAL</text>
+                <text x="296" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">09</text>
+                <text x="24" y="352" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">OPEN</text><text x="24" y="412" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">CODE</text>
+                <rect x="24" y="450" width="40" height="2" fill="#d95f8a"/>
+                <text x="24" y="468" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">MCP SERVER</text>
+                <text x="296" y="468" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f5f3ec" opacity=".8">TENSOR</text>
+              </svg>
+                <span class="agent-card__glare" aria-hidden="true"></span>
+              </span>
+            </a>
+            <div class="agent-card__text">
+              <h2 class="agent-card__title"><a href="../get-started/#choose-agent">OpenCode</a></h2>
+              <p class="agent-card__subtitle">Setup adds Tensor&#x27;s server and workflow instructions to OpenCode&#x27;s own config.</p>
+              <a class="agent-card__link" href="../get-started/#choose-agent" tabindex="-1">View setup</a>
+            </div>
+          </li>
+<li class="agent-card" data-kind="editor" style="--agent-accent: #7a8fa6">
+            <p class="agent-card__tags"><span>MCP</span></p>
+            <a
+              class="agent-card__cover"
+              href="../get-started/#choose-agent"
+              aria-label="Set up Tensor with Zed"
+              tabindex="-1"
+            >
+              <span class="agent-card__surface">
+                <svg class="agent-cover" viewBox="0 0 320 480" aria-hidden="true" focusable="false">
+                <defs>
+                  <pattern id="c10d" width="6" height="6" patternUnits="userSpaceOnUse">
+                    <circle cx="3" cy="3" r="1.55" fill="#7a8fa6"/>
+                  </pattern>
+                  <linearGradient id="c10g" x1="0" y1="1" x2="0.85" y2="0">
+                    <stop offset="0" stop-color="#7a8fa6"/>
+                    <stop offset=".62" stop-color="#7a8fa6" stop-opacity=".45"/>
+                    <stop offset="1" stop-color="#7a8fa6" stop-opacity="0"/>
+                  </linearGradient>
+                  <pattern id="c10n" width="16" height="16" patternUnits="userSpaceOnUse">
+                    <path d="M0 16 16 0" stroke="#7a8fa6" stroke-width=".6" opacity=".35"/>
+                  </pattern>
+                </defs>
+                <rect width="320" height="480" fill="#0b0c0f"/>
+                <rect width="320" height="480" fill="url(#c10n)" opacity=".5"/>
+                <rect x="-40" y="190" width="420" height="330" fill="url(#c10g)" opacity=".85" transform="rotate(8 160 320)"/><rect width="320" height="480" fill="url(#c10d)" opacity=".4"/><text x="296" y="332" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="200" font-weight="800" fill="#f5f3ec" opacity=".07">10</text>
+                <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">TENSOR / EDITOR</text>
+                <text x="296" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">10</text>
+                <text x="24" y="156" font-family="Inter, Helvetica, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">ZED</text>
+                <rect x="24" y="360" width="40" height="2" fill="#7a8fa6"/>
+                <text x="24" y="376" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">MCP SERVER</text>
+                <text x="296" y="468" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f5f3ec" opacity=".8">TENSOR</text>
+              </svg>
+                <span class="agent-card__glare" aria-hidden="true"></span>
+              </span>
+            </a>
+            <div class="agent-card__text">
+              <h2 class="agent-card__title"><a href="../get-started/#choose-agent">Zed</a></h2>
+              <p class="agent-card__subtitle">Register the server once in Zed&#x27;s agent panel and Tensor stays one call away.</p>
+              <a class="agent-card__link" href="../get-started/#choose-agent" tabindex="-1">View setup</a>
+            </div>
+          </li>
+<li class="agent-card" data-kind="terminal" style="--agent-accent: #8b6fd6">
+            <p class="agent-card__tags"><span>MCP</span></p>
+            <a
+              class="agent-card__cover"
+              href="../get-started/#choose-agent"
+              aria-label="Set up Tensor with Qwen Code"
+              tabindex="-1"
+            >
+              <span class="agent-card__surface">
+                <svg class="agent-cover" viewBox="0 0 320 480" aria-hidden="true" focusable="false">
+                <defs>
+                  <pattern id="c11d" width="6" height="6" patternUnits="userSpaceOnUse">
+                    <circle cx="3" cy="3" r="1.55" fill="#8b6fd6"/>
+                  </pattern>
+                  <linearGradient id="c11g" x1="0" y1="1" x2="0.85" y2="0">
+                    <stop offset="0" stop-color="#8b6fd6"/>
+                    <stop offset=".62" stop-color="#8b6fd6" stop-opacity=".45"/>
+                    <stop offset="1" stop-color="#8b6fd6" stop-opacity="0"/>
+                  </linearGradient>
+                  <pattern id="c11n" width="16" height="16" patternUnits="userSpaceOnUse">
+                    <path d="M0 16 16 0" stroke="#8b6fd6" stroke-width=".6" opacity=".35"/>
+                  </pattern>
+                </defs>
+                <rect width="320" height="480" fill="#0b0c0f"/>
+                <rect width="320" height="480" fill="url(#c11n)" opacity=".5"/>
+                <rect y="150" width="320" height="380" fill="url(#c11g)" opacity=".9" transform="rotate(-14 160 340)"/><rect width="320" height="480" fill="url(#c11d)" opacity=".4"/>
+                <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">TENSOR / TERMINAL</text>
+                <text x="296" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">11</text>
+                <text x="24" y="352" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">QWEN</text><text x="24" y="412" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">CODE</text>
+                <rect x="24" y="450" width="40" height="2" fill="#8b6fd6"/>
+                <text x="24" y="468" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">MCP SERVER</text>
+                <text x="296" y="468" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f5f3ec" opacity=".8">TENSOR</text>
+              </svg>
+                <span class="agent-card__glare" aria-hidden="true"></span>
+              </span>
+            </a>
+            <div class="agent-card__text">
+              <h2 class="agent-card__title"><a href="../get-started/#choose-agent">Qwen Code</a></h2>
+              <p class="agent-card__subtitle">Tensor appears as a local MCP server with the same tool set as every other client.</p>
+              <a class="agent-card__link" href="../get-started/#choose-agent" tabindex="-1">View setup</a>
+            </div>
+          </li>
+<li class="agent-card" data-kind="terminal" style="--agent-accent: #e0362a">
+            <p class="agent-card__tags"><span>MCP</span></p>
+            <a
+              class="agent-card__cover"
+              href="../get-started/#choose-agent"
+              aria-label="Set up Tensor with Kimi Code"
+              tabindex="-1"
+            >
+              <span class="agent-card__surface">
+                <svg class="agent-cover" viewBox="0 0 320 480" aria-hidden="true" focusable="false">
+                <defs>
+                  <pattern id="c12d" width="6" height="6" patternUnits="userSpaceOnUse">
+                    <circle cx="3" cy="3" r="1.55" fill="#e0362a"/>
+                  </pattern>
+                  <linearGradient id="c12g" x1="0" y1="1" x2="0.85" y2="0">
+                    <stop offset="0" stop-color="#e0362a"/>
+                    <stop offset=".62" stop-color="#e0362a" stop-opacity=".45"/>
+                    <stop offset="1" stop-color="#e0362a" stop-opacity="0"/>
+                  </linearGradient>
+                  <pattern id="c12n" width="16" height="16" patternUnits="userSpaceOnUse">
+                    <path d="M0 16 16 0" stroke="#e0362a" stroke-width=".6" opacity=".35"/>
+                  </pattern>
+                </defs>
+                <rect width="320" height="480" fill="#f3f0e7"/>
+                <rect width="320" height="480" fill="url(#c12n)" opacity=".5"/>
+                <rect x="24" y="112" width="272" height="300" fill="url(#c12g)" opacity=".5"/><rect x="24" y="112" width="272" height="300" fill="url(#c12d)" opacity=".52"/><rect x="24" y="112" width="272" height="300" fill="none" stroke="#0b0c0f" stroke-opacity=".16"/>
+                <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#0b0c0f" opacity=".72">TENSOR / TERMINAL</text>
+                <text x="296" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#0b0c0f" opacity=".72">12</text>
+                <text x="24" y="236" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#0b0c0f">KIMI</text><text x="24" y="296" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="none" stroke="#0b0c0f" stroke-width="2.2">CODE</text>
+                <rect x="24" y="356" width="40" height="2" fill="#e0362a"/>
+                <text x="24" y="372" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#0b0c0f" opacity=".72">MCP SERVER</text>
+                <text x="296" y="468" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#0b0c0f" opacity=".8">TENSOR</text>
+              </svg>
+                <span class="agent-card__glare" aria-hidden="true"></span>
+              </span>
+            </a>
+            <div class="agent-card__text">
+              <h2 class="agent-card__title"><a href="../get-started/#choose-agent">Kimi Code</a></h2>
+              <p class="agent-card__subtitle">A local MCP registration plus Tensor&#x27;s workflow guidance, written during setup.</p>
+              <a class="agent-card__link" href="../get-started/#choose-agent" tabindex="-1">View setup</a>
+            </div>
+          </li>
+<li class="agent-card" data-kind="terminal" style="--agent-accent: #38a8b8">
+            <p class="agent-card__tags"><span>MCP</span></p>
+            <a
+              class="agent-card__cover"
+              href="../get-started/#choose-agent"
+              aria-label="Set up Tensor with Grok Build"
+              tabindex="-1"
+            >
+              <span class="agent-card__surface">
+                <svg class="agent-cover" viewBox="0 0 320 480" aria-hidden="true" focusable="false">
+                <defs>
+                  <pattern id="c13d" width="6" height="6" patternUnits="userSpaceOnUse">
+                    <circle cx="3" cy="3" r="1.55" fill="#38a8b8"/>
+                  </pattern>
+                  <linearGradient id="c13g" x1="0" y1="1" x2="0.85" y2="0">
+                    <stop offset="0" stop-color="#38a8b8"/>
+                    <stop offset=".62" stop-color="#38a8b8" stop-opacity=".45"/>
+                    <stop offset="1" stop-color="#38a8b8" stop-opacity="0"/>
+                  </linearGradient>
+                  <pattern id="c13n" width="16" height="16" patternUnits="userSpaceOnUse">
+                    <path d="M0 16 16 0" stroke="#38a8b8" stroke-width=".6" opacity=".35"/>
+                  </pattern>
+                </defs>
+                <rect width="320" height="480" fill="#0b0c0f"/>
+                <rect width="320" height="480" fill="url(#c13n)" opacity=".5"/>
+                <rect y="150" width="320" height="380" fill="url(#c13g)" opacity=".9" transform="rotate(-14 160 340)"/><rect width="320" height="480" fill="url(#c13d)" opacity=".4"/>
+                <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">TENSOR / TERMINAL</text>
+                <text x="296" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">13</text>
+                <text x="24" y="352" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">GROK</text><text x="24" y="412" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">BUILD</text>
+                <rect x="24" y="450" width="40" height="2" fill="#38a8b8"/>
+                <text x="24" y="468" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">MCP SERVER</text>
+                <text x="296" y="468" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f5f3ec" opacity=".8">TENSOR</text>
+              </svg>
+                <span class="agent-card__glare" aria-hidden="true"></span>
+              </span>
+            </a>
+            <div class="agent-card__text">
+              <h2 class="agent-card__title"><a href="../get-started/#choose-agent">Grok Build</a></h2>
+              <p class="agent-card__subtitle">Setup targets Grok Build directly; Grok Bot uses a manual hosted connector.</p>
+              <a class="agent-card__link" href="../get-started/#choose-agent" tabindex="-1">View setup</a>
+            </div>
+          </li>
+<li class="agent-card" data-kind="desktop" style="--agent-accent: #e8a33d">
+            <p class="agent-card__tags"><span>MCP</span></p>
+            <a
+              class="agent-card__cover"
+              href="../get-started/#choose-agent"
+              aria-label="Set up Tensor with Claude Desktop"
+              tabindex="-1"
+            >
+              <span class="agent-card__surface">
+                <svg class="agent-cover" viewBox="0 0 320 480" aria-hidden="true" focusable="false">
+                <defs>
+                  <pattern id="c14d" width="6" height="6" patternUnits="userSpaceOnUse">
+                    <circle cx="3" cy="3" r="1.55" fill="#e8a33d"/>
+                  </pattern>
+                  <linearGradient id="c14g" x1="0" y1="1" x2="0.85" y2="0">
+                    <stop offset="0" stop-color="#e8a33d"/>
+                    <stop offset=".62" stop-color="#e8a33d" stop-opacity=".45"/>
+                    <stop offset="1" stop-color="#e8a33d" stop-opacity="0"/>
+                  </linearGradient>
+                  <pattern id="c14n" width="16" height="16" patternUnits="userSpaceOnUse">
+                    <path d="M0 16 16 0" stroke="#e8a33d" stroke-width=".6" opacity=".35"/>
+                  </pattern>
+                </defs>
+                <rect width="320" height="480" fill="#0b0c0f"/>
+                <rect width="320" height="480" fill="url(#c14n)" opacity=".5"/>
+                <rect x="-40" y="190" width="420" height="330" fill="url(#c14g)" opacity=".85" transform="rotate(8 160 320)"/><rect width="320" height="480" fill="url(#c14d)" opacity=".4"/><text x="296" y="332" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="200" font-weight="800" fill="#f5f3ec" opacity=".07">14</text>
+                <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">TENSOR / DESKTOP</text>
+                <text x="296" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">14</text>
+                <text x="24" y="96" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">CLAUDE</text><text x="24" y="156" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">DESKTOP</text>
+                <rect x="24" y="360" width="40" height="2" fill="#e8a33d"/>
+                <text x="24" y="376" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">MCP SERVER</text>
+                <text x="296" y="468" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f5f3ec" opacity=".8">TENSOR</text>
+              </svg>
+                <span class="agent-card__glare" aria-hidden="true"></span>
+              </span>
+            </a>
+            <div class="agent-card__text">
+              <h2 class="agent-card__title"><a href="../get-started/#choose-agent">Claude Desktop</a></h2>
+              <p class="agent-card__subtitle">The desktop client points at the same local server, so no terminal is needed.</p>
+              <a class="agent-card__link" href="../get-started/#choose-agent" tabindex="-1">View setup</a>
+            </div>
+          </li>
+<li class="agent-card" data-kind="desktop" style="--agent-accent: #5a63c9">
+            <p class="agent-card__tags"><span>MCP</span></p>
+            <a
+              class="agent-card__cover"
+              href="../get-started/#choose-agent"
+              aria-label="Set up Tensor with LM Studio"
+              tabindex="-1"
+            >
+              <span class="agent-card__surface">
+                <svg class="agent-cover" viewBox="0 0 320 480" aria-hidden="true" focusable="false">
+                <defs>
+                  <pattern id="c15d" width="6" height="6" patternUnits="userSpaceOnUse">
+                    <circle cx="3" cy="3" r="1.55" fill="#5a63c9"/>
+                  </pattern>
+                  <linearGradient id="c15g" x1="0" y1="1" x2="0.85" y2="0">
+                    <stop offset="0" stop-color="#5a63c9"/>
+                    <stop offset=".62" stop-color="#5a63c9" stop-opacity=".45"/>
+                    <stop offset="1" stop-color="#5a63c9" stop-opacity="0"/>
+                  </linearGradient>
+                  <pattern id="c15n" width="16" height="16" patternUnits="userSpaceOnUse">
+                    <path d="M0 16 16 0" stroke="#5a63c9" stroke-width=".6" opacity=".35"/>
+                  </pattern>
+                </defs>
+                <rect width="320" height="480" fill="#0b0c0f"/>
+                <rect width="320" height="480" fill="url(#c15n)" opacity=".5"/>
+                <rect y="150" width="320" height="380" fill="url(#c15g)" opacity=".9" transform="rotate(-14 160 340)"/><rect width="320" height="480" fill="url(#c15d)" opacity=".4"/>
+                <text x="24" y="34" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">TENSOR / DESKTOP</text>
+                <text x="296" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">15</text>
+                <text x="24" y="352" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">LM</text><text x="24" y="412" font-family="Inter, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" letter-spacing="-2" textLength="272" lengthAdjust="spacingAndGlyphs" fill="#f5f3ec">STUDIO</text>
+                <rect x="24" y="450" width="40" height="2" fill="#5a63c9"/>
+                <text x="24" y="468" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" letter-spacing="1.6" fill="#f5f3ec" opacity=".72">MCP SERVER</text>
+                <text x="296" y="468" text-anchor="end" font-family="Inter, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#f5f3ec" opacity=".8">TENSOR</text>
+              </svg>
+                <span class="agent-card__glare" aria-hidden="true"></span>
+              </span>
+            </a>
+            <div class="agent-card__text">
+              <h2 class="agent-card__title"><a href="../get-started/#choose-agent">LM Studio</a></h2>
+              <p class="agent-card__subtitle">Register Tensor&#x27;s server with LM Studio and run the whole loop against a local model.</p>
+              <a class="agent-card__link" href="../get-started/#choose-agent" tabindex="-1">View setup</a>
+            </div>
+          </li>
+          </ol>
+          <div class="agents-more">
+            <p>
+              Anything that speaks MCP can be registered by hand. The
+              <a href="../get-started/">setup guide</a> covers every client setup
+              can write for you, along with manual registration and provider
+              options.
+            </p>
+            <code>npx tensor-agents@latest setup</code>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- website:footer:start -->
+    <!-- prettier-ignore -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Tensor RE Tool · Reverse Engineer Anything</p>
+        <div class="footer-links">
+          <a href="../faq/">FAQ</a
+          ><a href="https://github.com/tensor-9/tensor">Source</a
+          ><a href="https://github.com/tensor-9/tensor/blob/main/LICENSE">MIT license</a
+          ><a href="https://discord.gg/GkcryMnJDM">Join the community</a
+          ><a href="https://x.com/tensortools">Follow us on X</a>
+        </div>
+      </div>
+    </footer>
+    <p class="sr-only" id="copy-status" role="status" aria-live="polite"></p>
+    <a class="back-to-top" href="#top" aria-label="Back to top">
+      <span aria-hidden="true">↑</span> Top
+    </a>
+    <!-- website:footer:end -->
+  </body>
+</html>
