@@ -247,264 +247,24 @@
         </div>
       </section>
 
-      <section class="cp-section" id="impact">
-        <div class="cp-wrap">
-          <div class="cp-sec-head">
-            <p class="cp-eyebrow">01 / Impact</p>
-            <h2>
-              Every machine that flies, fires or heals was understood before it
-              was improved.
-            </h2>
-            <p class="cp-sec-meta">Software · Embedded · Aerospace · Radar</p>
-          </div>
-
-          <div class="cp-columns">
-            <p>
-              Reverse engineering is how engineering moves forward. Someone
-              reads a system closely enough to know what it really does, rather
-              than what the manual says it does, and that reading becomes the
-              foundation for the next design.
-            </p>
-            <p>
-              The same discipline scales from a chat app to a fighter jet. The
-              questions change — a save file, a CAN frame, a control law, a
-              pulse-Doppler filter — but the method does not: observe, decode,
-              verify, document.
-            </p>
-          </div>
-
-          <ol class="cp-cards">
-            <li class="cp-card">
-              <p class="cp-card-index">01</p>
-              <h3>Software &amp; apps</h3>
-              <p>
-                Recover the behaviour behind a feature: the bundle that ships
-                it, the messages between processes, the format it writes to
-                disk. Rebuild a lost capability instead of guessing at it.
-              </p>
-              <p class="cp-tags">
-                <span>Electron</span><span>JS bundles</span><span>IPC</span>
-              </p>
-            </li>
-            <li class="cp-card">
-              <p class="cp-card-index">02</p>
-              <h3>Embedded &amp; automotive</h3>
-              <p>
-                Read ECU firmware, decode CAN and LIN traffic, map calibration
-                tables, and explain why a controller behaves the way it does at
-                the edge of its range — not just in the happy path.
-              </p>
-              <p class="cp-tags">
-                <span>Firmware</span><span>CAN / LIN</span
-                ><span>Calibration</span>
-              </p>
-            </li>
-            <li class="cp-card cp-card-feature">
-              <p class="cp-card-index">03</p>
-              <h3>Aerospace &amp; fighter jets</h3>
-              <p>
-                A modern fighter is a network of computers that happens to have
-                wings. Fly-by-wire laws, mission software and avionics buses
-                such as MIL-STD-1553 are often far older than the people who
-                maintain them, and the source is long gone. Reading the compiled
-                control logic is how a team recovers the timing, limits and
-                failure modes of a platform it still has to fly.
-              </p>
-              <p class="cp-tags">
-                <span>Fly-by-wire</span><span>Avionics buses</span
-                ><span>Legacy firmware</span>
-              </p>
-            </li>
-            <li class="cp-card cp-card-feature">
-              <p class="cp-card-index">04</p>
-              <h3>Radar &amp; electronic systems</h3>
-              <p>
-                Radar is signal processing you can read. Pulse compression,
-                Doppler filtering, track association and the calibration tables
-                behind them all leave traces in firmware and in captured
-                waveforms. Recovering that chain turns a sealed box into a model
-                you can test, document and train against.
-              </p>
-              <p class="cp-tags">
-                <span>Pulse-Doppler</span><span>Waveforms</span
-                ><span>DSP chains</span>
-              </p>
-            </li>
-            <li class="cp-card">
-              <p class="cp-card-index">05</p>
-              <h3>Industrial &amp; energy</h3>
-              <p>
-                PLC logic, SCADA protocols and control-room HMIs run plants
-                whose documentation stopped being true years ago. Reconstruct
-                the sequence before changing it.
-              </p>
-              <p class="cp-tags">
-                <span>PLC</span><span>SCADA</span><span>Legacy HMI</span>
-              </p>
-            </li>
-            <li class="cp-card">
-              <p class="cp-card-index">06</p>
-              <h3>Security research</h3>
-              <p>
-                Follow a payload through obfuscation, identify the protocol
-                behind a beacon, and produce findings another engineer can
-                reproduce byte for byte.
-              </p>
-              <p class="cp-tags">
-                <span>Malware</span><span>Protocols</span><span>Reporting</span>
-              </p>
-            </li>
-          </ol>
-          <p class="cp-note">
-            Analyse only systems you own or are authorised to examine. The
-            examples above describe the engineering practice, not a menu of
-            targets.
-          </p>
-        </div>
-      </section>
-
-      <section class="cp-section cp-invert" id="toolkit">
-        <div class="cp-wrap">
-          <div class="cp-sec-head">
-            <p class="cp-eyebrow">02 / Toolkit</p>
-            <h2>One toolkit, from a JavaScript bundle to a flight computer.</h2>
-            <p class="cp-sec-meta">MCP server · CLI · Coding agent</p>
-          </div>
-          <ul class="cp-grid">
-            <li class="cp-tile">
-              <p class="cp-card-index">A</p>
-              <h3>Binary &amp; firmware analysis</h3>
-              <p>
-                Functions, cross-references, strings, control flow and data
-                structures, read straight from a compiled image.
-              </p>
-            </li>
-            <li class="cp-tile">
-              <p class="cp-card-index">B</p>
-              <h3>Application internals</h3>
-              <p>
-                Chromium and Electron processes, JavaScript bundles, IPC
-                channels and the storage a desktop app leaves behind.
-              </p>
-            </li>
-            <li class="cp-tile">
-              <p class="cp-card-index">C</p>
-              <h3>Protocol decoding</h3>
-              <p>
-                Capture traffic, diff it against a known-good run and document
-                the fields nobody wrote down.
-              </p>
-            </li>
-            <li class="cp-tile">
-              <p class="cp-card-index">D</p>
-              <h3>Signal &amp; telemetry chains</h3>
-              <p>
-                Trace a sample from capture to filtered output, including the
-                constants, window sizes and tables in between.
-              </p>
-            </li>
-            <li class="cp-tile">
-              <p class="cp-card-index">E</p>
-              <h3>Evidence, not guesses</h3>
-              <p>
-                Every claim points at a file offset, a symbol, a request or a
-                recorded value you can check yourself.
-              </p>
-            </li>
-            <li class="cp-tile">
-              <p class="cp-card-index">F</p>
-              <h3>Agent-native by design</h3>
-              <p>
-                Prompts, tools and skills your coding agent can call directly,
-                so the investigation stays in the editor.
-              </p>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="cp-section" id="workflow">
-        <div class="cp-wrap">
-          <div class="cp-sec-head">
-            <p class="cp-eyebrow">03 / Workflow</p>
-            <h2>Point. Ask. Verify.</h2>
-          </div>
-          <div class="cp-flow">
-            <ol class="cp-steps">
-              <li>
-                <p class="cp-step-num">Step 01</p>
-                <h3>Point Tensor at the target</h3>
-                <p>
-                  Install it once and connect it to the coding agent you already
-                  use. Then hand over an app, a binary or a capture.
-                </p>
-              </li>
-              <li>
-                <p class="cp-step-num">Step 02</p>
-                <h3>Ask the question you actually have</h3>
-                <p>
-                  “How does this export work?” “Where does this timing constant
-                  come from?” The agent reads the code and answers with
-                  evidence.
-                </p>
-              </li>
-              <li>
-                <p class="cp-step-num">Step 03</p>
-                <h3>Verify and rebuild</h3>
-                <p>
-                  Check the cited offsets and values, then write the replacement
-                  or the report knowing what the original really did.
-                </p>
-              </li>
-            </ol>
-            <div class="cp-install">
-              <p class="cp-install-label">Install in one command</p>
-              <div class="code-block code-inline">
-                <code id="setup-command">npx tensor-agents@latest setup</code>
-                <button
-                  class="copy-button"
-                  type="button"
-                  data-copy="setup-command"
-                  aria-label="Copy setup command"
-                >
-                  Copy
-                </button>
-              </div>
-              <p class="cp-caption">
-                Approve the setup plan, restart your agent, then open
-                <a href="get-started/">the setup guide</a> if you are missing
-                Node.js or an agent.
-              </p>
-              <p class="cp-caption">
-                Prefer to read first?
-                <a href="first-investigation/"
-                  >Walk through a first investigation</a
-                >.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section class="cp-section agents-home" id="agents">
         <div class="cp-wrap">
           <div class="cp-sec-head">
-            <p class="cp-eyebrow">04 / Agents</p>
+            <p class="cp-eyebrow">01 / Agents</p>
             <h2>Your agent already has the tools.</h2>
             <p class="cp-sec-meta">MCP server · Plugin · 15 clients</p>
           </div>
           <p class="agents-home__lede">
             Tensor runs on your machine and speaks MCP, so the agent you already
             work in can open a binary, read its code, compare builds and keep the
-            evidence. Spin the shelf to find yours.
+            evidence. Drag the shelf to find yours.
           </p>
           <div class="agents-arc" data-agents-arc>
             <div
               class="agents-arc__viewport"
-              tabindex="0"
-              role="group"
+              role="region"
               aria-roledescription="carousel"
-              aria-label="Supported agents. Drag, scroll or use the arrow keys to browse."
+              aria-label="Supported agents. Drag, scroll, or use the arrow keys to browse."
             >
               <!-- website:agents:start -->
               <ol class="agents-grid">
@@ -1141,21 +901,250 @@
               </ol>
               <!-- website:agents:end -->
             </div>
-            <div class="agents-arc__controls">
-              <p class="agents-arc__hint">Drag to spin the shelf</p>
-              <div class="agents-arc__buttons">
-                <button type="button" data-agents-arc-prev aria-label="Show previous agents">
-                  ←
-                </button>
-                <button type="button" data-agents-arc-next aria-label="Show next agents">
-                  →
-                </button>
-              </div>
-            </div>
+            <p class="agents-arc__hint">Drag to spin · arrow keys to browse</p>
           </div>
           <p class="agents-arc__more">
-            <a href="agents/">Every agent, with the setup for each</a>
+            <a href="agents/" data-agents-arc-more>Every agent, with the setup for each</a>
           </p>
+        </div>
+      </section>
+
+      <section class="cp-section" id="impact">
+        <div class="cp-wrap">
+          <div class="cp-sec-head">
+            <p class="cp-eyebrow">02 / Impact</p>
+            <h2>
+              Every machine that flies, fires or heals was understood before it
+              was improved.
+            </h2>
+            <p class="cp-sec-meta">Software · Embedded · Aerospace · Radar</p>
+          </div>
+
+          <div class="cp-columns">
+            <p>
+              Reverse engineering is how engineering moves forward. Someone
+              reads a system closely enough to know what it really does, rather
+              than what the manual says it does, and that reading becomes the
+              foundation for the next design.
+            </p>
+            <p>
+              The same discipline scales from a chat app to a fighter jet. The
+              questions change — a save file, a CAN frame, a control law, a
+              pulse-Doppler filter — but the method does not: observe, decode,
+              verify, document.
+            </p>
+          </div>
+
+          <ol class="cp-cards">
+            <li class="cp-card">
+              <p class="cp-card-index">01</p>
+              <h3>Software &amp; apps</h3>
+              <p>
+                Recover the behaviour behind a feature: the bundle that ships
+                it, the messages between processes, the format it writes to
+                disk. Rebuild a lost capability instead of guessing at it.
+              </p>
+              <p class="cp-tags">
+                <span>Electron</span><span>JS bundles</span><span>IPC</span>
+              </p>
+            </li>
+            <li class="cp-card">
+              <p class="cp-card-index">02</p>
+              <h3>Embedded &amp; automotive</h3>
+              <p>
+                Read ECU firmware, decode CAN and LIN traffic, map calibration
+                tables, and explain why a controller behaves the way it does at
+                the edge of its range — not just in the happy path.
+              </p>
+              <p class="cp-tags">
+                <span>Firmware</span><span>CAN / LIN</span
+                ><span>Calibration</span>
+              </p>
+            </li>
+            <li class="cp-card cp-card-feature">
+              <p class="cp-card-index">03</p>
+              <h3>Aerospace &amp; fighter jets</h3>
+              <p>
+                A modern fighter is a network of computers that happens to have
+                wings. Fly-by-wire laws, mission software and avionics buses
+                such as MIL-STD-1553 are often far older than the people who
+                maintain them, and the source is long gone. Reading the compiled
+                control logic is how a team recovers the timing, limits and
+                failure modes of a platform it still has to fly.
+              </p>
+              <p class="cp-tags">
+                <span>Fly-by-wire</span><span>Avionics buses</span
+                ><span>Legacy firmware</span>
+              </p>
+            </li>
+            <li class="cp-card cp-card-feature">
+              <p class="cp-card-index">04</p>
+              <h3>Radar &amp; electronic systems</h3>
+              <p>
+                Radar is signal processing you can read. Pulse compression,
+                Doppler filtering, track association and the calibration tables
+                behind them all leave traces in firmware and in captured
+                waveforms. Recovering that chain turns a sealed box into a model
+                you can test, document and train against.
+              </p>
+              <p class="cp-tags">
+                <span>Pulse-Doppler</span><span>Waveforms</span
+                ><span>DSP chains</span>
+              </p>
+            </li>
+            <li class="cp-card">
+              <p class="cp-card-index">05</p>
+              <h3>Industrial &amp; energy</h3>
+              <p>
+                PLC logic, SCADA protocols and control-room HMIs run plants
+                whose documentation stopped being true years ago. Reconstruct
+                the sequence before changing it.
+              </p>
+              <p class="cp-tags">
+                <span>PLC</span><span>SCADA</span><span>Legacy HMI</span>
+              </p>
+            </li>
+            <li class="cp-card">
+              <p class="cp-card-index">06</p>
+              <h3>Security research</h3>
+              <p>
+                Follow a payload through obfuscation, identify the protocol
+                behind a beacon, and produce findings another engineer can
+                reproduce byte for byte.
+              </p>
+              <p class="cp-tags">
+                <span>Malware</span><span>Protocols</span><span>Reporting</span>
+              </p>
+            </li>
+          </ol>
+          <p class="cp-note">
+            Analyse only systems you own or are authorised to examine. The
+            examples above describe the engineering practice, not a menu of
+            targets.
+          </p>
+        </div>
+      </section>
+
+      <section class="cp-section cp-invert" id="toolkit">
+        <div class="cp-wrap">
+          <div class="cp-sec-head">
+            <p class="cp-eyebrow">03 / Toolkit</p>
+            <h2>One toolkit, from a JavaScript bundle to a flight computer.</h2>
+            <p class="cp-sec-meta">MCP server · CLI · Coding agent</p>
+          </div>
+          <ul class="cp-grid">
+            <li class="cp-tile">
+              <p class="cp-card-index">A</p>
+              <h3>Binary &amp; firmware analysis</h3>
+              <p>
+                Functions, cross-references, strings, control flow and data
+                structures, read straight from a compiled image.
+              </p>
+            </li>
+            <li class="cp-tile">
+              <p class="cp-card-index">B</p>
+              <h3>Application internals</h3>
+              <p>
+                Chromium and Electron processes, JavaScript bundles, IPC
+                channels and the storage a desktop app leaves behind.
+              </p>
+            </li>
+            <li class="cp-tile">
+              <p class="cp-card-index">C</p>
+              <h3>Protocol decoding</h3>
+              <p>
+                Capture traffic, diff it against a known-good run and document
+                the fields nobody wrote down.
+              </p>
+            </li>
+            <li class="cp-tile">
+              <p class="cp-card-index">D</p>
+              <h3>Signal &amp; telemetry chains</h3>
+              <p>
+                Trace a sample from capture to filtered output, including the
+                constants, window sizes and tables in between.
+              </p>
+            </li>
+            <li class="cp-tile">
+              <p class="cp-card-index">E</p>
+              <h3>Evidence, not guesses</h3>
+              <p>
+                Every claim points at a file offset, a symbol, a request or a
+                recorded value you can check yourself.
+              </p>
+            </li>
+            <li class="cp-tile">
+              <p class="cp-card-index">F</p>
+              <h3>Agent-native by design</h3>
+              <p>
+                Prompts, tools and skills your coding agent can call directly,
+                so the investigation stays in the editor.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cp-section" id="workflow">
+        <div class="cp-wrap">
+          <div class="cp-sec-head">
+            <p class="cp-eyebrow">04 / Workflow</p>
+            <h2>Point. Ask. Verify.</h2>
+          </div>
+          <div class="cp-flow">
+            <ol class="cp-steps">
+              <li>
+                <p class="cp-step-num">Step 01</p>
+                <h3>Point Tensor at the target</h3>
+                <p>
+                  Install it once and connect it to the coding agent you already
+                  use. Then hand over an app, a binary or a capture.
+                </p>
+              </li>
+              <li>
+                <p class="cp-step-num">Step 02</p>
+                <h3>Ask the question you actually have</h3>
+                <p>
+                  “How does this export work?” “Where does this timing constant
+                  come from?” The agent reads the code and answers with
+                  evidence.
+                </p>
+              </li>
+              <li>
+                <p class="cp-step-num">Step 03</p>
+                <h3>Verify and rebuild</h3>
+                <p>
+                  Check the cited offsets and values, then write the replacement
+                  or the report knowing what the original really did.
+                </p>
+              </li>
+            </ol>
+            <div class="cp-install">
+              <p class="cp-install-label">Install in one command</p>
+              <div class="code-block code-inline">
+                <code id="setup-command">npx tensor-agents@latest setup</code>
+                <button
+                  class="copy-button"
+                  type="button"
+                  data-copy="setup-command"
+                  aria-label="Copy setup command"
+                >
+                  Copy
+                </button>
+              </div>
+              <p class="cp-caption">
+                Approve the setup plan, restart your agent, then open
+                <a href="get-started/">the setup guide</a> if you are missing
+                Node.js or an agent.
+              </p>
+              <p class="cp-caption">
+                Prefer to read first?
+                <a href="first-investigation/"
+                  >Walk through a first investigation</a
+                >.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
 

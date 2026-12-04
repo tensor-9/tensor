@@ -712,30 +712,74 @@ function initializeAgentArchive() {
 
 /* Home page shelf ------------------------------------------------------- */
 
-// The home shelf arranges the same cards on a wide circle, so dragging spins
-// the arc the way the reference shelf does. Without this script the cards fall
-// back to a plain grid, so nothing depends on it.
+// The home shelf arranges the agent cards on a wide circle and repeats them
+// around it, so a drag spins the arc in either direction and always settles on
+// a card. Without this script the cards stay a plain grid.
 function initializeAgentArc() {
   const arc = document.querySelector("[data-agents-arc]");
   if (arc === null) return;
   const viewport = arc.querySelector(".agents-arc__viewport");
   const ring = arc.querySelector(".agents-grid");
   if (viewport === null || ring === null) return;
-  const cards = [...ring.querySelectorAll(".agent-card")];
+  const cards = [...ring.children].filter((node) =>
+    node.classList.contains("agent-card"),
+  );
   if (cards.length === 0) return;
 
-  const stepSize = () =>
+  const radian = Math.PI / 180;
+  const step =
     parseFloat(window.getComputedStyle(arc).getPropertyValue("--arc-step")) ||
-    10;
-  let step = stepSize();
-  const degreesPerPixel = 0.16;
-  cards.forEach((card, index) => {
-    card.style.setProperty("--slot", String(index));
-  });
+    8;
+  const degreesPerPixel = 0.12;
+  const gap = 72;
+  const more = arc.querySelector("[data-agents-arc-more]");
+
+  // Card width sets the arc: neighbours sit one card plus a gap apart on the
+  // circle, which keeps the curve as flat as the reference shelf.
+  const layout = () => {
+    const width = Math.min(270, Math.max(180, viewport.clientWidth * 0.315));
+    arc.style.setProperty("--arc-card-w", `${Math.round(width)}px`);
+    // Measure the card at its shelf width, without the slot height the arc
+    // gives it, so a resize cannot read the radius back as card content.
+    const sample = cards[0];
+    sample.style.inlineSize = `${Math.round(width)}px`;
+    sample.style.blockSize = "auto";
+    const contentHeight = sample.offsetHeight;
+    sample.style.removeProperty("inline-size");
+    sample.style.removeProperty("block-size");
+    const radius = (width * 1.06 + gap) / (2 * Math.sin((step / 2) * radian));
+    const sag = radius * (1 - Math.cos(Math.min(48, step * 2) * radian));
+    arc.style.setProperty("--arc-radius", `${Math.round(radius)}px`);
+    viewport.style.setProperty(
+      "--arc-height",
+      `${Math.ceil((contentHeight + sag + 24) * 0.95)}px`,
+    );
+  };
+  layout();
+
+  // Fill the rest of the circle with copies, so the shelf never reaches an end.
+  const slotsPerTurn = Math.round(360 / step);
+  for (let index = cards.length; index < slotsPerTurn; index += 1) {
+    const clone = cards[index % cards.length].cloneNode(true);
+    clone.dataset.arcClone = "true";
+    clone.setAttribute("aria-hidden", "true");
+    clone
+      .querySelectorAll("[id]")
+      .forEach((node) => node.removeAttribute("id"));
+    clone
+      .querySelectorAll("a")
+      .forEach((link) => link.setAttribute("tabindex", "-1"));
+    ring.appendChild(clone);
+  }
+  const slots = [...ring.children];
+  slots.forEach((slot, index) =>
+    slot.style.setProperty("--slot", String(index)),
+  );
+
   arc.classList.add("is-ready");
 
-  // Start with the middle card in front, so the shelf reads as a full arc.
-  let rotation = -Math.round((cards.length - 1) / 2) * step;
+  // The shelf opens on the first card.
+  let rotation = 0;
   let frame = 0;
   let dragging = false;
   let suppressClick = false;
@@ -748,16 +792,13 @@ function initializeAgentArc() {
   let velocity = 0;
   let settle = 0;
 
-  // Cards beyond the sides of the arc face away from the reader: hide them so
-  // they leave the tab order and stop taking clicks.
   const render = () => {
     arc.style.setProperty("--arc-rot", `${rotation.toFixed(2)}deg`);
-    const radian = Math.PI / 180;
-    cards.forEach((card, index) => {
+    slots.forEach((slot, index) => {
       const facing = Math.cos((index * step + rotation) * radian);
-      card.style.zIndex = String(Math.round((facing + 1) * 100));
-      card.style.visibility = facing > 0.08 ? "" : "hidden";
-      card.style.pointerEvents = facing > 0.4 ? "" : "none";
+      slot.style.zIndex = String(Math.round((facing + 1) * 100));
+      slot.style.visibility = facing > 0 ? "" : "hidden";
+      slot.style.pointerEvents = facing >= 0.35 ? "" : "none";
     });
   };
 
@@ -782,11 +823,21 @@ function initializeAgentArc() {
   };
 
   const snap = () => glideTo(Math.round(rotation / step) * step, 520);
-  const stepBy = (count) =>
-    glideTo(Math.round(rotation / step) * step + count * step, 420);
+  const nearestTurn = (delta) => (((delta % 360) + 540) % 360) - 180;
 
-  // The move and release listeners live on the window so a drag keeps working
-  // outside the shelf, while a plain click still reaches the card's own link.
+  // Bring one card of the shelf to the front by the shortest way round.
+  const centre = (index) => {
+    const delta = nearestTurn(-index * step - rotation);
+    if (Math.abs(delta) < 0.5) return;
+    glideTo(rotation + delta, 450);
+  };
+
+  const focusCard = (index) => {
+    if (index < 0 || index >= cards.length) return;
+    const link = cards[index].querySelector(".agent-card__title a");
+    if (link !== null) link.focus();
+  };
+
   viewport.addEventListener("pointerdown", (event) => {
     if (event.button !== 0) return;
     pointerId = event.pointerId;
@@ -837,7 +888,7 @@ function initializeAgentArc() {
       }, 180);
     }
     if (Math.abs(velocity) > 0.12) {
-      glideTo(Math.round((rotation + velocity * 260) / step) * step, 640);
+      glideTo(Math.round((rotation + velocity * 220) / step) * step, 620);
     } else {
       snap();
     }
@@ -872,39 +923,78 @@ function initializeAgentArc() {
       event.preventDefault();
       window.cancelAnimationFrame(frame);
       frame = 0;
-      rotation -= horizontal * 0.12;
+      rotation -= horizontal * 0.08;
       render();
       window.clearTimeout(settle);
-      settle = window.setTimeout(snap, 140);
+      settle = window.setTimeout(snap, 110);
     },
     { passive: false },
   );
 
-  viewport.addEventListener("keydown", (event) => {
-    if (event.key === "ArrowRight") {
+  // Focus follows the shelf: tabbing to a card brings it round to the front.
+  ring.addEventListener("focusin", (event) => {
+    const card =
+      event.target.closest === undefined
+        ? null
+        : event.target.closest(".agent-card");
+    if (card === null || card.dataset.arcClone) return;
+    centre(cards.indexOf(card));
+  });
+
+  ring.addEventListener("keydown", (event) => {
+    const link =
+      event.target.closest === undefined
+        ? null
+        : event.target.closest(".agent-card__title a");
+    if (link === null) return;
+    const card = link.closest(".agent-card");
+    if (card === null || card.dataset.arcClone) return;
+    const index = cards.indexOf(card);
+    if (index < 0) return;
+    if (event.key === "Escape") {
       event.preventDefault();
-      stepBy(1);
-    } else if (event.key === "ArrowLeft") {
+      if (more !== null) more.focus();
+      return;
+    }
+    let next = null;
+    if (event.key === "ArrowRight" || event.key === "ArrowDown")
+      next = index + 1;
+    else if (event.key === "ArrowLeft" || event.key === "ArrowUp")
+      next = index - 1;
+    else if (event.key === "Home") next = 0;
+    else if (event.key === "End") next = cards.length - 1;
+    else return;
+    event.preventDefault();
+    focusCard(next);
+  });
+
+  // Clicking the title of a card that is not in front turns the shelf to it.
+  ring.addEventListener("click", (event) => {
+    const link =
+      event.target.closest === undefined
+        ? null
+        : event.target.closest(".agent-card__title a");
+    if (link === null) return;
+    const card = link.closest(".agent-card");
+    if (card === null || card.dataset.arcClone) return;
+    const index = cards.indexOf(card);
+    if (index < 0) return;
+    if (Math.abs(nearestTurn(index * step + rotation)) > 1) {
       event.preventDefault();
-      stepBy(-1);
+      centre(index);
     }
   });
 
-  const previous = arc.querySelector("[data-agents-arc-prev]");
-  const next = arc.querySelector("[data-agents-arc-next]");
-  if (previous !== null) previous.addEventListener("click", () => stepBy(-1));
-  if (next !== null) next.addEventListener("click", () => stepBy(1));
-
-  // The arc tightens on narrow screens, which changes the step; realign so
-  // the shelf still settles on a card after a resize across that boundary.
+  // The arc is measured in pixels, so a resize needs a new radius and height.
+  let resizeTimer = 0;
   window.addEventListener(
     "resize",
     () => {
-      const next = stepSize();
-      if (next === step) return;
-      step = next;
-      rotation = Math.round(rotation / step) * step;
-      render();
+      window.clearTimeout(resizeTimer);
+      resizeTimer = window.setTimeout(() => {
+        layout();
+        render();
+      }, 150);
     },
     { passive: true },
   );
