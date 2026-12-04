@@ -306,10 +306,6 @@ section[id] {
   white-space: nowrap;
   letter-spacing: -0.04em;
 }
-.brand-caption {
-  color: var(--muted);
-  font-size: 0.9rem;
-}
 .navigation {
   display: flex;
   align-items: center;
@@ -3286,11 +3282,6 @@ html[dir="rtl"] .breadcrumb,
 html[dir="rtl"] .brand-name {
   unicode-bidi: isolate;
 }
-@media (max-width: 1279px) {
-  .brand-caption {
-    display: none;
-  }
-}
 @media (max-width: 1100px) {
   .header-inner {
     grid-template-columns: auto minmax(0, 1fr);
@@ -3474,12 +3465,6 @@ h4 {
   font-weight: 500;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-}
-.brand-caption {
-  font-size: 0.6rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: var(--muted);
 }
 .navigation a {
   font-size: 0.7rem;
@@ -4526,7 +4511,7 @@ html[dir="rtl"] .mo-progress span {
 .agents-arc {
   --arc-radius: 2400px;
   --arc-step: 8deg;
-  --arc-card-w: clamp(180px, 31.5vw, 270px);
+  --arc-card-w: clamp(190px, 34vw, 300px);
   --arc-rot: 0deg;
   position: relative;
   margin-block-start: clamp(2rem, 4vw, 3rem);
@@ -4594,10 +4579,13 @@ html[dir="rtl"] .mo-progress span {
   -webkit-user-drag: none;
   user-select: none;
 }
+.agents-arc.is-ready .agent-card__text {
+  padding-inline-end: 7%;
+}
 .agents-arc.is-ready .agent-card__subtitle {
   display: -webkit-box;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 3;
+  -webkit-line-clamp: 2;
   overflow: hidden;
 }
 .agents-arc__hint {
@@ -4617,11 +4605,6 @@ html[dir="rtl"] .mo-progress span {
 .agents-arc__more a {
   color: var(--ink);
   text-underline-offset: 0.22em;
-}
-@media (max-width: 42rem) {
-  .agents-arc.is-ready .agent-card__subtitle {
-    -webkit-line-clamp: 2;
-  }
 }
 @media (prefers-reduced-motion: reduce) {
   .agents-arc.is-ready .agents-grid,

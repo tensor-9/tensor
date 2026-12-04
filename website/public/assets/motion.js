@@ -731,13 +731,13 @@ function initializeAgentArc() {
     parseFloat(window.getComputedStyle(arc).getPropertyValue("--arc-step")) ||
     8;
   const degreesPerPixel = 0.12;
-  const gap = 72;
+  const gap = 64;
   const more = arc.querySelector("[data-agents-arc-more]");
 
   // Card width sets the arc: neighbours sit one card plus a gap apart on the
   // circle, which keeps the curve as flat as the reference shelf.
   const layout = () => {
-    const width = Math.min(270, Math.max(180, viewport.clientWidth * 0.315));
+    const width = Math.min(300, Math.max(190, viewport.clientWidth * 0.34));
     arc.style.setProperty("--arc-card-w", `${Math.round(width)}px`);
     // Measure the card at its shelf width, without the slot height the arc
     // gives it, so a resize cannot read the radius back as card content.

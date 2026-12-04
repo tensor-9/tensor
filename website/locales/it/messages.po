@@ -15918,29 +15918,6 @@ msgctxt "page:prompts/index.html"
 msgid "Back to top"
 msgstr ""
 
-#: website/public/agents/index.html:892 website/public/blog/index.html:251
-#: website/public/blog/reverse-engineering-models/index.html:890
-#: website/public/blog/touhou-reconstruction/index.html:1087
-#: website/public/examples/dino-lab/index.html:482
-#: website/public/faq/index.html:583
-#: website/public/first-investigation/index.html:544
-#: website/public/get-started/index.html:1861
-#: website/public/guides/browser/index.html:514
-#: website/public/guides/index.html:310
-#: website/public/guides/javascript/index.html:520
-#: website/public/guides/native/index.html:520
-#: website/public/guides/rl-environments/index.html:507
-#: website/public/index.html:1222 website/public/prompts/index.html:1537
-#: website/public/showcase/aegis/index.html:822
-#: website/public/showcase/ctf/index.html:784
-#: website/public/showcase/dx-ball/index.html:799
-#: website/public/showcase/index.html:345
-#: website/public/showcase/notion/index.html:638
-#: website/public/showcase/th04/index.html:809
-msgctxt "shared"
-msgid "Tensor RE Tool · Reverse Engineer Anything"
-msgstr "Tensor RE Tool · Reverse Engineering Qualsiasi cosa"
-
 #: website/public/agents/index.html:82 website/public/agents/index.html:95
 #: website/public/blog/index.html:85 website/public/blog/index.html:98
 #: website/public/blog/reverse-engineering-models/index.html:85
@@ -17151,6 +17128,14 @@ msgstr ""
 msgctxt "page:index.html"
 msgid "Supported agents. Drag, scroll, or use the arrow keys to browse."
 msgstr ""
+
+#~ msgctxt "shared"
+#~ msgid "Tensor RE Tool"
+#~ msgstr ""
+
+#~ msgctxt "shared"
+#~ msgid "Tensor RE Tool · Reverse Engineer Anything"
+#~ msgstr "Tensor RE Tool · Reverse Engineering Qualsiasi cosa"
 
 #~ msgctxt "page:index.html"
 #~ msgid "01 / Impact"
