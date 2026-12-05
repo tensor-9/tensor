@@ -13,13 +13,8 @@
 [![Απαιτήσεις Node.js](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#τι-μπορείς-να-αναλύσεις)
 [![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
 [![Άδεια MIT](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
-[![Discord](https://img.shields.io/discord/1556595354999332884?logo=discord&logoColor=white&label=Discord&color=5865F2)](https://discord.gg/GkcryMnJDM)
-
-<a href="https://trendshift.io/repositories/82054?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-82054" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/82054" alt="tensor-9%2Ftensor | Trendshift" width="250" height="55"/></a>
 
 **[Ιστότοπος](https://tensor-9.github.io/tensor/) · [Οδηγοί](https://tensor-9.github.io/tensor/guides/) · [Μελέτες περίπτωσης](https://tensor-9.github.io/tensor/showcase/)**
-
-<a href="https://discord.com/invite/GkcryMnJDM"><img alt="Έλα στην κοινότητα Tensor στο Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
 
 [Γρήγορη εκκίνηση](#γρήγορη-εκκίνηση) · [Πώς λειτουργεί το Tensor](#πώς-λειτουργεί-το-tensor) · [Τι μπορείς να αναλύσεις](#τι-μπορείς-να-αναλύσεις) · [Μελέτες περίπτωσης](#μελέτες-περίπτωσης) · [Δημιουργία περιβαλλόντων RL](#build-rl-environments) · [Συχνές ερωτήσεις](#συχνές-ερωτήσεις) · [Τεκμηρίωση](#τεκμηρίωση)
 
@@ -39,20 +34,6 @@
 <br />
 
 <img src="../assets/tensor-hopper-analysis.png" alt="Το Tensor ξεκινά τη γέφυρα ανάλυσής του μέσα στο Hopper κατά την εξέταση ενός δυαδικού αρχείου με κώδικα μηχανής" width="1200" />
-
-<br /><br />
-
-<table aria-label="Κοινότητα Tensor">
-<tr>
-<td align="center" width="360">
-  <a href="https://discord.gg/GkcryMnJDM">
-    <img src="../assets/discord.svg" height="42" alt="Discord" /><br />
-    <strong>Έλα στην κοινότητα αντίστροφης μηχανικής</strong>
-  </a><br />
-  <sub>Discord · Ερωτήσεις και απαντήσεις · Παρουσίαση έργων</sub>
-</td>
-</tr>
-</table>
 
 <br />
 

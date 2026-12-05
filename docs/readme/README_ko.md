@@ -14,13 +14,8 @@
 [![Node.js requirements](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#current-status)
 [![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
 [![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
-[![Discord](https://img.shields.io/discord/1556595354999332884?logo=discord&logoColor=white&label=Discord&color=5865F2)](https://discord.gg/GkcryMnJDM)
-
-<a href="https://trendshift.io/repositories/82054?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-82054" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/82054" alt="tensor-9%2Ftensor | Trendshift" width="250" height="55"/></a>
 
 **[웹사이트](https://tensor-9.github.io/tensor/ko/) · [가이드](https://tensor-9.github.io/tensor/ko/guides/) · [사례](https://tensor-9.github.io/tensor/ko/showcase/)**
-
-<a href="https://discord.com/invite/GkcryMnJDM"><img alt="Discord에서 Tensor 커뮤니티에 참여하세요" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
 
 [빠른 시작](#빠른-시작) · [Tensor의 작동 방식](#tensor의-작동-방식) · [분석할 수 있는 대상](#분석할-수-있는-대상) · [사례](#사례) · [RL 환경 만들기](#build-rl-environments) · [자주 묻는 질문](#자주-묻는-질문) · [문서](#문서)
 
@@ -37,20 +32,6 @@
 <br />
 
 <img src="../assets/tensor-hopper-analysis.png" alt="Tensor가 Hopper 안에서 분석 브리지를 실행해 네이티브 바이너리를 검사하는 모습" width="1200" />
-
-<br /><br />
-
-<table aria-label="Tensor 커뮤니티">
-<tr>
-<td align="center" width="360">
-  <a href="https://discord.gg/GkcryMnJDM">
-    <img src="../assets/discord.svg" height="42" alt="Discord" /><br />
-    <strong>리버스 엔지니어링 커뮤니티에 참여하세요</strong>
-  </a><br />
-  <sub>Discord · 질문과 답변 · 결과 공유</sub>
-</td>
-</tr>
-</table>
 
 <br />
 

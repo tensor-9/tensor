@@ -103,7 +103,6 @@ export default defineConfig({
     search: { provider: "local" },
     socialLinks: [
       { icon: "github", link: "https://github.com/tensor-9/tensor" },
-      { icon: "discord", link: "https://discord.gg/GkcryMnJDM" },
     ],
     editLink: {
       pattern: "https://github.com/tensor-9/tensor/edit/main/docs/:path",

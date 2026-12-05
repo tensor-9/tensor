@@ -14,13 +14,8 @@
 [![Node.js requirements](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#current-status)
 [![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
 [![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
-[![Discord](https://img.shields.io/discord/1556595354999332884?logo=discord&logoColor=white&label=Discord&color=5865F2)](https://discord.gg/GkcryMnJDM)
-
-<a href="https://trendshift.io/repositories/82054?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-82054" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/82054" alt="tensor-9%2Ftensor | Trendshift" width="250" height="55"/></a>
 
 **[Trang web](https://tensor-9.github.io/tensor/vi/) · [Hướng dẫn](https://tensor-9.github.io/tensor/vi/guides/) · [Các nghiên cứu điển hình](https://tensor-9.github.io/tensor/vi/showcase/)**
-
-<a href="https://discord.com/invite/GkcryMnJDM"><img alt="Tham gia cộng đồng Tensor trên Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
 
 [Bắt đầu nhanh](#bắt-đầu-nhanh) · [Cách Tensor hoạt động](#cách-tensor-hoạt-động) · [Những gì bạn có thể phân tích](#những-gì-bạn-có-thể-phân-tích) · [Các nghiên cứu điển hình](#các-nghiên-cứu-điển-hình) · [Xây dựng môi trường RL](#build-rl-environments) · [Câu hỏi thường gặp](#câu-hỏi-thường-gặp) · [Tài liệu](#tài-liệu)
 
@@ -37,20 +32,6 @@
 <br />
 
 <img src="../assets/tensor-hopper-analysis.png" alt="Tensor khởi chạy cầu nối phân tích bên trong Hopper khi kiểm tra tệp nhị phân mã máy" width="1200" />
-
-<br /><br />
-
-<table aria-label="Cộng đồng Tensor">
-<tr>
-<td align="center" width="360">
-  <a href="https://discord.gg/GkcryMnJDM">
-    <img src="../assets/discord.svg" height="42" alt="Discord" /><br />
-    <strong>Tham gia cộng đồng kỹ thuật dịch ngược</strong>
-  </a><br />
-  <sub>Discord · Hỏi đáp · Chia sẻ kết quả</sub>
-</td>
-</tr>
-</table>
 
 <br />
 

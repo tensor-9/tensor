@@ -771,7 +771,6 @@ Read the [6.1 to 6.2 migration guide](docs/migrations/migration-6.2.md) before u
 * **website:** add an Android showcase and clearer project prompts ([6cc817e](https://github.com/tensor-9/tensor/commit/6cc817e8bd377b064b3568ef1eacb27eaefcb4c1))
 * **website:** add beginner examples and synchronized publishing ([0fec65d](https://github.com/tensor-9/tensor/commit/0fec65d06b2f5431e704c472e53015d4b3cc967c))
 * **website:** add beginner examples and synchronized publishing ([#1203](https://github.com/tensor-9/tensor/issues/1203)) ([0fec65d](https://github.com/tensor-9/tensor/commit/0fec65d06b2f5431e704c472e53015d4b3cc967c))
-* **website:** add Discord link beside GitHub badge ([cc39fc5](https://github.com/tensor-9/tensor/commit/cc39fc53b829a349ae199823472990a53014c507))
 * **website:** add homepage navigation and faster reading paths ([863674b](https://github.com/tensor-9/tensor/commit/863674b2e92dd7c699768db82d521ccc88b7ebe4))
 * **website:** add homepage navigation and faster reading paths ([c94f06d](https://github.com/tensor-9/tensor/commit/c94f06d98f895eb8b6c5ffa5e999ef1d4bb5eea2))
 * **website:** add homepage navigation and faster reading paths ([#1213](https://github.com/tensor-9/tensor/issues/1213)) ([863674b](https://github.com/tensor-9/tensor/commit/863674b2e92dd7c699768db82d521ccc88b7ebe4))
@@ -1684,8 +1683,6 @@ Read the [6.1 to 6.2 migration guide](docs/migrations/migration-6.2.md) before u
 
 ### Documentation
 
-* add the official Trendshift badge to README headers ([b6c21b1](https://github.com/tensor-9/tensor/commit/b6c21b1db5d4ff4be0968aa26693916537622a06))
-* add the official Trendshift badge to README headers ([7d4ed59](https://github.com/tensor-9/tensor/commit/7d4ed59816388409885310f40c12dfdcdd2d9246))
 * align MCP discovery and skill guidance with the stable catalog ([#664](https://github.com/tensor-9/tensor/issues/664)) ([39db9fe](https://github.com/tensor-9/tensor/commit/39db9fe4245cc8142f57f4feeadaff64cb894e31))
 * **browser:** add an interaction example that captures the visible result ([#750](https://github.com/tensor-9/tensor/issues/750)) ([91daaa6](https://github.com/tensor-9/tensor/commit/91daaa68aea3bbee02b837ac64d3ad13127d601e))
 * clarify onboarding and align provider guidance ([#745](https://github.com/tensor-9/tensor/issues/745)) ([5af1699](https://github.com/tensor-9/tensor/commit/5af169910391f6b95492865247fabf3c4735a9d6))
@@ -1694,7 +1691,6 @@ Read the [6.1 to 6.2 migration guide](docs/migrations/migration-6.2.md) before u
 * **ghidra:** explain first-query deadlines and recovery ([#736](https://github.com/tensor-9/tensor/issues/736)) ([e2c23f3](https://github.com/tensor-9/tensor/commit/e2c23f3640f83c13587603c763dbd7b5ef1bbbb0))
 * **hopper:** document HopperTargetLease realpath fallback ([#711](https://github.com/tensor-9/tensor/issues/711)) ([d3f498c](https://github.com/tensor-9/tensor/commit/d3f498ceec65e4f61f39036ab943ace7ef1b9de5))
 * **installation:** pin manual MCP registration to the release version ([#658](https://github.com/tensor-9/tensor/issues/658)) ([8dd1d84](https://github.com/tensor-9/tensor/commit/8dd1d8447146b9962ec7ab2f245b0fe47d3ddf44))
-* update Trendshift repository badge ([3f6d6dc](https://github.com/tensor-9/tensor/commit/3f6d6dc756d99ca6e7cdc1737522842fcbaee839))
 
 
 ### Tests
@@ -1822,13 +1818,9 @@ Read the [6.1 to 6.2 migration guide](docs/migrations/migration-6.2.md) before u
 ### Documentation
 
 * add boundary contract guidance ([42e6a8a](https://github.com/tensor-9/tensor/commit/42e6a8a6f6da4c3aebb10235a27d471dc2590954))
-* add Discord community links to README ([79bf26f](https://github.com/tensor-9/tensor/commit/79bf26f33f980c20367986080a16d4a9f7952048))
 * align roadmap with direct tool use ([eba709e](https://github.com/tensor-9/tensor/commit/eba709e5c096796b0afe3ce9203659df9eaf0a7d))
 * align translated READMEs and clarify support guides ([5b383b2](https://github.com/tensor-9/tensor/commit/5b383b2ddd4195cb15e412b81853955b38419721))
 * clarify README wording and analysis tool support ([97822f2](https://github.com/tensor-9/tensor/commit/97822f233be49a8b582b4c2aa982af3854ca0bb2))
-* move README image above Discord community ([ad86d39](https://github.com/tensor-9/tensor/commit/ad86d39d2cb4f2d1ce0da08a17d5f7948c0797ec))
-* place community invitation below README navigation ([69a45e0](https://github.com/tensor-9/tensor/commit/69a45e0bbc03d87624de866a821b976e4aaca069))
-* place Discord community below setup command ([778e464](https://github.com/tensor-9/tensor/commit/778e464c206ba75a2f94edaad3c05e8bf63bed10))
 * place setup command above README image ([c6d3bdf](https://github.com/tensor-9/tensor/commit/c6d3bdf597d9cd75a6f7396236e1a47f5ee4288d))
 
 

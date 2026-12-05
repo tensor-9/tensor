@@ -14,13 +14,8 @@
 [![Node.js requirements](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#current-status)
 [![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
 [![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
-[![Discord](https://img.shields.io/discord/1556595354999332884?logo=discord&logoColor=white&label=Discord&color=5865F2)](https://discord.gg/GkcryMnJDM)
-
-<a href="https://trendshift.io/repositories/82054?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-82054" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/82054" alt="tensor-9%2Ftensor | Trendshift" width="250" height="55"/></a>
 
 **[网站](https://tensor-9.github.io/tensor/zh-CN/) · [指南](https://tensor-9.github.io/tensor/zh-CN/guides/) · [案例](https://tensor-9.github.io/tensor/zh-CN/showcase/)**
-
-<a href="https://discord.com/invite/GkcryMnJDM"><img alt="加入 Tensor 的 Discord 社区" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
 
 [快速开始](#快速开始) · [Tensor 的工作原理](#tensor-的工作原理) · [可以分析什么](#可以分析什么) · [案例](#案例) · [构建 RL 环境](#build-rl-environments) · [常见问题](#常见问题) · [GNU objdump 和 Rizin 工具](../reverse-engineering-tools.md) · [文档](#文档)
 
@@ -37,20 +32,6 @@
 <br />
 
 <img src="../assets/tensor-hopper-analysis.png" alt="Tensor 在 Hopper 中启动分析桥，检查原生二进制文件" width="1200" />
-
-<br /><br />
-
-<table aria-label="Tensor 社区">
-<tr>
-<td align="center" width="360">
-  <a href="https://discord.gg/GkcryMnJDM">
-    <img src="../assets/discord.svg" height="42" alt="Discord" /><br />
-    <strong>加入逆向工程社区</strong>
-  </a><br />
-  <sub>Discord · 问答 · 成果分享</sub>
-</td>
-</tr>
-</table>
 
 <br />
 

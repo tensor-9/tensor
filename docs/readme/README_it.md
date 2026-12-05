@@ -14,13 +14,8 @@
 [![Node.js requirements](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#cosa-puoi-analizzare)
 [![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
 [![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
-[![Discord](https://img.shields.io/discord/1556595354999332884?logo=discord&logoColor=white&label=Discord&color=5865F2)](https://discord.gg/GkcryMnJDM)
-
-<a href="https://trendshift.io/repositories/82054?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-82054" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/82054" alt="tensor-9%2Ftensor | Trendshift" width="250" height="55"/></a>
 
 **[Sito web](https://tensor-9.github.io/tensor/it/) · [Guide](https://tensor-9.github.io/tensor/it/guides/) · [Showcase](https://tensor-9.github.io/tensor/it/showcase/)**
-
-<a href="https://discord.com/invite/GkcryMnJDM"><img alt="Unisciti alla community Tensor su Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
 
 [Avvio rapido](#avvio-rapido) · [Come funziona Tensor](#come-funziona-tensor) · [Cosa puoi analizzare](#cosa-puoi-analizzare) · [Showcase](#showcase) · [Creare ambienti RL](#build-rl-environments) · [FAQ](#faq) · [Documentazione](#documentazione)
 
@@ -37,20 +32,6 @@
 <br />
 
 <img src="../assets/tensor-hopper-analysis.png" alt="Tensor che avvia il suo bridge di analisi dentro Hopper mentre ispeziona un binario nativo" width="1200" />
-
-<br /><br />
-
-<table aria-label="Community Tensor">
-<tr>
-<td align="center" width="360">
-  <a href="https://discord.gg/GkcryMnJDM">
-    <img src="../assets/discord.svg" height="42" alt="Discord" /><br />
-    <strong>Unisciti alla community di ingegneria inversa</strong>
-  </a><br />
-  <sub>Discord · Domande e risposte · Show and Tell</sub>
-</td>
-</tr>
-</table>
 
 <br />
 

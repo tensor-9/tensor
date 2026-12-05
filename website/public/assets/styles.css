@@ -387,7 +387,6 @@ section[id] {
   display: block;
 }
 .nav-github,
-.nav-discord,
 .nav-x {
   display: inline-flex;
   align-items: center;
@@ -405,13 +404,11 @@ section[id] {
     color 0.15s ease;
 }
 .nav-github:hover,
-.nav-discord:hover,
 .nav-x:hover {
   background: var(--soft);
   color: var(--ink);
 }
 .nav-github svg,
-.nav-discord svg,
 .nav-x svg {
   display: block;
   flex-shrink: 0;

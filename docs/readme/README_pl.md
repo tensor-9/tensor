@@ -14,13 +14,8 @@
 [![Node.js requirements](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#current-status)
 [![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
 [![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
-[![Discord](https://img.shields.io/discord/1556595354999332884?logo=discord&logoColor=white&label=Discord&color=5865F2)](https://discord.gg/GkcryMnJDM)
-
-<a href="https://trendshift.io/repositories/82054?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-82054" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/82054" alt="tensor-9%2Ftensor | Trendshift" width="250" height="55"/></a>
 
 **[Strona internetowa](https://tensor-9.github.io/tensor/pl/) · [Przewodniki](https://tensor-9.github.io/tensor/pl/guides/) · [Przykłady zastosowań](https://tensor-9.github.io/tensor/pl/showcase/)**
-
-<a href="https://discord.com/invite/GkcryMnJDM"><img alt="Dołącz do społeczności Tensor na Discordzie" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
 
 [Szybki start](#szybki-start) · [Jak działa Tensor](#jak-działa-tensor) · [Co możesz analizować](#co-możesz-analizować) · [Przykłady zastosowań](#przykłady-zastosowań) · [Tworzenie środowisk RL](#build-rl-environments) · [FAQ](#faq) · [Dokumentacja](#dokumentacja)
 
@@ -37,20 +32,6 @@
 <br />
 
 <img src="../assets/tensor-hopper-analysis.png" alt="Tensor uruchamia most analityczny w Hopperze podczas analizy natywnego pliku binarnego" width="1200" />
-
-<br /><br />
-
-<table aria-label="Społeczność Tensor">
-<tr>
-<td align="center" width="360">
-  <a href="https://discord.gg/GkcryMnJDM">
-    <img src="../assets/discord.svg" height="42" alt="Discord" /><br />
-    <strong>Dołącz do społeczności inżynierii wstecznej</strong>
-  </a><br />
-  <sub>Discord · Pytania i odpowiedzi · Pokaż swój projekt</sub>
-</td>
-</tr>
-</table>
 
 <br />
 

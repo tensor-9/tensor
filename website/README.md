@@ -352,9 +352,9 @@ cases. The full Calculator manual/agent comparison is visible by default.
 Each example's supporting investigation flow and verification details are folded. Plain
 paragraphs introduce the cases without repeating goal and purpose panels.
 Three case-study previews lead to further investigations. The closing sections
-offer a guided first task and target-specific guides. FAQ, Discord and issue
-links each have their own line explaining their purpose.
-Every content page's header and footer link GitHub, Discord and X. The main
+offer a guided first task and target-specific guides. FAQ and issue links
+each have their own line explaining their purpose.
+Every content page's header and footer link GitHub and X. The main
 navigation contains Get started, Showcases, Blog and Guides. FAQ and Contributors
 are in the footer. Utility controls use quiet borders with visible hover and
 keyboard focus states.

@@ -51,7 +51,10 @@ const README_LINK_DRIFT_MUTATIONS = [
     'src="../assets/tensor-hopper-analysis.png"',
     'src="../assets/missing-hopper.png"',
   ],
-  ['href="https://discord.gg/GkcryMnJDM"', 'href="https://discord.gg/missing"'],
+  [
+    "(docs/reference/mcp-contracts.md#generated-catalog)",
+    "(docs/reference/mcp-contracts.md#missing-catalog)",
+  ],
 ] as const;
 
 const seedReadmeFactFixture = async (directory: string) => {
