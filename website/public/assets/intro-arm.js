@@ -15,7 +15,9 @@
 
   var root = document.documentElement;
   root.classList.add("mo-intro");
-  window.setTimeout(function () {
-    root.classList.remove("mo-intro");
+  // Only covers a motion layer that never starts; the intro clears this once
+  // its first frame is on screen.
+  window.moIntroFailsafe = window.setTimeout(function () {
+    root.classList.remove("mo-intro", "mo-boot-off");
   }, 3000);
 })();

@@ -1,5 +1,5 @@
 // Motion layer: a difference-blend cursor, word reveals for headlines, the
-// dithered hero field, a one-time entrance wipe, labels that decode on hover,
+// dithered hero field, a dot-grid opening, labels that decode on hover,
 // a scroll-reactive ticker and a reading-progress hairline. Everything is decoration:
 // nothing here is required to read a page, every effect is skipped for
 // reduced-motion preferences, and touch devices keep their own cursor.
@@ -363,6 +363,11 @@ function initializeDitherHero() {
 
 /* Entrance -------------------------------------------------------------- */
 
+// The opening is drawn from the page's own grid: a dot field resolves the
+// wordmark, then breaks apart cell by cell while the header, headline and
+// ticker rise in behind it. The page is composed underneath the whole time and
+// only opacity and transforms animate, so nothing is a loading screen and
+// nothing shifts.
 function initializeEntrance() {
   // Only the landing page opens on the intro, and only when intro-arm.js armed
   // it before the first paint: inner pages arrive straight away.
@@ -380,18 +385,167 @@ function initializeEntrance() {
   panel.className = "mo-intro";
   panel.setAttribute("aria-hidden", "true");
   panel.innerHTML =
-    '<div class="mo-intro-pane mo-intro-pane-top"></div>' +
-    '<div class="mo-intro-pane mo-intro-pane-bottom"></div>' +
-    '<div class="mo-intro-mark">' +
-    '<span class="mo-intro-word">Tensor</span>' +
-    '<span class="mo-intro-rule"></span>' +
-    "</div>";
+    '<canvas class="mo-intro-grid"></canvas>' +
+    '<div class="mo-intro-frame"></div>';
   document.body.append(panel);
 
-  const mark = panel.querySelector(".mo-intro-mark");
-  const rule = panel.querySelector(".mo-intro-rule");
-  const top = panel.querySelector(".mo-intro-pane-top");
-  const bottom = panel.querySelector(".mo-intro-pane-bottom");
+  const canvas = panel.querySelector(".mo-intro-grid");
+  const frame = panel.querySelector(".mo-intro-frame");
+  const context = canvas.getContext("2d");
+  if (context === null) {
+    panel.remove();
+    release();
+    return;
+  }
+
+  const root = window.getComputedStyle(document.documentElement);
+  const page = root.getPropertyValue("--page").trim() || "#ffffff";
+  const ink = root.getPropertyValue("--ink").trim() || "#08090a";
+  const line = root.getPropertyValue("--line").trim() || "#e6e7eb";
+
+  // The name supplies a silhouette only. Each cell that touches a glyph is
+  // drawn as one dot, so the mark is rebuilt out of the grid that later opens.
+  // It is set in the page's own typeface rather than the logotype: the
+  // wordmark's heavy slab merges into a block at this dot size.
+  const mark = document.createElement("canvas");
+  mark.width = 1200;
+  mark.height = 400;
+  const markContext = mark.getContext("2d", { willReadFrequently: true });
+  let pixels = null;
+
+  if (markContext !== null) {
+    const family =
+      window.getComputedStyle(document.body).fontFamily || "sans-serif";
+    const size = mark.height * 0.68;
+    markContext.font = `600 ${size}px ${family}`;
+    const measured = markContext.measureText("Tensor").width;
+    if (measured > mark.width * 0.94) {
+      markContext.font = `600 ${(size * mark.width * 0.94) / measured}px ${family}`;
+    }
+    markContext.textAlign = "center";
+    markContext.textBaseline = "middle";
+    markContext.fillStyle = "#000000";
+    markContext.fillText("Tensor", mark.width / 2, mark.height / 2);
+    pixels = markContext.getImageData(0, 0, mark.width, mark.height).data;
+  }
+
+  const state = { appear: 0, dissolve: 0, field: 1 };
+  let width = window.innerWidth;
+  let height = window.innerHeight;
+  let cell = 28;
+  let cells = [];
+  let logo = { x: 0, y: 0, w: 0, h: 0 };
+
+  const touchesMark = (x, y) => {
+    if (pixels === null || logo.w <= 0) return false;
+    if (x + cell < logo.x || x > logo.x + logo.w) return false;
+    if (y + cell < logo.y || y > logo.y + logo.h) return false;
+    const scaleX = mark.width / logo.w;
+    const scaleY = mark.height / logo.h;
+    const left = Math.max(0, Math.floor((x - logo.x) * scaleX));
+    const right = Math.min(
+      mark.width,
+      Math.ceil((x + cell - logo.x) * scaleX),
+    );
+    const top = Math.max(0, Math.floor((y - logo.y) * scaleY));
+    const bottom = Math.min(
+      mark.height,
+      Math.ceil((y + cell - logo.y) * scaleY),
+    );
+    let hits = 0;
+    let samples = 0;
+    for (let py = top; py < bottom; py += 3) {
+      for (let px = left; px < right; px += 3) {
+        samples += 1;
+        if (pixels[(py * mark.width + px) * 4 + 3] > 48) hits += 1;
+      }
+    }
+    return samples > 0 && hits / samples > 0.08;
+  };
+
+  const layout = () => {
+    width = window.innerWidth;
+    height = window.innerHeight;
+    const ratio = Math.min(2, window.devicePixelRatio || 1);
+    cell = Math.max(8, Math.min(width / 72, height / 44, 26));
+    const columns = Math.ceil(width / cell);
+    const rows = Math.ceil(height / cell);
+    canvas.width = Math.round(width * ratio);
+    canvas.height = Math.round(height * ratio);
+    context.setTransform(ratio, 0, 0, ratio, 0, 0);
+
+    const logoWidth = Math.min(width * (width < 640 ? 0.84 : 0.68), 1200);
+    const logoHeight = logoWidth * (mark.height / mark.width);
+    logo = {
+      x: (width - logoWidth) / 2,
+      y: (height - logoHeight) / 2,
+      w: logoWidth,
+      h: logoHeight,
+    };
+
+    cells = [];
+    for (let row = 0; row < rows; row += 1) {
+      for (let column = 0; column < columns; column += 1) {
+        const x = column * cell;
+        const y = row * cell;
+        const across = x / width;
+        const down = y / height;
+        const marked = touchesMark(x, y);
+        cells.push({
+          x,
+          y,
+          marked,
+          // Dots arrive from the centre out; the mark fills left to right, so
+          // the eye reads the name before the field opens.
+          appear: marked
+            ? 0.16 + across * 0.44
+            : Math.hypot(across - 0.5, down - 0.5) * 0.3,
+          // The field opens top-left to bottom-right, with the mark leaving last.
+          dissolve: across * 0.5 + down * 0.28 + (marked ? 0.16 : 0),
+        });
+      }
+    }
+  };
+
+  const draw = () => {
+    context.clearRect(0, 0, width, height);
+    if (state.field > 0.001) {
+      context.globalAlpha = state.field;
+      context.fillStyle = page;
+      context.fillRect(0, 0, width, height);
+    }
+    const dot = Math.max(1.5, cell * 0.11);
+    for (const slot of cells) {
+      const arrival = Math.min(
+        1,
+        Math.max(0, (state.appear - slot.appear) / 0.22),
+      );
+      if (arrival === 0) continue;
+      const departure = Math.min(
+        1,
+        Math.max(0, (state.dissolve - slot.dissolve) / 0.3),
+      );
+      const scale = arrival * (1 - departure * departure);
+      if (scale < 0.01) continue;
+      const size = (slot.marked ? cell * 0.82 : dot) * scale;
+      context.globalAlpha = slot.marked ? arrival : arrival * 0.9;
+      context.fillStyle = slot.marked ? ink : line;
+      context.fillRect(
+        slot.x + (cell - size) / 2,
+        slot.y + (cell - size) / 2,
+        size,
+        size,
+      );
+    }
+    context.globalAlpha = 1;
+  };
+
+  const resize = () => {
+    layout();
+    draw();
+  };
+  window.addEventListener("resize", resize, { passive: true });
+
   const hero = document.querySelector(".cp-hero");
   const lines = hero.querySelectorAll(".cp-line-in");
   const eyebrow = hero.querySelector(".cp-eyebrow");
@@ -401,12 +555,22 @@ function initializeEntrance() {
   const actions = [...hero.querySelectorAll(".cp-actions > *")];
   const entrance = [...headerItems, eyebrow, lede, ...actions, ticker];
 
-  // The curtain draws its mark, then opens in two halves while the page's
-  // own layers rise behind it, so the reveal never reads as a loading screen.
+  layout();
+  draw();
+  // The canvas now covers the page, so the pre-paint splash can go, and the
+  // arm script's failsafe must not cut the animation short on a slow load.
+  document.documentElement.classList.add("mo-boot-off");
+  window.clearTimeout(window.moIntroFailsafe);
+
+  // The field holds while the mark resolves, then fades as its cells scatter.
+  // The header drops and the masked headline rises under the opening grid, so
+  // the two halves read as one reveal rather than a screen then a page.
   gsap
     .timeline({
       defaults: { ease: "power3.out" },
       onComplete: () => {
+        window.removeEventListener("resize", resize);
+        document.documentElement.classList.remove("mo-boot-off");
         gsap.set([...entrance, ...lines], {
           clearProps: "opacity,transform",
         });
@@ -414,27 +578,34 @@ function initializeEntrance() {
         release();
       },
     })
-    .fromTo(mark, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.5 }, 0)
-    .fromTo(
-      rule,
-      { scaleX: 0 },
-      { scaleX: 1, duration: 0.7, ease: "power3.inOut" },
+    .to(
+      state,
+      { appear: 1, duration: 0.7, ease: "power3.inOut", onUpdate: draw },
       0.05,
     )
-    .to(mark, { opacity: 0, y: -10, duration: 0.4, ease: "power2.in" }, 0.62)
-    .to(top, { yPercent: -100, duration: 0.9, ease: "power4.inOut" }, 0.82)
-    .to(bottom, { yPercent: 100, duration: 0.9, ease: "power4.inOut" }, 0.82)
+    .fromTo(frame, { opacity: 0 }, { opacity: 1, duration: 0.5 }, 0.2)
+    .to(
+      state,
+      { field: 0, duration: 0.75, ease: "power2.inOut", onUpdate: draw },
+      1,
+    )
+    .to(
+      state,
+      { dissolve: 1.3, duration: 1.1, ease: "none", onUpdate: draw },
+      1,
+    )
+    .to(frame, { opacity: 0, duration: 0.5, ease: "power2.in" }, 1.05)
     .fromTo(
       headerItems,
-      { opacity: 0, y: 12 },
-      { opacity: 1, y: 0, duration: 0.7, stagger: 0.06 },
-      0.92,
+      { opacity: 0, y: -14 },
+      { opacity: 1, y: 0, duration: 0.75, stagger: 0.06 },
+      1,
     )
     .fromTo(
       eyebrow,
       { opacity: 0, y: 10 },
       { opacity: 1, y: 0, duration: 0.6 },
-      1,
+      1.08,
     )
     .fromTo(
       lines,
@@ -452,13 +623,13 @@ function initializeEntrance() {
       [lede, ...actions],
       { opacity: 0, y: 16 },
       { opacity: 1, y: 0, duration: 0.7, stagger: 0.08 },
-      1.35,
+      1.3,
     )
     .fromTo(
       ticker,
       { opacity: 0, y: 10 },
       { opacity: 1, y: 0, duration: 0.7 },
-      1.5,
+      1.45,
     );
 }
 

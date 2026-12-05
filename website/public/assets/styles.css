@@ -4088,6 +4088,19 @@ html.mo-intro .cp-hero .cp-ticker,
 html.mo-intro .cp-line-in {
   opacity: 0;
 }
+/* Holds the page until the opening canvas mounts, so no half-built page ever
+   flashes before the first frame. */
+html.mo-intro body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9997;
+  background: var(--page);
+  pointer-events: none;
+}
+html.mo-intro.mo-boot-off body::before {
+  display: none;
+}
 .mo-intro {
   position: fixed;
   inset: 0;
@@ -4095,42 +4108,18 @@ html.mo-intro .cp-line-in {
   overflow: hidden;
   pointer-events: none;
 }
-.mo-intro-pane {
-  position: absolute;
-  inset-inline: 0;
-  block-size: 50.2%;
-  background: var(--page);
-}
-.mo-intro-pane-top {
-  inset-block-start: 0;
-  border-block-end: 1px solid var(--line);
-}
-.mo-intro-pane-bottom {
-  inset-block-end: 0;
-  border-block-start: 1px solid var(--line);
-}
-.mo-intro-mark {
+.mo-intro-grid {
   position: absolute;
   inset: 0;
-  display: grid;
-  align-content: center;
-  justify-items: center;
-  gap: 0.85rem;
-}
-.mo-intro-word {
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.44em;
-  text-transform: uppercase;
-  text-indent: 0.44em;
-  color: var(--ink);
-}
-.mo-intro-rule {
   display: block;
-  inline-size: 8.5rem;
-  block-size: 1px;
-  background: var(--line);
-  transform-origin: left center;
+  inline-size: 100%;
+  block-size: 100%;
+}
+.mo-intro-frame {
+  position: absolute;
+  inset: 12px;
+  border: 1px solid var(--line-strong);
+  opacity: 0;
 }
 
 /* Magnetic pull on primary buttons. */
