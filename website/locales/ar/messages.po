@@ -15654,16 +15654,6 @@ msgid ""
 "{ph0}Tensor RE Tool{ph1}{ph2}/{ph3}{ph4}Reverse engineering, on demand{ph5}"
 msgstr ""
 
-#. {ph0}: <br />
-#. {ph1}: <br />
-#. {ph2}: <span class="cp-h1-outline">
-#. {ph3}: </span>
-#: website/public/index.html:219
-#, python-brace-format
-msgctxt "page:index.html"
-msgid "Take the software{ph0}apart.{ph1} {ph2}Keep the knowledge.{ph3}"
-msgstr ""
-
 #: website/public/index.html:224
 msgctxt "page:index.html"
 msgid ""
@@ -16716,6 +16706,20 @@ msgstr ""
 msgctxt "page:index.html"
 msgid "Supported agents. Drag, scroll, or use the arrow keys to browse."
 msgstr ""
+
+#. {ph0}: <br />
+#. {ph1}: <span class="cp-h1-outline">
+#. {ph2}: </span>
+#: website/public/index.html:219
+#, python-brace-format
+msgctxt "page:index.html"
+msgid "Make the unknown{ph0} {ph1}knowable.{ph2}"
+msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "Take the software{ph0}apart.{ph1} {ph2}Keep the knowledge.{ph3}"
+#~ msgstr ""
 
 #~ msgctxt "shared"
 #~ msgid "Tensor RE Tool"
