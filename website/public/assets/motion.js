@@ -363,274 +363,383 @@ function initializeDitherHero() {
 
 /* Entrance -------------------------------------------------------------- */
 
-// The opening is drawn from the page's own grid: a dot field resolves the
-// wordmark, then breaks apart cell by cell while the header, headline and
-// ticker rise in behind it. The page is composed underneath the whole time and
-// only opacity and transforms animate, so nothing is a loading screen and
-// nothing shifts.
+// The reference site's home entrance, ported: a white field carrying a black
+// wordmark, a black field behind it, and each peeling away in diagonal cells
+// over the page. The header drops from above while the content rises from the
+// lower left, so the reveal reads as the page arriving rather than a loading
+// screen. Only opacity and transforms animate, so nothing shifts.
 function initializeEntrance() {
   // Only the landing page opens on the intro, and only when intro-arm.js armed
   // it before the first paint: inner pages arrive straight away.
   if (document.querySelector(".cp-hero") === null) return;
   if (!document.documentElement.classList.contains("mo-intro")) return;
 
-  const release = () => document.documentElement.classList.remove("mo-intro");
+  const root = document.documentElement;
   const gsap = window.gsap;
+  const release = () => root.classList.remove("mo-intro", "mo-boot-off");
   if (gsap === undefined || reduceMotion.matches) {
     release();
     return;
   }
 
+  const hero = document.querySelector(".cp-hero");
+  const header = document.querySelector(".site-header");
+  const main = document.querySelector("main");
+  const lines = [...hero.querySelectorAll(".cp-line-in")];
+  const narrow = window.innerWidth <= 768;
+
+  const config = {
+    cols: 50,
+    rows: 30,
+    initial: 1.05,
+    duration: 1,
+    stagger: 1.2,
+    ease: gsap.parseEase("power4.out"),
+    logoWidthVw: narrow ? 40 : 20,
+    logoAspect: 232 / 600,
+    pad: 12,
+  };
+
   const panel = document.createElement("div");
-  panel.className = "mo-intro";
+  panel.className = "mo-entrance";
   panel.setAttribute("aria-hidden", "true");
-  panel.innerHTML =
-    '<canvas class="mo-intro-grid"></canvas>' +
-    '<div class="mo-intro-frame"></div>';
+  const frame = document.createElement("div");
+  frame.className = "mo-entrance-frame";
+  panel.append(frame);
   document.body.append(panel);
 
-  const canvas = panel.querySelector(".mo-intro-grid");
-  const frame = panel.querySelector(".mo-intro-frame");
-  const context = canvas.getContext("2d");
-  if (context === null) {
-    panel.remove();
-    release();
-    return;
-  }
+  // One cell layer. The white layer carries the mark; the black layer beneath
+  // is the second tone the white one uncovers.
+  const createGrid = (variant) => {
+    const count = config.cols * config.rows;
+    const delays = new Float32Array(count);
+    const lefts = new Float32Array(count);
+    const tops = new Float32Array(count);
+    const originX = new Float32Array(count);
+    const originY = new Float32Array(count);
+    const cos = new Float32Array(count);
+    const sin = new Float32Array(count);
+    const scales = new Float32Array(count);
+    const logoIndices = [];
+    let width = 0;
+    let height = 0;
+    let dpr = 1;
+    let cellW = 0;
+    let cellH = 0;
+    let logo = null;
+    let bitmap = null;
+    let distance = 0;
+    let progress = 0;
+    let elapsed = -1;
 
-  const root = window.getComputedStyle(document.documentElement);
-  const page = root.getPropertyValue("--page").trim() || "#ffffff";
-  const ink = root.getPropertyValue("--ink").trim() || "#08090a";
-  const line = root.getPropertyValue("--line").trim() || "#e6e7eb";
-
-  // The name supplies a silhouette only. Each cell that touches a glyph is
-  // drawn as one dot, so the mark is rebuilt out of the grid that later opens.
-  // It is set in the page's own typeface rather than the logotype: the
-  // wordmark's heavy slab merges into a block at this dot size.
-  const mark = document.createElement("canvas");
-  mark.width = 1200;
-  mark.height = 400;
-  const markContext = mark.getContext("2d", { willReadFrequently: true });
-  let pixels = null;
-
-  if (markContext !== null) {
-    const family =
-      window.getComputedStyle(document.body).fontFamily || "sans-serif";
-    const size = mark.height * 0.68;
-    markContext.font = `600 ${size}px ${family}`;
-    const measured = markContext.measureText("Tensor").width;
-    if (measured > mark.width * 0.94) {
-      markContext.font = `600 ${(size * mark.width * 0.94) / measured}px ${family}`;
+    // Cells open diagonally from the top-left corner, as on the reference.
+    for (let index = 0; index < count; index += 1) {
+      const angle = Math.random() * Math.PI * 2;
+      cos[index] = Math.cos(angle);
+      sin[index] = Math.sin(angle);
+      const column = index % config.cols;
+      const row = Math.floor(index / config.cols);
+      delays[index] =
+        ((column + row) / (config.cols + config.rows - 2)) * config.stagger;
     }
-    markContext.textAlign = "center";
-    markContext.textBaseline = "middle";
-    markContext.fillStyle = "#000000";
-    markContext.fillText("Tensor", mark.width / 2, mark.height / 2);
-    pixels = markContext.getImageData(0, 0, mark.width, mark.height).data;
-  }
 
-  const state = { appear: 0, dissolve: 0, field: 1 };
-  let width = window.innerWidth;
-  let height = window.innerHeight;
-  let cell = 28;
-  let cells = [];
-  let logo = { x: 0, y: 0, w: 0, h: 0 };
+    const overlay = document.createElement("div");
+    overlay.className = `mo-entrance-grid mo-entrance-grid--${variant}`;
+    const canvas = document.createElement("canvas");
+    overlay.append(canvas);
+    panel.append(overlay);
+    const context = canvas.getContext("2d");
 
-  const touchesMark = (x, y) => {
-    if (pixels === null || logo.w <= 0) return false;
-    if (x + cell < logo.x || x > logo.x + logo.w) return false;
-    if (y + cell < logo.y || y > logo.y + logo.h) return false;
-    const scaleX = mark.width / logo.w;
-    const scaleY = mark.height / logo.h;
-    const left = Math.max(0, Math.floor((x - logo.x) * scaleX));
-    const right = Math.min(
-      mark.width,
-      Math.ceil((x + cell - logo.x) * scaleX),
-    );
-    const top = Math.max(0, Math.floor((y - logo.y) * scaleY));
-    const bottom = Math.min(
-      mark.height,
-      Math.ceil((y + cell - logo.y) * scaleY),
-    );
-    let hits = 0;
-    let samples = 0;
-    for (let py = top; py < bottom; py += 3) {
-      for (let px = left; px < right; px += 3) {
-        samples += 1;
-        if (pixels[(py * mark.width + px) * 4 + 3] > 48) hits += 1;
-      }
-    }
-    return samples > 0 && hits / samples > 0.08;
-  };
-
-  const layout = () => {
-    width = window.innerWidth;
-    height = window.innerHeight;
-    const ratio = Math.min(2, window.devicePixelRatio || 1);
-    cell = Math.max(8, Math.min(width / 72, height / 44, 26));
-    const columns = Math.ceil(width / cell);
-    const rows = Math.ceil(height / cell);
-    canvas.width = Math.round(width * ratio);
-    canvas.height = Math.round(height * ratio);
-    context.setTransform(ratio, 0, 0, ratio, 0, 0);
-
-    const logoWidth = Math.min(width * (width < 640 ? 0.84 : 0.68), 1200);
-    const logoHeight = logoWidth * (mark.height / mark.width);
-    logo = {
-      x: (width - logoWidth) / 2,
-      y: (height - logoHeight) / 2,
-      w: logoWidth,
-      h: logoHeight,
+    const buildBitmap = () => {
+      if (logo === null || bitmap !== null) return;
+      if (wordmark.naturalWidth === 0) return;
+      const w = Math.max(1, Math.round(logo.width * dpr));
+      const h = Math.max(1, Math.round(logo.height * dpr));
+      const surface = document.createElement("canvas");
+      surface.width = w;
+      surface.height = h;
+      const ctx = surface.getContext("2d");
+      if (ctx === null) return;
+      // Fill black, then punch the mark's silhouette out of it: the entrance
+      // mark is a single ink no matter which colour the wordmark is.
+      ctx.fillStyle = "#000000";
+      ctx.fillRect(0, 0, w, h);
+      ctx.globalCompositeOperation = "destination-in";
+      ctx.drawImage(wordmark, 0, 0, w, h);
+      bitmap = surface;
     };
 
-    cells = [];
-    for (let row = 0; row < rows; row += 1) {
-      for (let column = 0; column < columns; column += 1) {
-        const x = column * cell;
-        const y = row * cell;
-        const across = x / width;
-        const down = y / height;
-        const marked = touchesMark(x, y);
-        cells.push({
-          x,
-          y,
-          marked,
-          // Dots arrive from the centre out; the mark fills left to right, so
-          // the eye reads the name before the field opens.
-          appear: marked
-            ? 0.16 + across * 0.44
-            : Math.hypot(across - 0.5, down - 0.5) * 0.3,
-          // The field opens top-left to bottom-right, with the mark leaving last.
-          dissolve: across * 0.5 + down * 0.28 + (marked ? 0.16 : 0),
-        });
+    const markCells = () => {
+      if (variant !== "white" || logo === null) return;
+      logoIndices.length = 0;
+      for (let index = 0; index < count; index += 1) {
+        const left = lefts[index];
+        const top = tops[index];
+        const right = left + cellW;
+        const bottom = top + cellH;
+        // Cells are drawn from their bottom-right corner at cellInitialScale,
+        // so the hit area is grown the same way.
+        const growX = cellW * (config.initial - 1);
+        const growY = cellH * (config.initial - 1);
+        const hit =
+          left - growX < logo.left + logo.width + config.pad &&
+          right > logo.left &&
+          top - growY < logo.top + logo.height + config.pad &&
+          bottom > logo.top - config.pad;
+        if (hit) logoIndices.push(index);
       }
-    }
+    };
+
+    const resize = () => {
+      width = window.innerWidth;
+      height = window.innerHeight;
+      if (width <= 0 || height <= 0 || context === null) return;
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      overlay.style.width = `${width}px`;
+      overlay.style.height = `${height}px`;
+      canvas.width = Math.round(width * dpr);
+      canvas.height = Math.round(height * dpr);
+      canvas.style.width = `${width}px`;
+      canvas.style.height = `${height}px`;
+      cellW = width / config.cols;
+      cellH = height / config.rows;
+      for (let index = 0; index < count; index += 1) {
+        const column = index % config.cols;
+        const row = Math.floor(index / config.cols);
+        lefts[index] = column * cellW;
+        tops[index] = row * cellH;
+        originX[index] = lefts[index] + cellW;
+        originY[index] = tops[index] + cellH;
+      }
+      if (variant !== "white") return;
+      const logoWidth = (width * config.logoWidthVw) / 100;
+      const logoHeight = logoWidth * config.logoAspect;
+      logo = {
+        left: (width - logoWidth) / 2,
+        top: (height - logoHeight) / 2,
+        width: logoWidth,
+        height: logoHeight,
+      };
+      distance = Math.max(cellW, cellH) + Math.max(logoWidth, logoHeight);
+      buildBitmap();
+      markCells();
+    };
+
+    const curves = () => {
+      for (let index = 0; index < count; index += 1) {
+        const delay = delays[index];
+        if (elapsed < delay) {
+          scales[index] = config.initial;
+          continue;
+        }
+        const local = elapsed - delay;
+        scales[index] =
+          local >= config.duration
+            ? 0
+            : config.initial * (1 - config.ease(local / config.duration));
+      }
+      return scales;
+    };
+
+    const drawLogo = (offset, curve) => {
+      if (bitmap === null || logo === null || context === null) return;
+      const drift = distance * offset;
+      context.imageSmoothingEnabled = true;
+      context.imageSmoothingQuality = "high";
+      for (const index of logoIndices) {
+        const dx = cos[index] * drift;
+        const dy = sin[index] * drift;
+        context.save();
+        if (curve === null) {
+          // Before the reveal the cells sit still and the mark assembles
+          // inside each of them from its own random direction.
+          context.setTransform(dpr, 0, 0, dpr, 0, 0);
+          context.beginPath();
+          context.rect(lefts[index], tops[index], cellW, cellH);
+          context.clip();
+          context.drawImage(
+            bitmap,
+            logo.left + dx,
+            logo.top + dy,
+            logo.width,
+            logo.height,
+          );
+        } else {
+          const scale = curve[index];
+          if (scale <= 0.001) {
+            context.restore();
+            continue;
+          }
+          context.setTransform(
+            dpr * scale,
+            0,
+            0,
+            dpr * scale,
+            dpr * (originX[index] - scale * cellW),
+            dpr * (originY[index] - scale * cellH),
+          );
+          context.beginPath();
+          context.rect(0, 0, cellW, cellH);
+          context.clip();
+          context.drawImage(
+            bitmap,
+            cellW + (logo.left + dx - lefts[index] - cellW) / scale,
+            cellH + (logo.top + dy - tops[index] - cellH) / scale,
+            logo.width / scale,
+            logo.height / scale,
+          );
+        }
+        context.restore();
+      }
+    };
+
+    const draw = () => {
+      if (width <= 0 || height <= 0 || context === null) return;
+      context.setTransform(dpr, 0, 0, dpr, 0, 0);
+      context.clearRect(0, 0, width, height);
+      context.fillStyle = variant === "white" ? "#ffffff" : "#000000";
+      const revealing = elapsed >= 0;
+      const curve = revealing ? curves() : null;
+      for (let index = 0; index < count; index += 1) {
+        const scale = revealing ? curve[index] : config.initial;
+        if (scale <= 0.001) continue;
+        context.setTransform(
+          dpr * scale,
+          0,
+          0,
+          dpr * scale,
+          dpr * (originX[index] - scale * cellW),
+          dpr * (originY[index] - scale * cellH),
+        );
+        // A one-pixel bleed keeps fractional cell edges from showing as seams
+        // on narrow screens, where fifty columns are only a few pixels wide.
+        context.fillRect(-1, -1, cellW + 2, cellH + 2);
+      }
+      if (variant === "white") drawLogo(1 - progress, curve);
+      context.setTransform(dpr, 0, 0, dpr, 0, 0);
+    };
+
+    return {
+      overlay,
+      resize,
+      draw,
+      setProgress: (value) => {
+        progress = Math.min(1, Math.max(0, value));
+      },
+      setElapsed: (value) => {
+        elapsed = value;
+      },
+    };
   };
 
-  const draw = () => {
-    context.clearRect(0, 0, width, height);
-    if (state.field > 0.001) {
-      context.globalAlpha = state.field;
-      context.fillStyle = page;
-      context.fillRect(0, 0, width, height);
-    }
-    const dot = Math.max(1.5, cell * 0.11);
-    for (const slot of cells) {
-      const arrival = Math.min(
-        1,
-        Math.max(0, (state.appear - slot.appear) / 0.22),
-      );
-      if (arrival === 0) continue;
-      const departure = Math.min(
-        1,
-        Math.max(0, (state.dissolve - slot.dissolve) / 0.3),
-      );
-      const scale = arrival * (1 - departure * departure);
-      if (scale < 0.01) continue;
-      const size = (slot.marked ? cell * 0.82 : dot) * scale;
-      context.globalAlpha = slot.marked ? arrival : arrival * 0.9;
-      context.fillStyle = slot.marked ? ink : line;
-      context.fillRect(
-        slot.x + (cell - size) / 2,
-        slot.y + (cell - size) / 2,
-        size,
-        size,
-      );
-    }
-    context.globalAlpha = 1;
+  const black = createGrid("black");
+  const white = createGrid("white");
+
+  const handleResize = () => {
+    white.resize();
+    black.resize();
+    white.draw();
+    black.draw();
   };
 
-  const resize = () => {
-    layout();
-    draw();
-  };
-  window.addEventListener("resize", resize, { passive: true });
+  const wordmark = new Image();
+  wordmark.decoding = "async";
+  wordmark.addEventListener("load", () => {
+    if (panel.isConnected) handleResize();
+  });
+  wordmark.src = new URL("./tensor-wordmark.png", import.meta.url).href;
 
-  const hero = document.querySelector(".cp-hero");
-  const lines = hero.querySelectorAll(".cp-line-in");
-  const eyebrow = hero.querySelector(".cp-eyebrow");
-  const lede = hero.querySelector(".cp-lede");
-  const ticker = hero.querySelector(".cp-ticker");
-  const headerItems = [...document.querySelectorAll(".header-inner > *")];
-  const actions = [...hero.querySelectorAll(".cp-actions > *")];
-  const entrance = [...headerItems, eyebrow, lede, ...actions, ticker];
-
-  layout();
-  draw();
-  // The canvas now covers the page, so the pre-paint splash can go, and the
-  // arm script's failsafe must not cut the animation short on a slow load.
-  document.documentElement.classList.add("mo-boot-off");
+  window.addEventListener("resize", handleResize, { passive: true });
+  gsap.set([white.overlay, black.overlay], { clipPath: "inset(0px)" });
+  handleResize();
+  root.classList.add("mo-boot-off");
   window.clearTimeout(window.moIntroFailsafe);
+  try {
+    window.sessionStorage.setItem("tensor-home-entrance", "1");
+  } catch (error) {
+    // Storage can be unavailable; the entrance has already played.
+  }
 
-  // The field holds while the mark resolves, then fades as its cells scatter.
-  // The header drops and the masked headline rises under the opening grid, so
-  // the two halves read as one reveal rather than a screen then a page.
-  gsap
-    .timeline({
-      defaults: { ease: "power3.out" },
-      onComplete: () => {
-        window.removeEventListener("resize", resize);
-        document.documentElement.classList.remove("mo-boot-off");
-        gsap.set([...entrance, ...lines], {
-          clearProps: "opacity,transform",
-        });
-        panel.remove();
-        release();
+  const state = { progress: 0, reveal: 0 };
+
+  // The order is the reference's: the mark assembles, the field clips back to
+  // its inset frame, then the white cells peel to black, the black cells peel
+  // to the page, and the header and content arrive underneath.
+  const timeline = gsap.timeline({
+    defaults: { ease: "power3.out" },
+    onComplete: () => {
+      window.removeEventListener("resize", handleResize);
+      gsap.set([header, main, ...lines].filter(Boolean), {
+        clearProps: "transform,opacity,visibility",
+      });
+      root.classList.remove("mo-entrance-revealing");
+      panel.remove();
+      release();
+    },
+  });
+
+  timeline
+    .to(state, {
+      progress: 1,
+      duration: 1,
+      ease: "power3.inOut",
+      onUpdate: () => {
+        white.setProgress(state.progress);
+        white.draw();
       },
     })
     .to(
-      state,
-      { appear: 1, duration: 0.7, ease: "power3.inOut", onUpdate: draw },
-      0.05,
-    )
-    .fromTo(frame, { opacity: 0 }, { opacity: 1, duration: 0.5 }, 0.2)
-    .to(
-      state,
-      { field: 0, duration: 0.75, ease: "power2.inOut", onUpdate: draw },
+      [white.overlay, black.overlay],
+      { clipPath: "inset(10px)", duration: 0.4, ease: "power3.inOut" },
       1,
     )
     .to(
       state,
-      { dissolve: 1.3, duration: 1.1, ease: "none", onUpdate: draw },
-      1,
-    )
-    .to(frame, { opacity: 0, duration: 0.5, ease: "power2.in" }, 1.05)
-    .fromTo(
-      headerItems,
-      { opacity: 0, y: -14 },
-      { opacity: 1, y: 0, duration: 0.75, stagger: 0.06 },
-      1,
-    )
-    .fromTo(
-      eyebrow,
-      { opacity: 0, y: 10 },
-      { opacity: 1, y: 0, duration: 0.6 },
-      1.08,
-    )
-    .fromTo(
-      lines,
-      { opacity: 0, yPercent: 112 },
       {
-        opacity: 1,
-        yPercent: 0,
-        duration: 1,
-        stagger: 0.1,
-        ease: "power4.out",
+        reveal: 2.2,
+        duration: 2.2,
+        ease: "none",
+        onUpdate: () => {
+          white.setElapsed(state.reveal);
+          black.setElapsed(Math.max(0, state.reveal - 0.2));
+          white.draw();
+          black.draw();
+        },
       },
-      1.05,
+      1.4,
     )
-    .fromTo(
-      [lede, ...actions],
-      { opacity: 0, y: 16 },
-      { opacity: 1, y: 0, duration: 0.7, stagger: 0.08 },
-      1.3,
-    )
-    .fromTo(
-      ticker,
-      { opacity: 0, y: 10 },
-      { opacity: 1, y: 0, duration: 0.7 },
-      1.45,
+    .call(
+      () => {
+        root.classList.add("mo-entrance-revealing");
+      },
+      undefined,
+      1.4,
     );
+
+  if (header !== null) {
+    timeline.fromTo(
+      header,
+      { yPercent: -100 },
+      { yPercent: 0, duration: 2, ease: "power3.inOut" },
+      1.4,
+    );
+  }
+  if (main !== null) {
+    timeline.fromTo(
+      main,
+      { x: "-5vw", y: "-5vh" },
+      { x: 0, y: 0, duration: 2.4, ease: "power4.out" },
+      1.4,
+    );
+  }
+  lines.forEach((line, index) => {
+    timeline.fromTo(
+      line,
+      { opacity: 0, x: index % 2 === 0 ? "5vw" : "-5vw" },
+      { opacity: 1, x: 0, duration: 2.4, ease: "power4.out" },
+      1.4 + index * 0.1,
+    );
+  });
 }
 
 /* Carousel entrance ------------------------------------------------------ */

@@ -4077,49 +4077,51 @@ h4 {
   );
 }
 
-/* Page-load intro. The panel is fixed, so nothing here can move the document;
-   the armed state hides content with opacity only, never with display or
-   height, and the timer in intro-arm.js always releases it. */
-html.mo-intro .header-inner > *,
-html.mo-intro .cp-hero .cp-eyebrow,
-html.mo-intro .cp-hero .cp-lede,
-html.mo-intro .cp-hero .cp-actions > *,
-html.mo-intro .cp-hero .cp-ticker,
-html.mo-intro .cp-line-in {
-  opacity: 0;
-}
-/* Holds the page until the opening canvas mounts, so no half-built page ever
-   flashes before the first frame. */
+/* Page-load entrance. The panel is fixed, so nothing here can move the
+   document; the splash holds the page until the cell layers mount, and only
+   opacity and transforms animate. The timer in intro-arm.js releases the page
+   if the motion layer never starts. */
 html.mo-intro body::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: 9997;
-  background: var(--page);
+  background: #ffffff url("tensor-wordmark.png") center / 2.5vw auto no-repeat;
   pointer-events: none;
 }
 html.mo-intro.mo-boot-off body::before {
   display: none;
 }
-.mo-intro {
+.mo-entrance {
   position: fixed;
   inset: 0;
   z-index: 9998;
   overflow: hidden;
   pointer-events: none;
 }
-.mo-intro-grid {
+.mo-entrance-frame {
   position: absolute;
   inset: 0;
+  border: 10px solid #000000;
+  box-sizing: border-box;
+}
+.mo-entrance-grid {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.mo-entrance-grid canvas {
   display: block;
   inline-size: 100%;
   block-size: 100%;
 }
-.mo-intro-frame {
-  position: absolute;
-  inset: 12px;
-  border: 1px solid var(--line-strong);
-  opacity: 0;
+html.mo-entrance-revealing {
+  background: #000000;
+}
+@media (max-width: 768px) {
+  html.mo-intro body::before {
+    background-size: 10vw auto;
+  }
 }
 
 /* Magnetic pull on primary buttons. */
@@ -4136,7 +4138,7 @@ html.mo-intro.mo-boot-off body::before {
     transform: none;
     transition: none;
   }
-  .mo-intro {
+  .mo-entrance {
     display: none;
   }
   .mo-dither {

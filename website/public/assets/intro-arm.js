@@ -1,16 +1,21 @@
-// Arms the page-load intro before the first paint. The hero and header start
-// hidden only when this browser will actually animate them in, and a failed
-// animation layer can never leave the page hidden: the class is dropped again
-// on a timer. Loaded synchronously, ahead of the stylesheet, so nothing flashes.
+// Arms the page-load entrance before the first paint. The splash is shown only
+// when this browser will actually animate the page in, and a failed animation
+// layer can never leave the page held: the class is dropped again on a timer.
+// Loaded synchronously, ahead of the stylesheet, so nothing flashes.
 (function () {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
+  // The entrance belongs to the first visit of a session; a reload replays it,
+  // matching how the reference site treats its opening.
   try {
-    var referrer = document.referrer ? new URL(document.referrer) : null;
-    // An in-site navigation already gets the page-transition curtain.
-    if (referrer !== null && referrer.origin === window.location.origin) return;
+    var entry = performance.getEntriesByType("navigation")[0];
+    if (entry !== undefined && entry.type === "reload") {
+      window.sessionStorage.removeItem("tensor-home-entrance");
+    } else if (window.sessionStorage.getItem("tensor-home-entrance") === "1") {
+      return;
+    }
   } catch (error) {
-    // An unparsable referrer is treated as a fresh visit.
+    // Storage can be unavailable; the entrance still plays.
   }
 
   var root = document.documentElement;
