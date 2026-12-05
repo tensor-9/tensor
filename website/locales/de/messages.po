@@ -69,7 +69,7 @@ msgstr "Von Tensor · 10. Oktober 2026"
 #: website/public/blog/reverse-engineering-models/index.html:881
 #: website/public/blog/touhou-reconstruction/index.html:1078
 #: website/public/examples/dino-lab/index.html:473
-#: website/public/faq/index.html:573
+#: website/public/faq/index.html:575
 #: website/public/first-investigation/index.html:535
 #: website/public/get-started/index.html:1848
 #: website/public/guides/browser/index.html:505
@@ -2802,7 +2802,7 @@ msgctxt "page:faq/index.html"
 msgid "Copy scoped setup command"
 msgstr "Befehl zum Kopieren des bereichsbezogenen Setups"
 
-#: website/public/faq/index.html:573
+#: website/public/faq/index.html:575
 msgctxt "page:faq/index.html"
 msgid "Back to top"
 msgstr "Nach oben"
@@ -10104,7 +10104,7 @@ msgstr "Anleitungen"
 #: website/public/blog/reverse-engineering-models/index.html:874
 #: website/public/blog/touhou-reconstruction/index.html:1071
 #: website/public/examples/dino-lab/index.html:466
-#: website/public/faq/index.html:566
+#: website/public/faq/index.html:568
 #: website/public/first-investigation/index.html:528
 #: website/public/get-started/index.html:1841
 #: website/public/guides/browser/index.html:498
@@ -10127,7 +10127,7 @@ msgstr "Quellcode"
 #: website/public/blog/reverse-engineering-models/index.html:875
 #: website/public/blog/touhou-reconstruction/index.html:1072
 #: website/public/examples/dino-lab/index.html:467
-#: website/public/faq/index.html:567
+#: website/public/faq/index.html:569
 #: website/public/first-investigation/index.html:529
 #: website/public/get-started/index.html:1842
 #: website/public/guides/browser/index.html:499
@@ -10150,7 +10150,7 @@ msgstr "MIT-Lizenz"
 #: website/public/blog/reverse-engineering-models/index.html:876
 #: website/public/blog/touhou-reconstruction/index.html:1073
 #: website/public/examples/dino-lab/index.html:468
-#: website/public/faq/index.html:568
+#: website/public/faq/index.html:570
 #: website/public/first-investigation/index.html:530
 #: website/public/get-started/index.html:1843
 #: website/public/guides/browser/index.html:500
@@ -17206,22 +17206,24 @@ msgid ""
 "{ph0}{ph1}Make the unknown{ph2}{ph3}{ph4}{ph5}{ph6}knowable.{ph7}{ph8}{ph9}"
 msgstr ""
 
+#. {ph0}: <a href="https://github.com/tensor-9/tensor/issues">
+#. {ph1}: </a>
 #: website/public/faq/index.html:549
+#, python-brace-format
 msgctxt "page:faq/index.html"
 msgid ""
 "Bug reports, feature requests, documentation and code improvements are "
-"welcome too."
+"welcome too. You can also discuss an example in the {ph0}community{ph1}."
 msgstr ""
+"Fehlerberichte, Funktionswünsche, Dokumentation und Codeverbesserungen sind "
+"ebenfalls willkommen. Sie können auch ein Beispiel in der diskutieren "
+"{ph0}Gemeinschaft{ph1}."
 
-#, python-brace-format
 #~ msgctxt "page:faq/index.html"
 #~ msgid ""
 #~ "Bug reports, feature requests, documentation and code improvements are "
-#~ "welcome too. You can also discuss an example in the {ph0}community{ph1}."
+#~ "welcome too."
 #~ msgstr ""
-#~ "Fehlerberichte, Funktionswünsche, Dokumentation und Codeverbesserungen sind "
-#~ "ebenfalls willkommen. Sie können auch ein Beispiel in der diskutieren "
-#~ "{ph0}Gemeinschaft{ph1}."
 
 #, python-brace-format
 #~ msgctxt "page:get-started/index.html"

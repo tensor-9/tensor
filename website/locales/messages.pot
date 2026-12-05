@@ -442,7 +442,7 @@ msgstr ""
 #: website/public/agents/index.html:876 website/public/blog/index.html:235
 #: website/public/blog/reverse-engineering-models/index.html:874
 #: website/public/blog/touhou-reconstruction/index.html:1071
-#: website/public/examples/dino-lab/index.html:466 website/public/faq/index.html:566
+#: website/public/examples/dino-lab/index.html:466 website/public/faq/index.html:568
 #: website/public/first-investigation/index.html:528
 #: website/public/get-started/index.html:1841
 #: website/public/guides/browser/index.html:498 website/public/guides/index.html:294
@@ -461,7 +461,7 @@ msgstr ""
 #: website/public/agents/index.html:877 website/public/blog/index.html:236
 #: website/public/blog/reverse-engineering-models/index.html:875
 #: website/public/blog/touhou-reconstruction/index.html:1072
-#: website/public/examples/dino-lab/index.html:467 website/public/faq/index.html:567
+#: website/public/examples/dino-lab/index.html:467 website/public/faq/index.html:569
 #: website/public/first-investigation/index.html:529
 #: website/public/get-started/index.html:1842
 #: website/public/guides/browser/index.html:499 website/public/guides/index.html:295
@@ -480,7 +480,7 @@ msgstr ""
 #: website/public/agents/index.html:878 website/public/blog/index.html:237
 #: website/public/blog/reverse-engineering-models/index.html:876
 #: website/public/blog/touhou-reconstruction/index.html:1073
-#: website/public/examples/dino-lab/index.html:468 website/public/faq/index.html:568
+#: website/public/examples/dino-lab/index.html:468 website/public/faq/index.html:570
 #: website/public/first-investigation/index.html:530
 #: website/public/get-started/index.html:1843
 #: website/public/guides/browser/index.html:500 website/public/guides/index.html:296
@@ -501,7 +501,7 @@ msgstr ""
 #: website/public/agents/index.html:883 website/public/blog/index.html:242
 #: website/public/blog/reverse-engineering-models/index.html:881
 #: website/public/blog/touhou-reconstruction/index.html:1078
-#: website/public/examples/dino-lab/index.html:473 website/public/faq/index.html:573
+#: website/public/examples/dino-lab/index.html:473 website/public/faq/index.html:575
 #: website/public/first-investigation/index.html:535
 #: website/public/get-started/index.html:1848
 #: website/public/guides/browser/index.html:505 website/public/guides/index.html:301
@@ -3890,10 +3890,14 @@ msgid ""
 " Short code excerpts and figures help others follow the investigation."
 msgstr ""
 
+#. {ph0}: <a href="https://github.com/tensor-9/tensor/issues">
+#. {ph1}: </a>
 #: website/public/faq/index.html:549
+#, python-brace-format
 msgctxt "page:faq/index.html"
 msgid ""
-"Bug reports, feature requests, documentation and code improvements are welcome too."
+"Bug reports, feature requests, documentation and code improvements are welcome too. "
+"You can also discuss an example in the {ph0}community{ph1}."
 msgstr ""
 
 #: website/public/faq/index.html:6
@@ -3953,7 +3957,7 @@ msgctxt "page:faq/index.html"
 msgid "Copy scoped setup command"
 msgstr ""
 
-#: website/public/faq/index.html:573
+#: website/public/faq/index.html:575
 msgctxt "page:faq/index.html"
 msgid "Back to top"
 msgstr ""
