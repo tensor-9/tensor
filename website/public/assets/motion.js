@@ -1189,9 +1189,7 @@ function initializeAgentArc() {
   let startX = 0;
   let startRotation = 0;
   let travel = 0;
-  let lastX = 0;
-  let lastTime = 0;
-  let velocity = 0;
+  let samples = [];
   let settle = 0;
 
   const render = () => {
@@ -1227,6 +1225,74 @@ function initializeAgentArc() {
   const snap = () => glideTo(Math.round(rotation / step) * step, 520);
   const nearestTurn = (delta) => (((delta % 360) + 540) % 360) - 180;
 
+  // A flick keeps gliding after the hand lets go: the arc coasts on its
+  // release speed with an exponential decay, then a critically damped spring
+  // carries the same speed into the nearest card. Starting the spring from the
+  // coast's own position and speed is what removes the stop-then-snap jolt.
+  const coastDecay = 0.012; // 1/ms, how quickly a flick loses speed
+  const coastFloor = 0.0022; // deg/ms where the settle takes over
+  const maxThrow = 0.5; // deg/ms, a very fast flick stops getting faster
+  const settleRate = 0.014; // 1/ms, how firmly a card draws the arc in
+
+  const throwTo = (speed) => {
+    window.cancelAnimationFrame(frame);
+    frame = 0;
+    if (reduceMotion.matches) {
+      rotation = Math.round(rotation / step) * step;
+      render();
+      return;
+    }
+    let velocity = Math.max(-maxThrow, Math.min(maxThrow, speed));
+    // Once the coast has run out, stay in the settle: handing back to the
+    // coast as the spring gathers speed would leave the arc crawling.
+    let settling = false;
+    let previous = window.performance.now();
+    const tick = (now) => {
+      const elapsed = Math.min(64, Math.max(1, now - previous));
+      previous = now;
+      if (!settling && Math.abs(velocity) > coastFloor) {
+        rotation += velocity * elapsed;
+        velocity *= Math.exp(-coastDecay * elapsed);
+      } else {
+        settling = true;
+        const target = Math.round(rotation / step) * step;
+        let remaining = Math.min(elapsed, 200);
+        while (remaining > 0) {
+          const slice = Math.min(8, remaining);
+          remaining -= slice;
+          velocity +=
+            (settleRate * settleRate * (target - rotation) -
+              2 * settleRate * velocity) *
+            slice;
+          rotation += velocity * slice;
+        }
+        if (Math.abs(target - rotation) < 0.02 && Math.abs(velocity) < 0.0004) {
+          rotation = target;
+          render();
+          frame = 0;
+          return;
+        }
+      }
+      render();
+      frame = window.requestAnimationFrame(tick);
+    };
+    frame = window.requestAnimationFrame(tick);
+  };
+
+  // Release speed in degrees per millisecond, read from the last couple of
+  // pointer samples so the arc answers the speed the hand had when it let go
+  // rather than the average of a drag that was already slowing down. Letting
+  // the mouse rest before the release counts as a stop, not as a last move.
+  const releaseSpeed = (time) => {
+    if (samples.length < 2) return 0;
+    const last = samples[samples.length - 1];
+    if (time - last.time > 120) return 0;
+    const first = samples[Math.max(0, samples.length - 3)];
+    const span = last.time - first.time;
+    if (span <= 0) return 0;
+    return ((last.x - first.x) / span) * degreesPerPixel;
+  };
+
   // Bring one card of the shelf to the front by the shortest way round.
   const centre = (index) => {
     const delta = nearestTurn(-index * step - rotation);
@@ -1247,9 +1313,7 @@ function initializeAgentArc() {
     travel = 0;
     startX = event.clientX;
     startRotation = rotation;
-    lastX = event.clientX;
-    lastTime = event.timeStamp;
-    velocity = 0;
+    samples = [{ x: event.clientX, time: event.timeStamp }];
     window.cancelAnimationFrame(frame);
     frame = 0;
     arc.classList.add("is-dragging");
@@ -1262,11 +1326,9 @@ function initializeAgentArc() {
       const distance = event.clientX - startX;
       travel = Math.max(travel, Math.abs(distance));
       rotation = startRotation + distance * degreesPerPixel;
-      const elapsed = event.timeStamp - lastTime;
-      if (elapsed > 0) {
-        velocity = ((event.clientX - lastX) / elapsed) * degreesPerPixel;
-        lastX = event.clientX;
-        lastTime = event.timeStamp;
+      samples.push({ x: event.clientX, time: event.timeStamp });
+      while (samples.length > 2 && event.timeStamp - samples[0].time > 100) {
+        samples.shift();
       }
       render();
     },
@@ -1289,11 +1351,8 @@ function initializeAgentArc() {
         suppressClick = false;
       }, 180);
     }
-    if (Math.abs(velocity) > 0.12) {
-      glideTo(Math.round((rotation + velocity * 220) / step) * step, 620);
-    } else {
-      snap();
-    }
+    throwTo(releaseSpeed(event.timeStamp));
+    samples = [];
   };
 
   window.addEventListener("pointerup", release);

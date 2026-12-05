@@ -4513,6 +4513,11 @@ html[dir="rtl"] .mo-progress span {
 /* Home page shelf ------------------------------------------------------- */
 /* The same cards as the agents archive, arranged on a wide circle that spins
    on drag. Without the motion script the cards stay a plain grid. */
+/* The full-width shelf is wider than the text column, so the section clips its
+   own overflow rather than letting the page scroll sideways. */
+.agents-home {
+  overflow-x: clip;
+}
 .agents-home__lede {
   margin: clamp(1.2rem, 2.4vw, 1.8rem) 0 0;
   max-inline-size: 62ch;
@@ -4547,23 +4552,12 @@ html[dir="rtl"] .mo-progress span {
   cursor: grabbing;
 }
 .agents-arc.is-ready .agents-arc__viewport {
+  /* The shelf runs edge to edge, the way the reference one does, instead of
+     fading out at the width of the text column. */
+  inline-size: 100vw;
+  margin-inline-start: calc(50% - 50vw);
   overflow: hidden;
   block-size: var(--arc-height, clamp(500px, 50vw, 640px));
-  /* Fade the ends so the cards leaving the arc look deliberate. */
-  -webkit-mask-image: linear-gradient(
-    to right,
-    transparent 0,
-    #000 5%,
-    #000 95%,
-    transparent 100%
-  );
-  mask-image: linear-gradient(
-    to right,
-    transparent 0,
-    #000 5%,
-    #000 95%,
-    transparent 100%
-  );
 }
 .agents-arc.is-ready .agents-grid {
   position: absolute;
