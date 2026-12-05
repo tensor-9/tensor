@@ -16,6 +16,7 @@
     "mcp.json",
     "_reference/**",
     "third_party/**",
+    "website/public/assets/vendor/**",
     ".codex-plugin/mcp.json"
   ]
 }

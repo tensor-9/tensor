@@ -76,7 +76,7 @@ msgstr "Przez Tensor * 10 października 2026"
 #: website/public/guides/javascript/index.html:531
 #: website/public/guides/native/index.html:531
 #: website/public/guides/rl-environments/index.html:518
-#: website/public/index.html:1233 website/public/prompts/index.html:1548
+#: website/public/index.html:1240 website/public/prompts/index.html:1548
 #: website/public/showcase/aegis/index.html:833
 #: website/public/showcase/ctf/index.html:795
 #: website/public/showcase/dx-ball/index.html:810
@@ -114,7 +114,7 @@ msgstr ""
 #: website/public/guides/javascript/index.html:128
 #: website/public/guides/native/index.html:128
 #: website/public/guides/rl-environments/index.html:128
-#: website/public/index.html:131 website/public/prompts/index.html:128
+#: website/public/index.html:133 website/public/prompts/index.html:128
 #: website/public/showcase/aegis/index.html:129
 #: website/public/showcase/ctf/index.html:128
 #: website/public/showcase/dx-ball/index.html:128
@@ -5400,22 +5400,22 @@ msgctxt "page:guides/native/index.html"
 msgid "Back to top"
 msgstr "Do góry"
 
-#: website/public/index.html:116
+#: website/public/index.html:118
 msgctxt "page:index.html"
 msgid "Skip to content"
 msgstr "Przejdź do treści"
 
-#: website/public/index.html:1126
+#: website/public/index.html:1133
 msgctxt "page:index.html"
 msgid "Copy"
 msgstr "Kopiuj"
 
-#: website/public/index.html:1126
+#: website/public/index.html:1133
 msgctxt "page:index.html"
 msgid "Copy setup command"
 msgstr "Skopiuj polecenie konfiguracji"
 
-#: website/public/index.html:1233
+#: website/public/index.html:1240
 msgctxt "page:index.html"
 msgid "Back to top"
 msgstr "Do góry"
@@ -9865,7 +9865,7 @@ msgstr "Ten sam odstęp: 256 ÷ 16 = 16 jednostek kąta = 22,5°"
 #: website/public/guides/javascript/index.html:132
 #: website/public/guides/native/index.html:132
 #: website/public/guides/rl-environments/index.html:132
-#: website/public/index.html:135 website/public/prompts/index.html:132
+#: website/public/index.html:137 website/public/prompts/index.html:132
 #: website/public/showcase/aegis/index.html:133
 #: website/public/showcase/ctf/index.html:132
 #: website/public/showcase/dx-ball/index.html:132
@@ -9888,7 +9888,7 @@ msgstr "Przykłady"
 #: website/public/guides/javascript/index.html:133
 #: website/public/guides/native/index.html:133
 #: website/public/guides/rl-environments/index.html:133
-#: website/public/index.html:136 website/public/prompts/index.html:133
+#: website/public/index.html:138 website/public/prompts/index.html:133
 #: website/public/showcase/aegis/index.html:134
 #: website/public/showcase/ctf/index.html:133
 #: website/public/showcase/dx-ball/index.html:133
@@ -9911,7 +9911,7 @@ msgstr "Blog"
 #: website/public/guides/javascript/index.html:129
 #: website/public/guides/native/index.html:129
 #: website/public/guides/rl-environments/index.html:129
-#: website/public/index.html:132 website/public/prompts/index.html:129
+#: website/public/index.html:134 website/public/prompts/index.html:129
 #: website/public/showcase/aegis/index.html:130
 #: website/public/showcase/ctf/index.html:129
 #: website/public/showcase/dx-ball/index.html:129
@@ -9934,7 +9934,7 @@ msgstr "Pierwsze kroki"
 #: website/public/guides/javascript/index.html:134
 #: website/public/guides/native/index.html:134
 #: website/public/guides/rl-environments/index.html:134
-#: website/public/index.html:137 website/public/prompts/index.html:134
+#: website/public/index.html:139 website/public/prompts/index.html:134
 #: website/public/showcase/aegis/index.html:135
 #: website/public/showcase/ctf/index.html:134
 #: website/public/showcase/dx-ball/index.html:134
@@ -9957,7 +9957,7 @@ msgstr "Poradniki"
 #: website/public/guides/javascript/index.html:523
 #: website/public/guides/native/index.html:523
 #: website/public/guides/rl-environments/index.html:510
-#: website/public/index.html:1225 website/public/prompts/index.html:1540
+#: website/public/index.html:1232 website/public/prompts/index.html:1540
 #: website/public/showcase/aegis/index.html:825
 #: website/public/showcase/ctf/index.html:787
 #: website/public/showcase/dx-ball/index.html:802
@@ -9980,7 +9980,7 @@ msgstr "Kod źródłowy"
 #: website/public/guides/javascript/index.html:524
 #: website/public/guides/native/index.html:524
 #: website/public/guides/rl-environments/index.html:511
-#: website/public/index.html:1226 website/public/prompts/index.html:1541
+#: website/public/index.html:1233 website/public/prompts/index.html:1541
 #: website/public/showcase/aegis/index.html:826
 #: website/public/showcase/ctf/index.html:788
 #: website/public/showcase/dx-ball/index.html:803
@@ -10003,7 +10003,7 @@ msgstr "Licencja MIT"
 #: website/public/guides/javascript/index.html:525
 #: website/public/guides/native/index.html:525
 #: website/public/guides/rl-environments/index.html:512
-#: website/public/index.html:1227 website/public/prompts/index.html:1542
+#: website/public/index.html:1234 website/public/prompts/index.html:1542
 #: website/public/showcase/aegis/index.html:827
 #: website/public/showcase/ctf/index.html:789
 #: website/public/showcase/dx-ball/index.html:804
@@ -10026,7 +10026,7 @@ msgstr "Dołącz do społeczności"
 #: website/public/guides/javascript/index.html:526
 #: website/public/guides/native/index.html:526
 #: website/public/guides/rl-environments/index.html:513
-#: website/public/index.html:1228 website/public/prompts/index.html:1543
+#: website/public/index.html:1235 website/public/prompts/index.html:1543
 #: website/public/showcase/aegis/index.html:828
 #: website/public/showcase/ctf/index.html:790
 #: website/public/showcase/dx-ball/index.html:805
@@ -13421,7 +13421,7 @@ msgctxt "page:get-started/index.html"
 msgid "Then check Ghidra and save its paths for your client:"
 msgstr "Następnie sprawdź Ghidra i zapisz jego ścieżki dla swojego klienta:"
 
-#: website/public/index.html:1207
+#: website/public/index.html:1214
 msgctxt "page:index.html"
 msgid "Get started"
 msgstr "Pierwsze kroki"
@@ -14138,7 +14138,7 @@ msgstr ""
 #: website/public/guides/javascript/index.html:130
 #: website/public/guides/native/index.html:130
 #: website/public/guides/rl-environments/index.html:130
-#: website/public/index.html:133 website/public/prompts/index.html:130
+#: website/public/index.html:135 website/public/prompts/index.html:130
 #: website/public/showcase/aegis/index.html:131
 #: website/public/showcase/ctf/index.html:130
 #: website/public/showcase/dx-ball/index.html:130
@@ -15872,7 +15872,7 @@ msgstr ""
 #: website/public/guides/javascript/index.html:118
 #: website/public/guides/native/index.html:118
 #: website/public/guides/rl-environments/index.html:118
-#: website/public/index.html:121 website/public/prompts/index.html:118
+#: website/public/index.html:123 website/public/prompts/index.html:118
 #: website/public/showcase/aegis/index.html:119
 #: website/public/showcase/ctf/index.html:118
 #: website/public/showcase/dx-ball/index.html:118
@@ -15895,7 +15895,7 @@ msgstr "Strona główna Tensor RE Tool"
 #: website/public/guides/javascript/index.html:138
 #: website/public/guides/native/index.html:138
 #: website/public/guides/rl-environments/index.html:138
-#: website/public/index.html:141 website/public/prompts/index.html:138
+#: website/public/index.html:143 website/public/prompts/index.html:138
 #: website/public/showcase/aegis/index.html:139
 #: website/public/showcase/ctf/index.html:138
 #: website/public/showcase/dx-ball/index.html:138
@@ -15918,7 +15918,7 @@ msgstr "Tensor RE Tool na GitHub"
 #: website/public/guides/javascript/index.html:158
 #: website/public/guides/native/index.html:158
 #: website/public/guides/rl-environments/index.html:158
-#: website/public/index.html:161 website/public/prompts/index.html:158
+#: website/public/index.html:163 website/public/prompts/index.html:158
 #: website/public/showcase/aegis/index.html:159
 #: website/public/showcase/ctf/index.html:158
 #: website/public/showcase/dx-ball/index.html:158
@@ -15941,7 +15941,7 @@ msgstr "Dołącz do Tensor RE Tool na Discordzie"
 #: website/public/guides/javascript/index.html:177
 #: website/public/guides/native/index.html:177
 #: website/public/guides/rl-environments/index.html:177
-#: website/public/index.html:180 website/public/prompts/index.html:177
+#: website/public/index.html:182 website/public/prompts/index.html:177
 #: website/public/showcase/aegis/index.html:178
 #: website/public/showcase/ctf/index.html:177
 #: website/public/showcase/dx-ball/index.html:177
@@ -15958,14 +15958,14 @@ msgstr "Obserwuj Tensor RE Tool na X"
 #. {ph3}: </span >
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:215
+#: website/public/index.html:217
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
 "{ph0}Tensor RE Tool{ph1}{ph2}/{ph3}{ph4}Reverse engineering, on demand{ph5}"
 msgstr ""
 
-#: website/public/index.html:224
+#: website/public/index.html:231
 msgctxt "page:index.html"
 msgid ""
 "Tensor gives your coding agent the tools to open a program, read its code "
@@ -15973,59 +15973,59 @@ msgid ""
 " to a flight-control computer that outlived its source code."
 msgstr ""
 
-#: website/public/index.html:231
+#: website/public/index.html:238
 msgctxt "page:index.html"
 msgid "Start an investigation"
 msgstr ""
 
-#: website/public/index.html:232
+#: website/public/index.html:239
 msgctxt "page:index.html"
 msgid "See the toolkit"
 msgstr ""
 
-#: website/public/index.html:238 website/public/index.html:242
+#: website/public/index.html:245 website/public/index.html:249
 msgctxt "page:index.html"
 msgid "Binary analysis"
 msgstr ""
 
-#: website/public/index.html:238 website/public/index.html:242
+#: website/public/index.html:245 website/public/index.html:249
 msgctxt "page:index.html"
 msgid "Firmware"
 msgstr ""
 
-#: website/public/index.html:239 website/public/index.html:243
+#: website/public/index.html:246 website/public/index.html:250
 msgctxt "page:index.html"
 msgid "Avionics"
 msgstr ""
 
-#: website/public/index.html:239 website/public/index.html:243
+#: website/public/index.html:246 website/public/index.html:250
 msgctxt "page:index.html"
 msgid "Radar signal chains"
 msgstr ""
 
-#: website/public/index.html:240 website/public/index.html:244
+#: website/public/index.html:247 website/public/index.html:251
 msgctxt "page:index.html"
 msgid "Undocumented protocols"
 msgstr ""
 
-#: website/public/index.html:241 website/public/index.html:245
+#: website/public/index.html:248 website/public/index.html:252
 msgctxt "page:index.html"
 msgid "Evidence you can inspect"
 msgstr ""
 
-#: website/public/index.html:916
+#: website/public/index.html:923
 msgctxt "page:index.html"
 msgid ""
 "Every machine that flies, fires or heals was understood before it was "
 "improved."
 msgstr ""
 
-#: website/public/index.html:920
+#: website/public/index.html:927
 msgctxt "page:index.html"
 msgid "Software · Embedded · Aerospace · Radar"
 msgstr ""
 
-#: website/public/index.html:924
+#: website/public/index.html:931
 msgctxt "page:index.html"
 msgid ""
 "Reverse engineering is how engineering moves forward. Someone reads a system"
@@ -16033,7 +16033,7 @@ msgid ""
 "says it does, and that reading becomes the foundation for the next design."
 msgstr ""
 
-#: website/public/index.html:930
+#: website/public/index.html:937
 msgctxt "page:index.html"
 msgid ""
 "The same discipline scales from a chat app to a fighter jet. The questions "
@@ -16041,12 +16041,12 @@ msgid ""
 "but the method does not: observe, decode, verify, document."
 msgstr ""
 
-#: website/public/index.html:941
+#: website/public/index.html:948
 msgctxt "page:index.html"
 msgid "Software & apps"
 msgstr ""
 
-#: website/public/index.html:942
+#: website/public/index.html:949
 msgctxt "page:index.html"
 msgid ""
 "Recover the behaviour behind a feature: the bundle that ships it, the "
@@ -16060,18 +16060,18 @@ msgstr ""
 #. {ph3}: </span>
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:947
+#: website/public/index.html:954
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}Electron{ph1}{ph2}JS bundles{ph3}{ph4}IPC{ph5}"
 msgstr ""
 
-#: website/public/index.html:953
+#: website/public/index.html:960
 msgctxt "page:index.html"
 msgid "Embedded & automotive"
 msgstr ""
 
-#: website/public/index.html:954
+#: website/public/index.html:961
 msgctxt "page:index.html"
 msgid ""
 "Read ECU firmware, decode CAN and LIN traffic, map calibration tables, and "
@@ -16085,18 +16085,18 @@ msgstr ""
 #. {ph3}: </span >
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:959
+#: website/public/index.html:966
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}Firmware{ph1}{ph2}CAN / LIN{ph3}{ph4}Calibration{ph5}"
 msgstr ""
 
-#: website/public/index.html:966
+#: website/public/index.html:973
 msgctxt "page:index.html"
 msgid "Aerospace & fighter jets"
 msgstr ""
 
-#: website/public/index.html:967
+#: website/public/index.html:974
 msgctxt "page:index.html"
 msgid ""
 "A modern fighter is a network of computers that happens to have wings. Fly-"
@@ -16112,18 +16112,18 @@ msgstr ""
 #. {ph3}: </span >
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:975
+#: website/public/index.html:982
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}Fly-by-wire{ph1}{ph2}Avionics buses{ph3}{ph4}Legacy firmware{ph5}"
 msgstr ""
 
-#: website/public/index.html:982
+#: website/public/index.html:989
 msgctxt "page:index.html"
 msgid "Radar & electronic systems"
 msgstr ""
 
-#: website/public/index.html:983
+#: website/public/index.html:990
 msgctxt "page:index.html"
 msgid ""
 "Radar is signal processing you can read. Pulse compression, Doppler "
@@ -16138,18 +16138,18 @@ msgstr ""
 #. {ph3}: </span >
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:990
+#: website/public/index.html:997
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}Pulse-Doppler{ph1}{ph2}Waveforms{ph3}{ph4}DSP chains{ph5}"
 msgstr ""
 
-#: website/public/index.html:997
+#: website/public/index.html:1004
 msgctxt "page:index.html"
 msgid "Industrial & energy"
 msgstr ""
 
-#: website/public/index.html:998
+#: website/public/index.html:1005
 msgctxt "page:index.html"
 msgid ""
 "PLC logic, SCADA protocols and control-room HMIs run plants whose "
@@ -16163,18 +16163,18 @@ msgstr ""
 #. {ph3}: </span>
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:1003
+#: website/public/index.html:1010
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}PLC{ph1}{ph2}SCADA{ph3}{ph4}Legacy HMI{ph5}"
 msgstr ""
 
-#: website/public/index.html:1009
+#: website/public/index.html:1016
 msgctxt "page:index.html"
 msgid "Security research"
 msgstr ""
 
-#: website/public/index.html:1010
+#: website/public/index.html:1017
 msgctxt "page:index.html"
 msgid ""
 "Follow a payload through obfuscation, identify the protocol behind a beacon,"
@@ -16187,195 +16187,195 @@ msgstr ""
 #. {ph3}: </span>
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:1015
+#: website/public/index.html:1022
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}Malware{ph1}{ph2}Protocols{ph3}{ph4}Reporting{ph5}"
 msgstr ""
 
-#: website/public/index.html:1020
+#: website/public/index.html:1027
 msgctxt "page:index.html"
 msgid ""
 "Analyse only systems you own or are authorised to examine. The examples "
 "above describe the engineering practice, not a menu of targets."
 msgstr ""
 
-#: website/public/index.html:1032
+#: website/public/index.html:1039
 msgctxt "page:index.html"
 msgid "One toolkit, from a JavaScript bundle to a flight computer."
 msgstr ""
 
-#: website/public/index.html:1033
+#: website/public/index.html:1040
 msgctxt "page:index.html"
 msgid "MCP server · CLI · Coding agent"
 msgstr ""
 
-#: website/public/index.html:1037
+#: website/public/index.html:1044
 msgctxt "page:index.html"
 msgid "A"
 msgstr ""
 
-#: website/public/index.html:1038
+#: website/public/index.html:1045
 msgctxt "page:index.html"
 msgid "Binary & firmware analysis"
 msgstr ""
 
-#: website/public/index.html:1039
+#: website/public/index.html:1046
 msgctxt "page:index.html"
 msgid ""
 "Functions, cross-references, strings, control flow and data structures, read"
 " straight from a compiled image."
 msgstr ""
 
-#: website/public/index.html:1045
+#: website/public/index.html:1052
 msgctxt "page:index.html"
 msgid "B"
 msgstr ""
 
-#: website/public/index.html:1046
+#: website/public/index.html:1053
 msgctxt "page:index.html"
 msgid "Application internals"
 msgstr ""
 
-#: website/public/index.html:1047
+#: website/public/index.html:1054
 msgctxt "page:index.html"
 msgid ""
 "Chromium and Electron processes, JavaScript bundles, IPC channels and the "
 "storage a desktop app leaves behind."
 msgstr ""
 
-#: website/public/index.html:1053
+#: website/public/index.html:1060
 msgctxt "page:index.html"
 msgid "C"
 msgstr ""
 
-#: website/public/index.html:1054
+#: website/public/index.html:1061
 msgctxt "page:index.html"
 msgid "Protocol decoding"
 msgstr ""
 
-#: website/public/index.html:1055
+#: website/public/index.html:1062
 msgctxt "page:index.html"
 msgid ""
 "Capture traffic, diff it against a known-good run and document the fields "
 "nobody wrote down."
 msgstr ""
 
-#: website/public/index.html:1061
+#: website/public/index.html:1068
 msgctxt "page:index.html"
 msgid "D"
 msgstr ""
 
-#: website/public/index.html:1062
+#: website/public/index.html:1069
 msgctxt "page:index.html"
 msgid "Signal & telemetry chains"
 msgstr ""
 
-#: website/public/index.html:1063
+#: website/public/index.html:1070
 msgctxt "page:index.html"
 msgid ""
 "Trace a sample from capture to filtered output, including the constants, "
 "window sizes and tables in between."
 msgstr ""
 
-#: website/public/index.html:1069
+#: website/public/index.html:1076
 msgctxt "page:index.html"
 msgid "E"
 msgstr ""
 
-#: website/public/index.html:1070
+#: website/public/index.html:1077
 msgctxt "page:index.html"
 msgid "Evidence, not guesses"
 msgstr ""
 
-#: website/public/index.html:1071
+#: website/public/index.html:1078
 msgctxt "page:index.html"
 msgid ""
 "Every claim points at a file offset, a symbol, a request or a recorded value"
 " you can check yourself."
 msgstr ""
 
-#: website/public/index.html:1077
+#: website/public/index.html:1084
 msgctxt "page:index.html"
 msgid "F"
 msgstr ""
 
-#: website/public/index.html:1078
+#: website/public/index.html:1085
 msgctxt "page:index.html"
 msgid "Agent-native by design"
 msgstr ""
 
-#: website/public/index.html:1079
+#: website/public/index.html:1086
 msgctxt "page:index.html"
 msgid ""
 "Prompts, tools and skills your coding agent can call directly, so the "
 "investigation stays in the editor."
 msgstr ""
 
-#: website/public/index.html:1092
+#: website/public/index.html:1099
 msgctxt "page:index.html"
 msgid "Point. Ask. Verify."
 msgstr ""
 
-#: website/public/index.html:1097
+#: website/public/index.html:1104
 msgctxt "page:index.html"
 msgid "Step 01"
 msgstr ""
 
-#: website/public/index.html:1098
+#: website/public/index.html:1105
 msgctxt "page:index.html"
 msgid "Point Tensor at the target"
 msgstr ""
 
-#: website/public/index.html:1099
+#: website/public/index.html:1106
 msgctxt "page:index.html"
 msgid ""
 "Install it once and connect it to the coding agent you already use. Then "
 "hand over an app, a binary or a capture."
 msgstr ""
 
-#: website/public/index.html:1105
+#: website/public/index.html:1112
 msgctxt "page:index.html"
 msgid "Step 02"
 msgstr ""
 
-#: website/public/index.html:1106
+#: website/public/index.html:1113
 msgctxt "page:index.html"
 msgid "Ask the question you actually have"
 msgstr ""
 
-#: website/public/index.html:1107
+#: website/public/index.html:1114
 msgctxt "page:index.html"
 msgid ""
 "“How does this export work?” “Where does this timing constant come from?” "
 "The agent reads the code and answers with evidence."
 msgstr ""
 
-#: website/public/index.html:1114
+#: website/public/index.html:1121
 msgctxt "page:index.html"
 msgid "Step 03"
 msgstr ""
 
-#: website/public/index.html:1115
+#: website/public/index.html:1122
 msgctxt "page:index.html"
 msgid "Verify and rebuild"
 msgstr ""
 
-#: website/public/index.html:1116
+#: website/public/index.html:1123
 msgctxt "page:index.html"
 msgid ""
 "Check the cited offsets and values, then write the replacement or the report"
 " knowing what the original really did."
 msgstr ""
 
-#: website/public/index.html:1123
+#: website/public/index.html:1130
 msgctxt "page:index.html"
 msgid "Install in one command"
 msgstr ""
 
 #. {ph0}: <a href="get-started/">
 #. {ph1}: </a>
-#: website/public/index.html:1135
+#: website/public/index.html:1142
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -16385,13 +16385,13 @@ msgstr ""
 
 #. {ph0}: <a href="first-investigation/" >
 #. {ph1}: </a >
-#: website/public/index.html:1140
+#: website/public/index.html:1147
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "Prefer to read first? {ph0}Walk through a first investigation{ph1}."
 msgstr ""
 
-#: website/public/index.html:1155
+#: website/public/index.html:1162
 msgctxt "page:index.html"
 msgid "Investigations, methods and examples."
 msgstr ""
@@ -16404,7 +16404,7 @@ msgstr ""
 #. {ph5}: </span >
 #. {ph6}: <span class="cp-read-arrow" aria-hidden="true">
 #. {ph7}: </span>
-#: website/public/index.html:1158
+#: website/public/index.html:1165
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -16420,7 +16420,7 @@ msgstr ""
 #. {ph5}: </span >
 #. {ph6}: <span class="cp-read-arrow" aria-hidden="true">
 #. {ph7}: </span>
-#: website/public/index.html:1166
+#: website/public/index.html:1173
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -16436,7 +16436,7 @@ msgstr ""
 #. {ph5}: </span >
 #. {ph6}: <span class="cp-read-arrow" aria-hidden="true">
 #. {ph7}: </span>
-#: website/public/index.html:1175
+#: website/public/index.html:1182
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -16452,7 +16452,7 @@ msgstr ""
 #. {ph5}: </span >
 #. {ph6}: <span class="cp-read-arrow" aria-hidden="true">
 #. {ph7}: </span>
-#: website/public/index.html:1184
+#: website/public/index.html:1191
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -16460,19 +16460,19 @@ msgid ""
 "you do not know where to start.{ph5} {ph6}↗{ph7}"
 msgstr ""
 
-#: website/public/index.html:1200
+#: website/public/index.html:1207
 msgctxt "page:index.html"
 msgid "Bring the system you cannot open."
 msgstr ""
 
-#: website/public/index.html:1201
+#: website/public/index.html:1208
 msgctxt "page:index.html"
 msgid ""
 "Tensor is open source, runs on your machine and answers to your agent. Start"
 " with something small and see how far the code takes you."
 msgstr ""
 
-#: website/public/index.html:1208
+#: website/public/index.html:1215
 msgctxt "page:index.html"
 msgid "View the source"
 msgstr ""
@@ -16507,7 +16507,7 @@ msgstr ""
 #: website/public/guides/javascript/index.html:131
 #: website/public/guides/native/index.html:131
 #: website/public/guides/rl-environments/index.html:131
-#: website/public/index.html:134 website/public/prompts/index.html:131
+#: website/public/index.html:136 website/public/prompts/index.html:131
 #: website/public/showcase/aegis/index.html:132
 #: website/public/showcase/ctf/index.html:131
 #: website/public/showcase/dx-ball/index.html:131
@@ -16614,30 +16614,30 @@ msgctxt "page:agents/index.html"
 msgid "Back to top"
 msgstr ""
 
-#: website/public/index.html:254
+#: website/public/index.html:261
 msgctxt "page:index.html"
 msgid "Your agent already has the tools."
 msgstr ""
 
-#: website/public/index.html:255
+#: website/public/index.html:262
 msgctxt "page:index.html"
 msgid "MCP server · Plugin · 15 clients"
 msgstr ""
 
 #. {ph0}: <a href="agents/" data-agents-arc-more>
 #. {ph1}: </a>
-#: website/public/index.html:906
+#: website/public/index.html:913
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}Every agent, with the setup for each{ph1}"
 msgstr ""
 
-#: website/public/index.html:1154
+#: website/public/index.html:1161
 msgctxt "page:index.html"
 msgid "05 / Reading"
 msgstr ""
 
-#: website/public/index.html:1199
+#: website/public/index.html:1206
 msgctxt "page:index.html"
 msgid "06 / Start"
 msgstr ""
@@ -16647,7 +16647,7 @@ msgstr ""
 #. {ph2}: <span>
 #. {ph3}: </span>
 #: website/public/agents/index.html:245 website/public/agents/index.html:287
-#: website/public/index.html:272 website/public/index.html:314
+#: website/public/index.html:279 website/public/index.html:321
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}MCP{ph1}{ph2}Plugin{ph3}"
@@ -16655,13 +16655,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:281 website/public/index.html:308
+#: website/public/agents/index.html:281 website/public/index.html:315
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Claude Code{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:282 website/public/index.html:309
+#: website/public/agents/index.html:282 website/public/index.html:316
 msgctxt "shared"
 msgid ""
 "Tensor registers as an MCP server, and the Claude Code plugin adds Tensor's "
@@ -16675,27 +16675,27 @@ msgstr ""
 #: website/public/agents/index.html:619 website/public/agents/index.html:661
 #: website/public/agents/index.html:703 website/public/agents/index.html:745
 #: website/public/agents/index.html:787 website/public/agents/index.html:829
-#: website/public/agents/index.html:871 website/public/index.html:310
-#: website/public/index.html:352 website/public/index.html:394
-#: website/public/index.html:436 website/public/index.html:478
-#: website/public/index.html:520 website/public/index.html:562
-#: website/public/index.html:604 website/public/index.html:646
-#: website/public/index.html:688 website/public/index.html:730
-#: website/public/index.html:772 website/public/index.html:814
-#: website/public/index.html:856 website/public/index.html:898
+#: website/public/agents/index.html:871 website/public/index.html:317
+#: website/public/index.html:359 website/public/index.html:401
+#: website/public/index.html:443 website/public/index.html:485
+#: website/public/index.html:527 website/public/index.html:569
+#: website/public/index.html:611 website/public/index.html:653
+#: website/public/index.html:695 website/public/index.html:737
+#: website/public/index.html:779 website/public/index.html:821
+#: website/public/index.html:863 website/public/index.html:905
 msgctxt "shared"
 msgid "View setup"
 msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:323 website/public/index.html:350
+#: website/public/agents/index.html:323 website/public/index.html:357
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}OpenAI Codex{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:324 website/public/index.html:351
+#: website/public/agents/index.html:324 website/public/index.html:358
 msgctxt "shared"
 msgid ""
 "Setup writes Tensor's server entry and the matching workflow files Codex "
@@ -16706,7 +16706,7 @@ msgstr ""
 #. {ph1}: </span>
 #. {ph2}: <span>
 #. {ph3}: </span>
-#: website/public/agents/index.html:329 website/public/index.html:356
+#: website/public/agents/index.html:329 website/public/index.html:363
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}MCP{ph1}{ph2}Marketplace{ph3}"
@@ -16714,13 +16714,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:365 website/public/index.html:392
+#: website/public/agents/index.html:365 website/public/index.html:399
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Cursor{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:366 website/public/index.html:393
+#: website/public/agents/index.html:366 website/public/index.html:400
 msgctxt "shared"
 msgid ""
 "Install from the Cursor Marketplace or register the local server, then work "
@@ -16729,13 +16729,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:407 website/public/index.html:434
+#: website/public/agents/index.html:407 website/public/index.html:441
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Gemini CLI{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:408 website/public/index.html:435
+#: website/public/agents/index.html:408 website/public/index.html:442
 msgctxt "shared"
 msgid ""
 "A local MCP registration lets Gemini CLI call Tensor's analysis tools "
@@ -16744,13 +16744,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:449 website/public/index.html:476
+#: website/public/agents/index.html:449 website/public/index.html:483
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}GitHub Copilot CLI{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:450 website/public/index.html:477
+#: website/public/agents/index.html:450 website/public/index.html:484
 msgctxt "shared"
 msgid ""
 "Setup adds the MCP entry Copilot CLI reads, with Tensor's instructions "
@@ -16759,13 +16759,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:491 website/public/index.html:518
+#: website/public/agents/index.html:491 website/public/index.html:525
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}VS Code{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:492 website/public/index.html:519
+#: website/public/agents/index.html:492 website/public/index.html:526
 msgctxt "shared"
 msgid ""
 "Connect Tensor through the editor's MCP support and keep the evidence in the"
@@ -16774,13 +16774,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:533 website/public/index.html:560
+#: website/public/agents/index.html:533 website/public/index.html:567
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Windsurf{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:534 website/public/index.html:561
+#: website/public/agents/index.html:534 website/public/index.html:568
 msgctxt "shared"
 msgid ""
 "Tensor appears as a local server inside Windsurf's agent panel, ready for "
@@ -16789,13 +16789,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:575 website/public/index.html:602
+#: website/public/agents/index.html:575 website/public/index.html:609
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Cline{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:576 website/public/index.html:603
+#: website/public/agents/index.html:576 website/public/index.html:610
 msgctxt "shared"
 msgid ""
 "Works with the Cline CLI and its VS Code, Cursor and Windsurf integrations."
@@ -16803,13 +16803,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:617 website/public/index.html:644
+#: website/public/agents/index.html:617 website/public/index.html:651
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}OpenCode{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:618 website/public/index.html:645
+#: website/public/agents/index.html:618 website/public/index.html:652
 msgctxt "shared"
 msgid ""
 "Setup adds Tensor's server and workflow instructions to OpenCode's own "
@@ -16818,13 +16818,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:659 website/public/index.html:686
+#: website/public/agents/index.html:659 website/public/index.html:693
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Zed{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:660 website/public/index.html:687
+#: website/public/agents/index.html:660 website/public/index.html:694
 msgctxt "shared"
 msgid ""
 "Register the server once in Zed's agent panel and Tensor stays one call "
@@ -16833,13 +16833,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:701 website/public/index.html:728
+#: website/public/agents/index.html:701 website/public/index.html:735
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Qwen Code{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:702 website/public/index.html:729
+#: website/public/agents/index.html:702 website/public/index.html:736
 msgctxt "shared"
 msgid ""
 "Tensor appears as a local MCP server with the same tool set as every other "
@@ -16848,13 +16848,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:743 website/public/index.html:770
+#: website/public/agents/index.html:743 website/public/index.html:777
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Kimi Code{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:744 website/public/index.html:771
+#: website/public/agents/index.html:744 website/public/index.html:778
 msgctxt "shared"
 msgid ""
 "A local MCP registration plus Tensor's workflow guidance, written during "
@@ -16863,13 +16863,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:785 website/public/index.html:812
+#: website/public/agents/index.html:785 website/public/index.html:819
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Grok Build{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:786 website/public/index.html:813
+#: website/public/agents/index.html:786 website/public/index.html:820
 msgctxt "shared"
 msgid ""
 "Setup targets Grok Build directly; Grok Bot uses a manual hosted connector."
@@ -16877,13 +16877,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:827 website/public/index.html:854
+#: website/public/agents/index.html:827 website/public/index.html:861
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Claude Desktop{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:828 website/public/index.html:855
+#: website/public/agents/index.html:828 website/public/index.html:862
 msgctxt "shared"
 msgid ""
 "The desktop client points at the same local server, so no terminal is "
@@ -16892,100 +16892,100 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:869 website/public/index.html:896
+#: website/public/agents/index.html:869 website/public/index.html:903
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}LM Studio{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:870 website/public/index.html:897
+#: website/public/agents/index.html:870 website/public/index.html:904
 msgctxt "shared"
 msgid ""
 "Register Tensor's server with LM Studio and run the whole loop against a "
 "local model."
 msgstr ""
 
-#: website/public/agents/index.html:246 website/public/index.html:273
+#: website/public/agents/index.html:246 website/public/index.html:280
 msgctxt "shared"
 msgid "Set up Tensor with Claude Code"
 msgstr ""
 
-#: website/public/agents/index.html:288 website/public/index.html:315
+#: website/public/agents/index.html:288 website/public/index.html:322
 msgctxt "shared"
 msgid "Set up Tensor with OpenAI Codex"
 msgstr ""
 
-#: website/public/agents/index.html:330 website/public/index.html:357
+#: website/public/agents/index.html:330 website/public/index.html:364
 msgctxt "shared"
 msgid "Set up Tensor with Cursor"
 msgstr ""
 
-#: website/public/agents/index.html:372 website/public/index.html:399
+#: website/public/agents/index.html:372 website/public/index.html:406
 msgctxt "shared"
 msgid "Set up Tensor with Gemini CLI"
 msgstr ""
 
-#: website/public/agents/index.html:414 website/public/index.html:441
+#: website/public/agents/index.html:414 website/public/index.html:448
 msgctxt "shared"
 msgid "Set up Tensor with GitHub Copilot CLI"
 msgstr ""
 
-#: website/public/agents/index.html:456 website/public/index.html:483
+#: website/public/agents/index.html:456 website/public/index.html:490
 msgctxt "shared"
 msgid "Set up Tensor with VS Code"
 msgstr ""
 
-#: website/public/agents/index.html:498 website/public/index.html:525
+#: website/public/agents/index.html:498 website/public/index.html:532
 msgctxt "shared"
 msgid "Set up Tensor with Windsurf"
 msgstr ""
 
-#: website/public/agents/index.html:540 website/public/index.html:567
+#: website/public/agents/index.html:540 website/public/index.html:574
 msgctxt "shared"
 msgid "Set up Tensor with Cline"
 msgstr ""
 
-#: website/public/agents/index.html:582 website/public/index.html:609
+#: website/public/agents/index.html:582 website/public/index.html:616
 msgctxt "shared"
 msgid "Set up Tensor with OpenCode"
 msgstr ""
 
-#: website/public/agents/index.html:624 website/public/index.html:651
+#: website/public/agents/index.html:624 website/public/index.html:658
 msgctxt "shared"
 msgid "Set up Tensor with Zed"
 msgstr ""
 
-#: website/public/agents/index.html:666 website/public/index.html:693
+#: website/public/agents/index.html:666 website/public/index.html:700
 msgctxt "shared"
 msgid "Set up Tensor with Qwen Code"
 msgstr ""
 
-#: website/public/agents/index.html:708 website/public/index.html:735
+#: website/public/agents/index.html:708 website/public/index.html:742
 msgctxt "shared"
 msgid "Set up Tensor with Kimi Code"
 msgstr ""
 
-#: website/public/agents/index.html:750 website/public/index.html:777
+#: website/public/agents/index.html:750 website/public/index.html:784
 msgctxt "shared"
 msgid "Set up Tensor with Grok Build"
 msgstr ""
 
-#: website/public/agents/index.html:792 website/public/index.html:819
+#: website/public/agents/index.html:792 website/public/index.html:826
 msgctxt "shared"
 msgid "Set up Tensor with Claude Desktop"
 msgstr ""
 
-#: website/public/agents/index.html:834 website/public/index.html:861
+#: website/public/agents/index.html:834 website/public/index.html:868
 msgctxt "shared"
 msgid "Set up Tensor with LM Studio"
 msgstr ""
 
-#: website/public/index.html:253
+#: website/public/index.html:260
 msgctxt "page:index.html"
 msgid "01 / Agents"
 msgstr ""
 
-#: website/public/index.html:257
+#: website/public/index.html:264
 msgctxt "page:index.html"
 msgid ""
 "Tensor runs on your machine and speaks MCP, so the agent you already work in"
@@ -16993,39 +16993,52 @@ msgid ""
 "Drag the shelf to find yours."
 msgstr ""
 
-#: website/public/index.html:904
+#: website/public/index.html:911
 msgctxt "page:index.html"
 msgid "Drag to spin · arrow keys to browse"
 msgstr ""
 
-#: website/public/index.html:915
+#: website/public/index.html:922
 msgctxt "page:index.html"
 msgid "02 / Impact"
 msgstr ""
 
-#: website/public/index.html:1031
+#: website/public/index.html:1038
 msgctxt "page:index.html"
 msgid "03 / Toolkit"
 msgstr ""
 
-#: website/public/index.html:1091
+#: website/public/index.html:1098
 msgctxt "page:index.html"
 msgid "04 / Workflow"
 msgstr ""
 
-#: website/public/index.html:263
+#: website/public/index.html:270
 msgctxt "page:index.html"
 msgid "Supported agents. Drag, scroll, or use the arrow keys to browse."
 msgstr ""
 
-#. {ph0}: <br />
-#. {ph1}: <span class="cp-h1-outline">
+#. {ph0}: <span class="cp-line" >
+#. {ph1}: <span class="cp-line-in">
 #. {ph2}: </span>
-#: website/public/index.html:219
+#. {ph3}: </span >
+#. {ph4}: <span class="cp-line" >
+#. {ph5}: <span class="cp-line-in" >
+#. {ph6}: <span class="cp-h1-outline">
+#. {ph7}: </span>
+#. {ph8}: </span >
+#. {ph9}: </span >
+#: website/public/index.html:221
 #, python-brace-format
 msgctxt "page:index.html"
-msgid "Make the unknown{ph0} {ph1}knowable.{ph2}"
+msgid ""
+"{ph0}{ph1}Make the unknown{ph2}{ph3}{ph4}{ph5}{ph6}knowable.{ph7}{ph8}{ph9}"
 msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid "Make the unknown{ph0} {ph1}knowable.{ph2}"
+#~ msgstr ""
 
 #, python-brace-format
 #~ msgctxt "page:index.html"

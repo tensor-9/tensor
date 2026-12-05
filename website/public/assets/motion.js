@@ -106,8 +106,17 @@ function initializeCursor() {
 /* Headline reveals ------------------------------------------------------ */
 
 function initializeTextReveals() {
-  const elements = document.querySelectorAll(
-    ".cp-hero h1, .cp-sec-head h2, .cp-cta h2, .cp-hero .cp-lede",
+  // The intro already owns the hero's lines and lede; splitting its words as
+  // well would animate the same text twice.
+  const introOwnsHero =
+    window.gsap !== undefined &&
+    document.documentElement.classList.contains("mo-intro");
+  const elements = [
+    ...document.querySelectorAll(
+      ".cp-hero h1, .cp-sec-head h2, .cp-cta h2, .cp-hero .cp-lede",
+    ),
+  ].filter(
+    (element) => !(introOwnsHero && element.closest(".cp-hero") !== null),
   );
   if (elements.length === 0 || typeof IntersectionObserver !== "function") {
     return;
@@ -355,31 +364,144 @@ function initializeDitherHero() {
 /* Entrance -------------------------------------------------------------- */
 
 function initializeEntrance() {
-  // Only the landing page gets the wipe; inner pages open straight away.
+  // Only the landing page opens on the intro, and only when intro-arm.js armed
+  // it before the first paint: inner pages arrive straight away.
   if (document.querySelector(".cp-hero") === null) return;
-  let seen = false;
-  try {
-    seen = window.sessionStorage.getItem("tensor-entrance") === "seen";
-    window.sessionStorage.setItem("tensor-entrance", "seen");
-  } catch {
-    // Without storage the wipe simply runs once per page load.
+  if (!document.documentElement.classList.contains("mo-intro")) return;
+
+  const release = () => document.documentElement.classList.remove("mo-intro");
+  const gsap = window.gsap;
+  if (gsap === undefined || reduceMotion.matches) {
+    release();
+    return;
   }
-  if (seen || reduceMotion.matches) return;
 
-  const boot = document.createElement("div");
-  boot.className = "mo-boot";
-  boot.setAttribute("aria-hidden", "true");
-  boot.innerHTML =
-    '<p class="mo-boot-label">Tensor RE Tool</p><span class="mo-boot-bar"></span>';
-  document.body.append(boot);
-  document.documentElement.classList.add("mo-booting");
+  const panel = document.createElement("div");
+  panel.className = "mo-intro";
+  panel.setAttribute("aria-hidden", "true");
+  panel.innerHTML =
+    '<div class="mo-intro-pane mo-intro-pane-top"></div>' +
+    '<div class="mo-intro-pane mo-intro-pane-bottom"></div>' +
+    '<div class="mo-intro-mark">' +
+    '<span class="mo-intro-word">Tensor</span>' +
+    '<span class="mo-intro-rule"></span>' +
+    "</div>";
+  document.body.append(panel);
 
-  window.requestAnimationFrame(() => boot.classList.add("is-running"));
-  window.setTimeout(() => {
-    boot.classList.add("is-leaving");
-    document.documentElement.classList.remove("mo-booting");
-  }, 900);
-  window.setTimeout(() => boot.remove(), 1900);
+  const mark = panel.querySelector(".mo-intro-mark");
+  const rule = panel.querySelector(".mo-intro-rule");
+  const top = panel.querySelector(".mo-intro-pane-top");
+  const bottom = panel.querySelector(".mo-intro-pane-bottom");
+  const hero = document.querySelector(".cp-hero");
+  const lines = hero.querySelectorAll(".cp-line-in");
+  const eyebrow = hero.querySelector(".cp-eyebrow");
+  const lede = hero.querySelector(".cp-lede");
+  const ticker = hero.querySelector(".cp-ticker");
+  const headerItems = [...document.querySelectorAll(".header-inner > *")];
+  const actions = [...hero.querySelectorAll(".cp-actions > *")];
+  const entrance = [...headerItems, eyebrow, lede, ...actions, ticker];
+
+  // The curtain draws its mark, then opens in two halves while the page's
+  // own layers rise behind it, so the reveal never reads as a loading screen.
+  gsap
+    .timeline({
+      defaults: { ease: "power3.out" },
+      onComplete: () => {
+        gsap.set([...entrance, ...lines], {
+          clearProps: "opacity,transform",
+        });
+        panel.remove();
+        release();
+      },
+    })
+    .fromTo(mark, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.5 }, 0)
+    .fromTo(
+      rule,
+      { scaleX: 0 },
+      { scaleX: 1, duration: 0.7, ease: "power3.inOut" },
+      0.05,
+    )
+    .to(mark, { opacity: 0, y: -10, duration: 0.4, ease: "power2.in" }, 0.62)
+    .to(top, { yPercent: -100, duration: 0.9, ease: "power4.inOut" }, 0.82)
+    .to(bottom, { yPercent: 100, duration: 0.9, ease: "power4.inOut" }, 0.82)
+    .fromTo(
+      headerItems,
+      { opacity: 0, y: 12 },
+      { opacity: 1, y: 0, duration: 0.7, stagger: 0.06 },
+      0.92,
+    )
+    .fromTo(
+      eyebrow,
+      { opacity: 0, y: 10 },
+      { opacity: 1, y: 0, duration: 0.6 },
+      1,
+    )
+    .fromTo(
+      lines,
+      { opacity: 0, yPercent: 112 },
+      {
+        opacity: 1,
+        yPercent: 0,
+        duration: 1,
+        stagger: 0.1,
+        ease: "power4.out",
+      },
+      1.05,
+    )
+    .fromTo(
+      [lede, ...actions],
+      { opacity: 0, y: 16 },
+      { opacity: 1, y: 0, duration: 0.7, stagger: 0.08 },
+      1.35,
+    )
+    .fromTo(
+      ticker,
+      { opacity: 0, y: 10 },
+      { opacity: 1, y: 0, duration: 0.7 },
+      1.5,
+    );
+}
+
+/* Carousel entrance ------------------------------------------------------ */
+
+function initializeShelfEntrance() {
+  const arc = document.querySelector("[data-agents-arc]");
+  if (arc === null || window.gsap === undefined || reduceMotion.matches) return;
+  if (typeof IntersectionObserver !== "function") return;
+
+  const gsap = window.gsap;
+  let shown = false;
+  const show = () => {
+    if (shown) return;
+    shown = true;
+    gsap.fromTo(
+      arc,
+      { opacity: 0, y: 28 },
+      {
+        opacity: 1,
+        y: 0,
+        duration: 1,
+        ease: "power3.out",
+        onComplete: () => gsap.set(arc, { clearProps: "opacity,transform" }),
+      },
+    );
+  };
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      if (!entries.some((entry) => entry.isIntersecting)) return;
+      observer.disconnect();
+      // The arc clones its cards before its first render; start from the
+      // finished shelf so the clones do not pop in on their own.
+      const settle = (frames) => {
+        if (arc.classList.contains("is-ready") || frames > 120) show();
+        else window.requestAnimationFrame(() => settle(frames + 1));
+      };
+      settle(0);
+    },
+    { threshold: 0.15 },
+  );
+  observer.observe(arc);
 }
 
 /* Page transitions ------------------------------------------------------ */
@@ -1006,6 +1128,7 @@ ready(() => {
   initializeCursor();
   if (reduceMotion.matches) return;
   initializeEntrance();
+  initializeShelfEntrance();
   initializeTextReveals();
   initializeDitherHero();
   initializeMagnetic();

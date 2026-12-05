@@ -1,6 +1,8 @@
 // Progressive reveal for the landing page. Content is visible without JS.
-const sections = document.querySelectorAll(
-  ".cp-section, .cp-cta, .cp-hero-foot",
+// The hero and the shelf carry their own entrance animations, so the generic
+// reveal leaves them alone rather than fading the same content twice.
+const sections = [...document.querySelectorAll(".cp-section, .cp-cta")].filter(
+  (section) => section.querySelector("[data-agents-arc]") === null,
 );
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 

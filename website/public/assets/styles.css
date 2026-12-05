@@ -3542,6 +3542,18 @@ h4 {
   letter-spacing: -0.035em;
   text-transform: uppercase;
 }
+/* Each headline line rises out of its own mask, so the reveal never moves the
+   line boxes: the padding is cancelled by the negative margin. */
+.cp-line {
+  display: block;
+  overflow: hidden;
+  padding-block-end: 0.12em;
+  margin-block-end: -0.12em;
+}
+.cp-line-in {
+  display: block;
+  will-change: transform;
+}
 .cp-h1-outline {
   color: transparent;
   -webkit-text-stroke: 1px var(--ink);
@@ -4065,51 +4077,60 @@ h4 {
   );
 }
 
-/* Entrance wipe. */
-.mo-boot {
+/* Page-load intro. The panel is fixed, so nothing here can move the document;
+   the armed state hides content with opacity only, never with display or
+   height, and the timer in intro-arm.js always releases it. */
+html.mo-intro .header-inner > *,
+html.mo-intro .cp-hero .cp-eyebrow,
+html.mo-intro .cp-hero .cp-lede,
+html.mo-intro .cp-hero .cp-actions > *,
+html.mo-intro .cp-hero .cp-ticker,
+html.mo-intro .cp-line-in {
+  opacity: 0;
+}
+.mo-intro {
   position: fixed;
   inset: 0;
-  z-index: 9999;
-  display: grid;
-  align-content: end;
-  gap: 0.9rem;
-  padding: 2rem;
-  background: var(--page);
-  transition: transform 0.7s cubic-bezier(0.76, 0, 0.24, 1);
-}
-.mo-boot.is-leaving {
-  transform: translateY(-101%);
-}
-.mo-boot-label {
-  margin: 0;
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-.mo-boot-bar {
-  display: block;
-  block-size: 1px;
-  inline-size: 100%;
-  background: var(--line);
-  position: relative;
+  z-index: 9998;
   overflow: hidden;
+  pointer-events: none;
 }
-.mo-boot-bar::after {
-  content: "";
+.mo-intro-pane {
   position: absolute;
-  inset-block: 0;
-  inset-inline-start: 0;
-  inline-size: 0%;
-  background: var(--ink);
-  transition: inline-size 0.9s cubic-bezier(0.4, 0, 0.2, 1);
+  inset-inline: 0;
+  block-size: 50.2%;
+  background: var(--page);
 }
-.mo-boot.is-running .mo-boot-bar::after {
-  inline-size: 100%;
+.mo-intro-pane-top {
+  inset-block-start: 0;
+  border-block-end: 1px solid var(--line);
 }
-html.mo-booting {
-  overflow: hidden;
+.mo-intro-pane-bottom {
+  inset-block-end: 0;
+  border-block-start: 1px solid var(--line);
+}
+.mo-intro-mark {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 0.85rem;
+}
+.mo-intro-word {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.44em;
+  text-transform: uppercase;
+  text-indent: 0.44em;
+  color: var(--ink);
+}
+.mo-intro-rule {
+  display: block;
+  inline-size: 8.5rem;
+  block-size: 1px;
+  background: var(--line);
+  transform-origin: left center;
 }
 
 /* Magnetic pull on primary buttons. */
@@ -4126,7 +4147,7 @@ html.mo-booting {
     transform: none;
     transition: none;
   }
-  .mo-boot {
+  .mo-intro {
     display: none;
   }
   .mo-dither {
