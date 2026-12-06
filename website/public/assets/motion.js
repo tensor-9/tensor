@@ -1098,17 +1098,23 @@ function initializeAgentArchive() {
         targetY = (x - 0.5) * 14;
         cover.style.setProperty("--glare-x", `${(x * 100).toFixed(1)}%`);
         cover.style.setProperty("--glare-y", `${(y * 100).toFixed(1)}%`);
+        // The cover art drifts a few pixels against the pointer, which gives
+        // the frame some depth behind the glass.
+        cover.style.setProperty("--art-x", `${((0.5 - x) * 6).toFixed(2)}px`);
+        cover.style.setProperty("--art-y", `${((0.5 - y) * 6).toFixed(2)}px`);
         cover.style.setProperty("--tilt-scale", "1.03");
         schedule();
       },
       { passive: true },
     );
     cover.addEventListener("pointerleave", () => {
-      targetX = 0;
-      targetY = 0;
-      cover.style.setProperty("--tilt-scale", "1");
-      schedule();
-    });
+        targetX = 0;
+        targetY = 0;
+        cover.style.setProperty("--tilt-scale", "1");
+        cover.style.setProperty("--art-x", "0px");
+        cover.style.setProperty("--art-y", "0px");
+        schedule();
+      });
   });
 }
 
