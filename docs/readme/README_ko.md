@@ -1,51 +1,37 @@
 <div align="center">
 
+<img src="../assets/tensor-readme-hero.svg" alt="Tensor: reverse engineering for your coding agent" width="1200" />
+
 [English](../../README.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · **한국어** · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · [Bahasa Indonesia](README_id.md) · [Italiano](README_it.md)
 · [Ελληνικά](README_el.md) · [മലയാളം](README_ml.md) · [Roman Urdu](README_ur-Latn.md) · [Română](README_ro.md) · [Български](README_bg.md)
 
-# Tensor: 무엇이든 리버스 엔지니어링
+# Tensor: 리버스 엔지니어링 툴킷
 
-### 하나의 MCP로 바이너리, 애플리케이션, 런타임 동작을 리버스 엔지니어링합니다.
+### 바이너리, 앱, 실행 중인 프로세스를 에이전트에서 살펴보고 모든 답의 근거를 확인하세요.
 
-**마음에 드는 기능을 발견했다면, 바이너리 수준까지 작동 원리를 이해하세요.**
-
-[![npm version](https://img.shields.io/npm/v/tensor-agents?style=flat-square&color=cb3837)](https://www.npmjs.com/package/tensor-agents)
-[![MCP tool catalog](https://img.shields.io/badge/MCP-tool_catalog-5c4ee5?style=flat-square)](../reference/mcp-contracts.md#generated-catalog)
-[![Node.js requirements](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#current-status)
-[![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
-[![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
+[npm](https://www.npmjs.com/package/tensor-agents) · [tool catalog](../reference/mcp-contracts.md#generated-catalog) · [Node.js](#current-status) · [skills.sh](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering) · [MIT](../../LICENSE)
 
 **[웹사이트](https://tensor-9.github.io/tensor/ko/) · [가이드](https://tensor-9.github.io/tensor/ko/guides/) · [사례](https://tensor-9.github.io/tensor/ko/showcase/)**
 
-[빠른 시작](#빠른-시작) · [Tensor의 작동 방식](#tensor의-작동-방식) · [분석할 수 있는 대상](#분석할-수-있는-대상) · [사례](#사례) · [RL 환경 만들기](#build-rl-environments) · [자주 묻는 질문](#자주-묻는-질문) · [문서](#문서)
+[빠른 시작](#빠른-시작) · [세션 진행 방식](#tensor의-작동-방식) · [지원 대상과 형식](#분석할-수-있는-대상) · [사례 연구](#사례) · [에이전트 환경](#build-rl-environments) · [자주 묻는 질문](#자주-묻는-질문) · [문서](#문서)
 
 <code>npx tensor-agents setup</code>
 
 </div>
 
 > [!IMPORTANT]
-> Tensor 공식 배포처: [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/), [tensor-agents](https://www.npmjs.com/package/tensor-agents) (npm).
-> 이 공식 배포처에서 제공하는 설치 및 릴리스 링크를 이용하세요. 비슷한 저장소 이름이나 복사된 README만으로는 공식 배포 파일인지 확인할 수 없습니다.
-
-<div align="center">
-
-<br />
-
-<img src="../assets/tensor-hopper-analysis.png" alt="Tensor가 Hopper 안에서 분석 브리지를 실행해 네이티브 바이너리를 검사하는 모습" width="1200" />
-
-<br />
-
-</div>
+> Tensor는 [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/), [tensor-agents npm 패키지](https://www.npmjs.com/package/tensor-agents)를 통해 배포됩니다.
+> 설치와 업데이트는 위 출처를 이용하세요. 비슷한 저장소 이름이나 복사된 README만으로는 빌드가 공식인지 확인할 수 없습니다.
 
 ---
 
-앱에서 내 제품에도 넣고 싶은 기능을 발견했나요? 에이전트에게 Tensor로 조사해 달라고 요청하세요. 소스 코드가 없어도 앱을 검사하고, 기능의 작동 원리를 설명하고, 근거를 보여 주고, 프로젝트에 맞는 기능을 구현할 수 있습니다.
+이해하고 싶은 프로그램을 에이전트에 맡기세요. Tensor가 대상을 열고 관련 코드를 따라가며 동작, 그 근거가 되는 관찰, 확인하지 못한 부분을 보고합니다.
 
-Tensor는 에이전트를 분석 도구에 연결해 네이티브 바이너리, JavaScript와 Electron 앱, .NET 어셈블리, 웹사이트를 검사할 수 있게 합니다. 터미널에서도 같은 도구를 사용할 수 있습니다. 분석은 로컬에서 실행되며, 결과에는 각 결론의 근거와 한계가 포함됩니다.
+네이티브 바이너리, JavaScript/Electron 번들, .NET 어셈블리, Android 패키지, 펌웨어, 모델 파일, 웹사이트를 MCP 클라이언트나 터미널에서 다룹니다. 모든 분석은 사용자의 컴퓨터에서 실행되며, 각 결과에는 근거와 한계, 남은 질문이 함께 남습니다.
 
-설정 과정은 에이전트에 Tensor를 등록하고 해당 버전에 맞는 워크플로 지침을 설치합니다. 네이티브 분석에는 기존 Hopper, Ghidra, IDA 또는 Kuna 설치를 사용할 수 있습니다. 승인하면 설정 과정에서 Hopper를 설치할 수도 있습니다. 정적 JavaScript 분석에는 네이티브 분석 엔진이 필요하지 않습니다.
+`npx tensor-agents setup`은 Tensor를 에이전트에 등록하고 조사 워크플로를 추가합니다. 네이티브 분석에는 기존 Hopper, Ghidra, IDA, Kuna 설치를 사용하며, 승인하면 설정 과정에서 Hopper를 설치할 수 있습니다. 정적 JavaScript 분석에는 분석 엔진이 전혀 필요하지 않습니다.
 
-> <strong>[Tensor 웹사이트](https://tensor-9.github.io/tensor/ko/)</strong>에서 설정 방법, 그림으로 설명한 가이드, 실제 사례를 확인하세요.
+> 에이전트별 설정, 그림으로 된 안내, 실제 사례는 **[Tensor 사이트](https://tensor-9.github.io/tensor/ko/)** 에서 확인하세요.
 
 ## 빠른 시작
 
@@ -123,17 +109,19 @@ npx tensor-agents@latest setup
 
 설정 변경 사항을 검토하고 에이전트를 다시 시작하세요. 일회성 CLI 작업에는 `npx tensor-agents@latest` 뒤에 필요한 명령을 붙여 실행하세요. Bun을 사용한다면 위 명령의 `npx tensor-agents@latest`를 `bunx tensor-agents@latest`로 바꿔 실행하세요.
 
-## Tensor의 작동 방식
+<a id="tensor의-작동-방식"></a>
 
-에이전트는 MCP를 통해 Tensor를 호출하여 대상을 검사하고 관련 코드를 추적합니다. Tensor는 조사 결과와 근거를 반환합니다. 에이전트는 이를 바탕으로 추가 질문을 하고, 동작을 설명하거나, 구현을 작성하고 테스트합니다. CLI 명령도 같은 워크플로를 사용합니다.
+## 세션 진행 방식
+
+에이전트는 MCP를 통해 로컬 대상에 대한 질문을 Tensor에 보냅니다. Tensor는 설정된 분석 도구로 대상을 조사하고 추적한 뒤 근거와 함께 결과를 돌려주므로, 에이전트는 추가 질문을 하거나 동작을 설명하거나 구현을 작성·테스트할 수 있습니다. CLI도 같은 워크플로를 사용합니다.
 
 ![Tensor 조사 흐름: 에이전트가 로컬 대상에 대해 질문하면 Tensor가 분석 도구로 대상을 검사하고 추적합니다. 에이전트는 반환된 코드, 참조, 확인되지 않은 사항을 이용해 설명하고 구현하고 테스트합니다.](../../website/public/assets/figures/tensor-investigation-flow.svg)
 
 [원본 크기의 그림 열기](../../website/public/assets/figures/tensor-investigation-flow.svg).
 
-<a id="current-status"></a>
+<a id="분석할-수-있는-대상"></a>
 
-## 분석할 수 있는 대상
+## 지원 대상과 형식
 
 Tensor에는 Node.js 22.x(>=22.23.4), 24.x(>=24.22.1) 또는 26+ (>=26.12.1)와 npm이 필요합니다. 추가 도구와 호스트 지원은 대상에 따라 다릅니다.
 
@@ -190,7 +178,9 @@ Tensor에는 Node.js 22.x(>=22.23.4), 24.x(>=24.22.1) 또는 26+ (>=26.12.1)와 
 
 지원하는 네이티브 형식과 호스트는 제공자마다 다릅니다. [Hopper 및 Ghidra 설정](../getting-started/installation.md#hopper), [IDA 가이드](../providers/ida-provider.md)(선택 사항인 네이티브 MCP 브리지 포함), [Kuna](../kuna-provider.md), [실험적 Windows Ghidra 지원](../providers/windows-ghidra-p0.md)을 참고하세요. Ghidra는 [16비트 DOS 분석](../providers/ghidra-dos.md)도 지원합니다. 큰 바이너리를 분석할 때는 `TENSOR_GHIDRA_STARTUP_TIMEOUT_MS` 또는 `TENSOR_HOPPER_STARTUP_TIMEOUT_MS`로 제공자의 시작 제한 시간을 늘리세요. 제공자 선택은 [CLI 가이드](../getting-started/cli.md#choose-a-provider)를 참고하세요. 최신 npm 릴리스 이후 추가된 기능은 [릴리스에서의 사용 가능 여부](../getting-started/installation.md#released-package-and-main)를 확인하세요.
 
-## 사례
+<a id="사례"></a>
+
+## 사례 연구
 
 <a href="https://tensor-9.github.io/tensor/ko/showcase/">
   <picture>
@@ -228,7 +218,7 @@ Tensor로 흥미로운 대상을 분석했다면 알려 주세요. [issue](https
 
 <a id="build-rl-environments"></a>
 
-## RL 환경 만들기
+## 에이전트 환경
 
 원래 앱을 실행하지 않고도 AI 에이전트가 이슈 찾기나 폴더 만들기 같은 작업을 연습할 수 있는 로컬 환경을 만듭니다. 강화 학습(RL)이나 에이전트의 작업 수행 능력 평가에 사용할 수 있습니다.
 
@@ -344,20 +334,6 @@ npx tensor-agents@latest setup
 - [도구 카탈로그](../reference/mcp-contracts.md#generated-catalog): 빌드 시 생성되는 도구, 제공자, CLI 명령 목록.
 
 취약점은 [SECURITY.md](../../SECURITY.md)에 따라 보고하세요.
-
-## 스타 기록
-
-🎉 **GitHub 스타 400,000개, 감사합니다!**
-
-Tensor를 사용하고, 버그를 보고하고, 기능을 요청하고, 빌드를 테스트하고, 수정에 기여해 주신 모든 분께 감사드립니다.
-
-<a href="https://www.star-history.com/?repos=tensor-9%2Ftensor&amp;type=date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-    <img alt="Tensor GitHub 스타 기록" src="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-  </picture>
-</a>
 
 ## 면책 조항
 

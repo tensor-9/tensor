@@ -1,51 +1,37 @@
 <div align="center">
 
+<img src="../assets/tensor-readme-hero.svg" alt="Tensor: reverse engineering for your coding agent" width="1200" />
+
 [English](../../README.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · **Bahasa Indonesia** · [Italiano](README_it.md)
 · [Ελληνικά](README_el.md) · [മലയാളം](README_ml.md) · [Roman Urdu](README_ur-Latn.md) · [Română](README_ro.md) · [Български](README_bg.md)
 
-# Tensor: Rekayasa Balik Apa Pun
+# Tensor: perangkat rekayasa balik
 
-### Satu MCP untuk rekayasa balik pada berbagai biner, aplikasi, dan perilaku saat runtime.
+### Periksa biner, aplikasi, dan proses yang berjalan dari agen Anda, dan lihat bukti di balik setiap jawaban.
 
-**Melihat fitur yang Anda sukai. Pahami cara kerjanya hingga ke tingkat biner.**
-
-[![npm version](https://img.shields.io/npm/v/tensor-agents?style=flat-square&color=cb3837)](https://www.npmjs.com/package/tensor-agents)
-[![MCP tool catalog](https://img.shields.io/badge/MCP-tool_catalog-5c4ee5?style=flat-square)](../reference/mcp-contracts.md#generated-catalog)
-[![Node.js requirements](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#current-status)
-[![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
-[![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
+[npm](https://www.npmjs.com/package/tensor-agents) · [tool catalog](../reference/mcp-contracts.md#generated-catalog) · [Node.js](#current-status) · [skills.sh](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering) · [MIT](../../LICENSE)
 
 **[Situs Web](https://tensor-9.github.io/tensor/id/) · [Panduan](https://tensor-9.github.io/tensor/id/guides/) · [Contoh Penggunaan](https://tensor-9.github.io/tensor/id/showcase/)**
 
-[Mulai Cepat](#mulai-cepat) · [Cara Kerja Tensor](#cara-kerja-tensor) · [Hal yang Dapat Anda Analisis](#hal-yang-dapat-anda-analisis) · [Contoh Penggunaan](#contoh-penggunaan) · [Membangun lingkungan RL](#build-rl-environments) · [FAQ](#faq) · [Dokumentasi](#dokumentasi)
+[Mulai Cepat](#mulai-cepat) · [Alur sebuah sesi](#cara-kerja-tensor) · [Target dan format yang didukung](#hal-yang-dapat-anda-analisis) · [Studi kasus](#contoh-penggunaan) · [Lingkungan untuk agen](#build-rl-environments) · [FAQ](#faq) · [Dokumentasi](#dokumentasi)
 
 <code>npx tensor-agents setup</code>
 
 </div>
 
 > [!IMPORTANT]
-> Sumber resmi Tensor: [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/), [tensor-agents](https://www.npmjs.com/package/tensor-agents) (npm).
-> Gunakan tautan instalasi dan rilis dari sumber resmi ini. Nama repositori yang mirip atau README yang disalin tidak membuktikan bahwa unduhan tersebut resmi.
-
-<div align="center">
-
-<br />
-
-<img src="../assets/tensor-hopper-analysis.png" alt="Tensor menjalankan jembatan analisisnya di dalam Hopper saat memeriksa biner native" width="1200" />
-
-<br />
-
-</div>
+> Tensor diterbitkan melalui [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/), dan [paket npm tensor-agents](https://www.npmjs.com/package/tensor-agents).
+> Pasang dan perbarui hanya dari sumber tersebut. Nama repositori yang mirip atau README yang disalin tidak membuat suatu build menjadi resmi.
 
 ---
 
-Melihat fitur dalam suatu aplikasi yang ingin Anda hadirkan di produk sendiri? Minta agen Anda menyelidikinya menggunakan Tensor. Tensor dapat memeriksa aplikasi tanpa kode sumbernya, menjelaskan cara kerja fitur tersebut, menunjukkan bukti, dan membangun versi untuk proyek Anda.
+Berikan program yang ingin Anda pahami kepada agen Anda. Tensor membukanya, mengikuti kode yang relevan, dan melaporkan perilakunya, pengamatan yang mendasarinya, serta bagian yang tidak dapat dipastikan.
 
-Tensor menghubungkan agen Anda dengan berbagai alat untuk memeriksa biner native, aplikasi JavaScript dan Electron, assembly .NET, serta situs web. Anda juga dapat menggunakan alat yang sama dari terminal. Analisis dijalankan secara lokal, dan hasilnya mencakup bukti serta keterbatasan yang mendasari setiap kesimpulan.
+Tensor bekerja pada biner native, bundel JavaScript dan Electron, assembly .NET, paket Android, firmware, berkas model, dan situs web, dari klien MCP atau terminal. Semuanya berjalan di komputer Anda, dan setiap hasil menyimpan bukti, batasan, dan pertanyaan terbuka yang menghasilkannya.
 
-Proses penyiapan mendaftarkan Tensor ke agen Anda dan memasang instruksi alur kerja yang sesuai. Analisis native dapat menggunakan instalasi Hopper, Ghidra, IDA, atau Kuna yang sudah ada. Proses penyiapan juga dapat memasang Hopper secara opsional setelah mendapatkan persetujuan. Analisis JavaScript statis tidak memerlukan mesin analisis native.
+`npx tensor-agents setup` mendaftarkan Tensor ke agen Anda dan menambahkan alur investigasi. Analisis native memakai pemasangan Hopper, Ghidra, IDA, atau Kuna yang sudah ada, dan penyiapan dapat memasang Hopper dengan persetujuan Anda; analisis statis JavaScript tidak memerlukan mesin analisis sama sekali.
 
-> **[Kunjungi situs web Tensor](https://tensor-9.github.io/tensor/id/)** untuk mendapatkan petunjuk penyiapan, panduan bergambar, dan studi kasus nyata.
+> **[Buka situs Tensor](https://tensor-9.github.io/tensor/id/)** untuk penyiapan per agen, panduan bergambar, dan studi kasus nyata.
 
 ## Mulai Cepat
 
@@ -121,19 +107,19 @@ npx tensor-agents@latest setup
 
 Tinjau perubahan penyiapan dan mulai ulang agen Anda. Untuk menjalankan perintah CLI sekali pakai, gunakan `npx tensor-agents@latest` diikuti dengan perintah yang diinginkan. Dengan Bun, gunakan `bunx tensor-agents@latest` sebagai pengganti `npx tensor-agents@latest`.
 
-## Cara Kerja Tensor
+<a id="cara-kerja-tensor"></a>
 
-Agen Anda memanggil Tensor melalui MCP untuk memeriksa target dan menelusuri kode yang relevan. Tensor mengembalikan temuan beserta bukti pendukungnya. Agen kemudian menggunakan temuan tersebut untuk mengajukan pertanyaan lanjutan, menjelaskan perilaku, atau menulis dan menguji implementasi.
+## Alur sebuah sesi
 
-Perintah CLI menggunakan alur kerja yang sama.
+Agen Anda mengirim pertanyaan tentang target lokal ke Tensor melalui MCP. Tensor memeriksa dan melacak target dengan alat analisis yang dikonfigurasi, lalu mengembalikan temuan beserta buktinya sehingga agen dapat bertanya lanjut, menjelaskan perilaku, atau menulis dan menguji implementasi. CLI memakai alur kerja yang sama.
 
 ![Alur investigasi Tensor: agen Anda menanyakan sesuatu tentang target lokal, Tensor memeriksa dan menelusurinya menggunakan alat analisis, lalu agen menggunakan kode, referensi, dan hal-hal yang belum diketahui dari hasil tersebut untuk menjelaskan, mengimplementasikan, dan menguji.](../../website/public/assets/figures/tensor-investigation-flow.svg)
 
 [Buka ilustrasi dalam ukuran penuh](../../website/public/assets/figures/tensor-investigation-flow.svg).
 
-<a id="current-status"></a>
+<a id="hal-yang-dapat-anda-analisis"></a>
 
-## Hal yang Dapat Anda Analisis
+## Target dan format yang didukung
 
 Tensor memerlukan Node.js 22.x (>=22.23.4), 24.x (>=24.22.1), atau 26+ (>=26.12.1), beserta npm.
 
@@ -200,7 +186,9 @@ Untuk memilih penyedia, lihat [panduan CLI](../getting-started/cli.md#choose-a-p
 
 Periksa [ketersediaan rilis](../getting-started/installation.md#released-package-and-main) untuk mengetahui fitur yang ditambahkan setelah rilis npm terbaru.
 
-## Contoh Penggunaan
+<a id="contoh-penggunaan"></a>
+
+## Studi kasus
 
 <a href="https://tensor-9.github.io/tensor/id/showcase/">
   <picture>
@@ -238,7 +226,7 @@ Jika Anda telah menggunakan Tensor untuk menganalisis sesuatu yang menarik, kami
 
 <a id="build-rl-environments"></a>
 
-## Membangun lingkungan RL
+## Lingkungan untuk agen
 
 Buat lingkungan lokal agar agen AI dapat berlatih tugas seperti mencari issue atau membuat folder tanpa menjalankan aplikasi aslinya. Gunakan untuk pembelajaran penguatan (RL) atau menguji kemampuan agen menyelesaikan tugas.
 
@@ -364,20 +352,6 @@ Untuk mengetahui opsi, prasyarat, dan kontrak hasil secara tepat:
 - [Katalog alat](../reference/mcp-contracts.md#generated-catalog): inventaris alat, penyedia, dan perintah CLI yang dibuat secara otomatis.
 
 Laporkan kerentanan melalui [SECURITY.md](../../SECURITY.md).
-
-## Riwayat Bintang
-
-🎉 **400.000 bintang GitHub, terima kasih!**
-
-Terima kasih kepada semua orang yang menggunakan Tensor, melaporkan bug, meminta fitur, menguji build, dan berkontribusi dalam perbaikan.
-
-<a href="https://www.star-history.com/?repos=tensor-9%2Ftensor&amp;type=date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-    <img alt="Riwayat bintang GitHub Tensor" src="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-  </picture>
-</a>
 
 ## Penafian
 

@@ -1,51 +1,37 @@
 <div align="center">
 
+<img src="../assets/tensor-readme-hero.svg" alt="Tensor: reverse engineering for your coding agent" width="1200" />
+
 [English](../../README.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · **ไทย** · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · [Bahasa Indonesia](README_id.md) · [Italiano](README_it.md)
 · [Ελληνικά](README_el.md) · [മലയാളം](README_ml.md) · [Roman Urdu](README_ur-Latn.md) · [Română](README_ro.md) · [Български](README_bg.md)
 
-# Tensor: Reverse Engineer Anything
+# Tensor: ชุดเครื่องมือรีเวิร์สเอ็นจิเนียริ่ง
 
-### MCP เดียวสำหรับวิศวกรรมย้อนกลับ ทั้งไบนารี แอปพลิเคชัน และพฤติกรรมขณะทำงาน
+### สำรวจไบนารี แอป และโปรเซสที่กำลังทำงานจากเอเจนต์ของคุณ พร้อมหลักฐานเบื้องหลังทุกคำตอบ
 
-**เห็นฟีเจอร์ที่ชอบแล้วอยากรู้ว่าทำงานอย่างไร? เข้าใจได้ลึกถึงระดับไบนารี**
-
-[![npm version](https://img.shields.io/npm/v/tensor-agents?style=flat-square&color=cb3837)](https://www.npmjs.com/package/tensor-agents)
-[![MCP tool catalog](https://img.shields.io/badge/MCP-tool_catalog-5c4ee5?style=flat-square)](../reference/mcp-contracts.md#generated-catalog)
-[![Node.js requirements](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#current-status)
-[![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
-[![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
+[npm](https://www.npmjs.com/package/tensor-agents) · [tool catalog](../reference/mcp-contracts.md#generated-catalog) · [Node.js](#current-status) · [skills.sh](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering) · [MIT](../../LICENSE)
 
 **[เว็บไซต์](https://tensor-9.github.io/tensor/th/) · [คู่มือ](https://tensor-9.github.io/tensor/th/guides/) · [ตัวอย่างการใช้งาน](https://tensor-9.github.io/tensor/th/showcase/)**
 
-[เริ่มต้นอย่างรวดเร็ว](#เริ่มต้นอย่างรวดเร็ว) · [Tensor ทำงานอย่างไร](#tensor-ทำงานอย่างไร) · [สิ่งที่วิเคราะห์ได้](#สิ่งที่วิเคราะห์ได้) · [ตัวอย่างการใช้งาน](#ตัวอย่างการใช้งาน) · [สร้างสภาพแวดล้อม RL](#build-rl-environments) · [คำถามที่พบบ่อย](#คำถามที่พบบ่อย) · [เอกสาร](#เอกสาร)
+[เริ่มต้นอย่างรวดเร็ว](#เริ่มต้นอย่างรวดเร็ว) · [ลำดับของเซสชัน](#tensor-ทำงานอย่างไร) · [เป้าหมายและรูปแบบที่รองรับ](#สิ่งที่วิเคราะห์ได้) · [กรณีศึกษา](#ตัวอย่างการใช้งาน) · [สภาพแวดล้อมสำหรับเอเจนต์](#build-rl-environments) · [คำถามที่พบบ่อย](#คำถามที่พบบ่อย) · [เอกสาร](#เอกสาร)
 
 <code>npx tensor-agents setup</code>
 
 </div>
 
 > [!IMPORTANT]
-> แหล่งทางการของ Tensor: [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/), [tensor-agents](https://www.npmjs.com/package/tensor-agents) (npm).
-> โปรดใช้ลิงก์ติดตั้งและรุ่นเผยแพร่จากแหล่งทางการเหล่านี้ ชื่อที่เก็บโค้ดที่คล้ายกันหรือ README ที่คัดลอกมาไม่ได้ยืนยันว่าไฟล์ดาวน์โหลดเป็นของทางการ
-
-<div align="center">
-
-<br />
-
-<img src="../assets/tensor-hopper-analysis.png" alt="Tensor เริ่มบริดจ์การวิเคราะห์ภายใน Hopper ขณะตรวจสอบไบนารีเนทีฟ" width="1200" />
-
-<br />
-
-</div>
+> Tensor เผยแพร่ผ่าน [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/) และ [แพ็กเกจ npm tensor-agents](https://www.npmjs.com/package/tensor-agents)
+> ติดตั้งและอัปเดตจากแหล่งเหล่านี้เท่านั้น ชื่อรีโปที่คล้ายกันหรือ README ที่ถูกคัดลอกไม่ได้ทำให้บิลด์ใดเป็นทางการ
 
 ---
 
-เห็นฟีเจอร์ในแอปที่อยากนำมาใช้ในผลิตภัณฑ์ของคุณเองหรือไม่? ขอให้เอเจนต์ของคุณตรวจสอบด้วย Tensor เอเจนต์สามารถวิเคราะห์แอปโดยไม่ต้องมีซอร์สโค้ด อธิบายการทำงานของฟีเจอร์ แสดงหลักฐาน และสร้างเวอร์ชันสำหรับโปรเจกต์ของคุณได้
+มอบโปรแกรมที่คุณอยากเข้าใจให้เอเจนต์ของคุณ Tensor จะเปิดเป้าหมาย ติดตามโค้ดที่เกี่ยวข้อง และรายงานพฤติกรรม ข้อสังเกตที่รองรับ และส่วนที่ยังระบุไม่ได้
 
-Tensor เชื่อมเอเจนต์ของคุณกับเครื่องมือสำหรับตรวจสอบไบนารีเนทีฟ แอป JavaScript และ Electron แอสเซมบลี .NET และเว็บไซต์ คุณใช้เครื่องมือเดียวกันจากเทอร์มินัลได้ การวิเคราะห์ทำงานบนเครื่องของคุณ และผลลัพธ์มีทั้งหลักฐานและข้อจำกัดที่ประกอบแต่ละข้อสรุป
+ใช้งานได้กับไบนารีเนทีฟ บันเดิล JavaScript และ Electron แอสเซมบลี .NET แพ็กเกจ Android เฟิร์มแวร์ ไฟล์โมเดล และเว็บไซต์ จากไคลเอนต์ MCP หรือเทอร์มินัล ทุกอย่างทำงานบนเครื่องของคุณ และแต่ละผลลัพธ์เก็บหลักฐาน ขีดจำกัด และคำถามที่ยังเปิดอยู่
 
-การตั้งค่าลงทะเบียน Tensor กับเอเจนต์และติดตั้งคำแนะนำการทำงานที่ตรงกัน การวิเคราะห์เนทีฟใช้ Hopper, Ghidra, IDA หรือ Kuna ที่มีอยู่ได้ และติดตั้ง Hopper ได้เมื่อคุณอนุมัติ การวิเคราะห์ JavaScript แบบสแตติกไม่ต้องใช้เอนจินวิเคราะห์เนทีฟ
+`npx tensor-agents setup` ลงทะเบียน Tensor กับเอเจนต์ของคุณและเพิ่มขั้นตอนการสืบสวน การวิเคราะห์เนทีฟใช้ Hopper, Ghidra, IDA หรือ Kuna ที่ติดตั้งอยู่แล้ว และตัวติดตั้งสามารถติดตั้ง Hopper ได้เมื่อคุณอนุมัติ ส่วนการวิเคราะห์ JavaScript แบบสแตติกไม่ต้องใช้เอนจินวิเคราะห์เลย
 
-> **[เยี่ยมชมเว็บไซต์ Tensor](https://tensor-9.github.io/tensor/th/)** เพื่อดูคำแนะนำการตั้งค่า คู่มือพร้อมภาพประกอบ และกรณีศึกษาจริง
+> **[เปิดเว็บไซต์ Tensor](https://tensor-9.github.io/tensor/th/)** เพื่อดูการตั้งค่าสำหรับแต่ละเอเจนต์ คู่มือพร้อมภาพ และกรณีศึกษาจริง
 
 ## เริ่มต้นอย่างรวดเร็ว
 
@@ -123,17 +109,19 @@ npx tensor-agents@latest setup
 
 เมื่อใช้ Bun ให้ใช้ `bunx tensor-agents@latest` แทน `npx tensor-agents@latest`
 
-## Tensor ทำงานอย่างไร
+<a id="tensor-ทำงานอย่างไร"></a>
 
-เอเจนต์เรียก Tensor ผ่าน MCP เพื่อตรวจสอบเป้าหมายและติดตามโค้ดที่เกี่ยวข้อง Tensor ส่งข้อค้นพบกลับมาพร้อมหลักฐาน เอเจนต์ใช้ข้อมูลนี้เพื่อถามคำถามต่อ อธิบายพฤติกรรม หรือเขียนและทดสอบการนำไปใช้งาน คำสั่ง CLI ใช้กระบวนการเดียวกัน
+## ลำดับของเซสชัน
+
+เอเจนต์ของคุณส่งคำถามเกี่ยวกับเป้าหมายในเครื่องให้ Tensor ผ่าน MCP Tensor จะตรวจสอบและติดตามเป้าหมายด้วยเครื่องมือวิเคราะห์ที่ตั้งค่าไว้ แล้วส่งผลการค้นพบพร้อมหลักฐานกลับไป เพื่อให้เอเจนต์ถามต่อ อธิบายพฤติกรรม หรือเขียนและทดสอบการนำไปใช้ CLI ใช้ขั้นตอนเดียวกัน
 
 ![กระบวนการตรวจสอบด้วย Tensor: เอเจนต์ถามเกี่ยวกับเป้าหมายบนเครื่อง Tensor ตรวจสอบและติดตามด้วยเครื่องมือวิเคราะห์ แล้วเอเจนต์ใช้โค้ด การอ้างอิง และสิ่งที่ยังไม่ทราบที่ได้รับกลับมาเพื่ออธิบาย สร้าง และทดสอบ](../../website/public/assets/figures/tensor-investigation-flow.svg)
 
 [เปิดภาพขนาดเต็ม](../../website/public/assets/figures/tensor-investigation-flow.svg)
 
-<a id="current-status"></a>
+<a id="สิ่งที่วิเคราะห์ได้"></a>
 
-## สิ่งที่วิเคราะห์ได้
+## เป้าหมายและรูปแบบที่รองรับ
 
 Tensor ต้องใช้ Node.js 22.x (>=22.23.4), 24.x (>=24.22.1) หรือ 26+ (>=26.12.1) และ npm เครื่องมือเพิ่มเติมและแพลตฟอร์มที่รองรับขึ้นอยู่กับเป้าหมาย:
 
@@ -192,7 +180,9 @@ Tensor ต้องใช้ Node.js 22.x (>=22.23.4), 24.x (>=24.22.1) หร�
 
 รูปแบบไบนารีเนทีฟและแพลตฟอร์มที่รองรับแตกต่างกันตามผู้ให้บริการวิเคราะห์ ดู[การตั้งค่า Hopper และ Ghidra](../getting-started/installation.md#hopper), [คู่มือ IDA](../providers/ida-provider.md) [Kuna](../kuna-provider.md) และ[การรองรับ Ghidra บน Windows แบบทดลอง](../providers/windows-ghidra-p0.md) Ghidra ยังรองรับ[การวิเคราะห์ DOS แบบ 16 บิต](../providers/ghidra-dos.md) สำหรับการเลือกผู้ให้บริการ ดู[คู่มือ CLI](../getting-started/cli.md#choose-a-provider) ตรวจสอบ[ความพร้อมใช้งานในแต่ละรุ่น](../getting-started/installation.md#released-package-and-main) สำหรับฟีเจอร์ที่เพิ่มหลังรุ่นล่าสุดบน npm
 
-## ตัวอย่างการใช้งาน
+<a id="ตัวอย่างการใช้งาน"></a>
+
+## กรณีศึกษา
 
 <a href="https://tensor-9.github.io/tensor/th/showcase/">
   <picture>
@@ -230,7 +220,7 @@ Tensor ต้องใช้ Node.js 22.x (>=22.23.4), 24.x (>=24.22.1) หร�
 
 <a id="build-rl-environments"></a>
 
-## สร้างสภาพแวดล้อม RL
+## สภาพแวดล้อมสำหรับเอเจนต์
 
 สร้างสภาพแวดล้อมในเครื่องให้เอเจนต์ AI ฝึกทำงาน เช่น ค้นหา issue หรือสร้างโฟลเดอร์ โดยไม่ต้องรันแอปต้นฉบับ ใช้สำหรับการเรียนรู้แบบเสริมกำลัง (RL) หรือทดสอบว่าเอเจนต์ทำงานได้ดีเพียงใด
 
@@ -346,20 +336,6 @@ npx tensor-agents@latest setup
 - [แค็ตตาล็อกเครื่องมือ](../reference/mcp-contracts.md#generated-catalog): รายการเครื่องมือ ผู้ให้บริการ และคำสั่ง CLI ที่สร้างระหว่างการบิลด์
 
 รายงานช่องโหว่ผ่าน [SECURITY.md](../../SECURITY.md)
-
-## ประวัติดาว
-
-🎉 **400,000 ดาวบน GitHub — ขอบคุณทุกคน!**
-
-ขอบคุณทุกคนที่ใช้ Tensor รายงานบั๊ก เสนอฟีเจอร์ ทดสอบบิลด์ และช่วยแก้ไข
-
-<a href="https://www.star-history.com/?repos=tensor-9%2Ftensor&amp;type=date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-    <img alt="ประวัติดาว GitHub ของ Tensor" src="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-  </picture>
-</a>
 
 ## ข้อสงวนสิทธิ์
 

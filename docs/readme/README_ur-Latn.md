@@ -1,53 +1,37 @@
 <div align="center">
 
+<img src="../assets/tensor-readme-hero.svg" alt="Tensor: reverse engineering for your coding agent" width="1200" />
+
 [English](../../README.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · [Bahasa Indonesia](README_id.md) · [Italiano](README_it.md)
 · [Ελληνικά](README_el.md) · [മലയാളം](README_ml.md) · **Roman Urdu** · [Română](README_ro.md) · [Български](README_bg.md)
 
-# Tensor: Reverse Engineer Anything
+# Tensor: Reverse Engineering Toolkit
 
-### Binaries, applications aur runtime behavior ki reverse engineering ke liye ek MCP.
+### Apne agent se binaries, apps aur chalte hue processes dekhein, aur har jawab ke peeche ka saboot dekhein.
 
-**Koi feature pasand aaya? Samjhein ke woh kaise kaam karta hai, binary level tak.**
-
-[![npm version](https://img.shields.io/npm/v/tensor-agents?style=flat-square&color=cb3837)](https://www.npmjs.com/package/tensor-agents)
-[![MCP tool catalog](https://img.shields.io/badge/MCP-tool_catalog-5c4ee5?style=flat-square)](../reference/mcp-contracts.md#generated-catalog)
-[![Node.js requirements](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#kya-kuch-analyze-kar-sakte-hain)
-[![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
-[![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
+[npm](https://www.npmjs.com/package/tensor-agents) · [tool catalog](../reference/mcp-contracts.md#generated-catalog) · [Node.js](#kya-kuch-analyze-kar-sakte-hain) · [skills.sh](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering) · [MIT](../../LICENSE)
 
 **[Website](https://tensor-9.github.io/tensor/) · [Guides](https://tensor-9.github.io/tensor/guides/) · [Showcases](https://tensor-9.github.io/tensor/showcase/)**
 
-[Jaldi shuru karein](#jaldi-shuru-karein) · [Tensor kaise kaam karta hai](#tensor-kaise-kaam-karta-hai) · [Kya kuch analyze kar sakte hain](#kya-kuch-analyze-kar-sakte-hain) · [Amli misaalein](#amli-misaalein) · [RL environments banayein](#build-rl-environments) · [FAQ](#faq) · [Documentation](#documentation)
+[Jaldi shuru karein](#jaldi-shuru-karein) · [Session kaise chalta hai](#tensor-kaise-kaam-karta-hai) · [Supported targets aur formats](#kya-kuch-analyze-kar-sakte-hain) · [Case studies](#amli-misaalein) · [Agent environments](#build-rl-environments) · [FAQ](#faq) · [Documentation](#documentation)
 
 <code>npx tensor-agents setup</code>
 
 </div>
 
 > [!IMPORTANT]
-> Tensor [tensor-9/tensor](https://github.com/tensor-9/tensor),
-> [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/) ya [tensor-agents npm package](https://www.npmjs.com/package/tensor-agents) se hasil karein.
-> Installation aur release ke links inhi official sources se kholein. Sirf milta-julta
-> repository naam ya copy kiya hua README kisi download ko official sabit nahi karta.
-
-<div align="center">
-
-<br />
-
-<img src="../assets/tensor-hopper-analysis.png" alt="Tensor ek native binary inspect karte hue Hopper ke andar apna analysis bridge shuru kar raha hai" width="1200" />
-
-<br />
-
-</div>
+> Tensor [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/) aur [tensor-agents npm package](https://www.npmjs.com/package/tensor-agents) se publish hota hai.
+> Install aur update sirf inhi sources se karein. Milta-julta repository naam ya copy kiya hua README kisi build ko official nahi banata.
 
 ---
 
-Kisi app mein aisa feature dekha jo aap apne product mein chahte hain? Apne agent se kahein ke Tensor ke zariye uski jaanch kare. Woh app ka source code mile baghair bhi use inspect kar sakta hai, feature kaam kaise karta hai samjha sakta hai, saboot dikha sakta hai aur aapke project ke liye uska ek version bana sakta hai.
+Jis program ko samajhna chahte hain woh apne agent ko dein. Tensor usay kholta hai, mutalliq code follow karta hai, aur behaviour, uske pichhe ke observations aur jo cheezein maloom nahi ho sakin, sab report karta hai.
 
-Tensor aapke agent ko native binaries, JavaScript aur Electron apps, .NET assemblies aur websites inspect karne wale tools se jorta hai. Yehi tools terminal se bhi use kar sakte hain. Analysis local machine par hota hai, aur har natije ke saath uske saboot aur limitations bhi milti hain.
+Yeh native binaries, JavaScript aur Electron bundles, .NET assemblies, Android packages, firmware, model files aur websites par MCP client ya terminal se kaam karta hai. Sab kuch aapke computer par chalta hai, aur har natija apne saboot, hudood aur khule sawal mehfooz rakhta hai.
 
-Setup Tensor ko aapke agent ke saath register karta hai aur uske mutabiq workflow instructions install karta hai. Native analysis ke liye pehle se installed Hopper, Ghidra, IDA ya Kuna use ho sakta hai; aapki approval par setup Hopper bhi install kar sakta hai. Static JavaScript analysis ke liye native analysis engine ki zaroorat nahi.
+`npx tensor-agents setup` Tensor ko aapke agent ke saath register karta hai aur investigation workflow shamil karta hai. Native analysis aapki maujooda Hopper, Ghidra, IDA ya Kuna installation use karta hai, aur setup aapki manzoori par Hopper bhi install kar sakta hai; static JavaScript analysis ko kisi analysis engine ki zaroorat nahi.
 
-> Setup instructions, tasveeron ke saath guides aur asli case studies ke liye **[Tensor ki website dekhein](https://tensor-9.github.io/tensor/)**.
+> Har agent ke liye setup, tasveeron wali guides aur asli case studies ke liye **[Tensor ki website kholen](https://tensor-9.github.io/tensor/)**.
 
 ## Jaldi shuru karein
 
@@ -152,21 +136,19 @@ Setup changes review karein aur agent restart karein. Ek dafa chalane wali CLI
 commands ke liye `npx tensor-agents@latest` ke baad command likhein. Bun ke saath
 `npx tensor-agents@latest` ki jagah `bunx tensor-agents@latest` use karein.
 
-## Tensor kaise kaam karta hai
+<a id="tensor-kaise-kaam-karta-hai"></a>
 
-Aapka agent MCP ke zariye Tensor ko call karta hai, taake target inspect kare aur
-relevant code trace kare. Tensor apni findings saboot ke saath wapas deta hai.
-Agent unki bunyaad par agle sawal poochta hai, behavior samjhata hai ya
-implementation likh kar test karta hai. CLI commands bhi yehi workflows use
-karti hain.
+## Session kaise chalta hai
+
+Aapka agent MCP ke zariye Tensor ko local target ke baare mein sawal bhejta hai. Tensor configured analysis tools se target ki jaanch aur tracking karta hai, phir findings unke saboot ke saath wapas deta hai taake agent mazeed sawal kar sake, behaviour samjha sake, ya implementation likh kar test kar sake. CLI bhi yehi workflows use karta hai.
 
 ![Tensor ki jaanch ka flow: agent local target ke bare mein sawal karta hai, Tensor analysis tools se use inspect aur trace karta hai, phir agent wapas milne wale code, references aur unknowns se samjhata, implement aur test karta hai.](../../website/public/assets/figures/tensor-investigation-flow.svg)
 
 [Puri size mein figure kholein](../../website/public/assets/figures/tensor-investigation-flow.svg).
 
-<a id="current-status"></a>
+<a id="kya-kuch-analyze-kar-sakte-hain"></a>
 
-## Kya kuch analyze kar sakte hain
+## Supported targets aur formats
 
 Tensor ke liye Node.js 22.x (>=22.23.4), 24.x (>=24.22.1) ya 26.12.1+, aur npm chahiye.
 Mazeed tools aur host support target par depend karte hain:
@@ -239,7 +221,9 @@ Provider select karne ke liye [CLI guide](../getting-started/cli.md#choose-a-pro
 Latest npm release ke baad add hone wale features ki
 [release availability](../getting-started/installation.md#released-package-and-main) check karein.
 
-## Amli misaalein
+<a id="amli-misaalein"></a>
+
+## Case studies
 
 <a href="https://tensor-9.github.io/tensor/showcase/">
   <picture>
@@ -286,7 +270,7 @@ apna sawal, Tensor ne kaise madad ki aur kya mila, yeh sab batayein.
 
 <a id="build-rl-environments"></a>
 
-## RL environments banayein
+## Agent environments
 
 AI agent ke liye local environment banayein jahan woh asal app chalaye baghair issue dhoondhne ya folder banane jaise kaam ki mashq kar sake. Ise reinforcement learning (RL) ya agent ke kaam poore karne ki salahiyat jaanchne ke liye istemal karein.
 
@@ -425,21 +409,6 @@ Exact options, prerequisites aur result contracts ke liye:
 - [Tool catalog](../reference/mcp-contracts.md#generated-catalog): tools, providers aur CLI commands ki generated inventory.
 
 Security vulnerabilities [SECURITY.md](../../SECURITY.md) ke zariye report karein.
-
-## Stars ki history
-
-🎉 **400,000 GitHub stars — shukriya!**
-
-Tensor use karne, bugs report karne, features suggest karne, builds test karne aur
-fixes contribute karne wale sab logon ka shukriya.
-
-<a href="https://www.star-history.com/?repos=tensor-9%2Ftensor&amp;type=date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-    <img alt="Tensor ke GitHub stars ki history" src="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-  </picture>
-</a>
 
 ## Zimmedarana istemal
 

@@ -1,51 +1,37 @@
 <div align="center">
 
+<img src="../assets/tensor-readme-hero.svg" alt="Tensor: reverse engineering for your coding agent" width="1200" />
+
 [English](../../README.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · [Bahasa Indonesia](README_id.md) · **Italiano**
 · [Ελληνικά](README_el.md) · [മലയാളം](README_ml.md) · [Roman Urdu](README_ur-Latn.md) · [Română](README_ro.md) · [Български](README_bg.md)
 
-# Tensor: Reverse Engineer Anything
+# Tensor: toolkit di reverse engineering
 
-### Un unico MCP per l'ingegneria inversa su binari, applicazioni e comportamento a runtime.
+### Ispeziona binari, applicazioni e processi in esecuzione dal tuo agente e guarda le prove dietro ogni risposta.
 
-**Vedi una funzionalità che ti piace. Capisci come funziona, fino al livello binario.**
-
-[![npm version](https://img.shields.io/npm/v/tensor-agents?style=flat-square&color=cb3837)](https://www.npmjs.com/package/tensor-agents)
-[![MCP tool catalog](https://img.shields.io/badge/MCP-tool_catalog-5c4ee5?style=flat-square)](../reference/mcp-contracts.md#generated-catalog)
-[![Node.js requirements](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#cosa-puoi-analizzare)
-[![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
-[![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
+[npm](https://www.npmjs.com/package/tensor-agents) · [tool catalog](../reference/mcp-contracts.md#generated-catalog) · [Node.js](#cosa-puoi-analizzare) · [skills.sh](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering) · [MIT](../../LICENSE)
 
 **[Sito web](https://tensor-9.github.io/tensor/it/) · [Guide](https://tensor-9.github.io/tensor/it/guides/) · [Showcase](https://tensor-9.github.io/tensor/it/showcase/)**
 
-[Avvio rapido](#avvio-rapido) · [Come funziona Tensor](#come-funziona-tensor) · [Cosa puoi analizzare](#cosa-puoi-analizzare) · [Showcase](#showcase) · [Creare ambienti RL](#build-rl-environments) · [FAQ](#faq) · [Documentazione](#documentazione)
+[Avvio rapido](#avvio-rapido) · [Come si svolge una sessione](#come-funziona-tensor) · [Obiettivi e formati supportati](#cosa-puoi-analizzare) · [Casi di studio](#showcase) · [Ambienti per agenti](#build-rl-environments) · [FAQ](#faq) · [Documentazione](#documentazione)
 
 <code>npx tensor-agents setup</code>
 
 </div>
 
 > [!IMPORTANT]
-> Fonti ufficiali di Tensor: [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/), [tensor-agents](https://www.npmjs.com/package/tensor-agents) (npm).
-> Segui i link di installazione e delle versioni pubblicate da queste fonti ufficiali. Un nome di repository simile o un README copiato non dimostra che un download sia ufficiale.
-
-<div align="center">
-
-<br />
-
-<img src="../assets/tensor-hopper-analysis.png" alt="Tensor che avvia il suo bridge di analisi dentro Hopper mentre ispeziona un binario nativo" width="1200" />
-
-<br />
-
-</div>
+> Tensor è pubblicato su [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/) e nel [pacchetto npm tensor-agents](https://www.npmjs.com/package/tensor-agents).
+> Installa e aggiorna solo da queste fonti. Un nome di repository simile o un README copiato non rendono ufficiale una build.
 
 ---
 
-Hai visto una funzionalità in un'app che vorresti nel tuo prodotto? Chiedi al tuo agente di analizzarla con Tensor. Può ispezionare l'app senza il suo codice sorgente, spiegare come funziona la funzionalità, mostrare le prove e realizzare una versione per il tuo progetto.
+Affida al tuo agente il programma che vuoi capire. Tensor lo apre, segue il codice rilevante e riporta il comportamento, le osservazioni che lo sostengono e ciò che non è riuscito a determinare.
 
-Tensor collega il tuo agente a strumenti per ispezionare binari nativi, app JavaScript ed Electron, assembly .NET e siti web. Puoi usare gli stessi strumenti anche dal terminale. L'analisi viene eseguita localmente e i risultati includono le prove e i limiti dietro ogni conclusione.
+Lavora su binari nativi, bundle JavaScript ed Electron, assembly .NET, pacchetti Android, firmware, file di modelli e siti web, da un client MCP o dal terminale. Tutto viene eseguito sulla tua macchina e ogni risultato conserva le prove, i limiti e le domande aperte che lo hanno prodotto.
 
-La configurazione registra Tensor con il tuo agente e installa le istruzioni di workflow corrispondenti. L'analisi nativa può usare un'installazione esistente di Hopper, Ghidra, IDA o Kuna; la configurazione può installare opzionalmente Hopper previa approvazione. L'analisi statica JavaScript non richiede alcun motore di analisi nativo.
+`npx tensor-agents setup` registra Tensor nel tuo agente e aggiunge il flusso di indagine. L'analisi nativa usa l'installazione di Hopper, Ghidra, IDA o Kuna che hai già, e la configurazione può installare Hopper con la tua approvazione; l'analisi statica JavaScript non richiede alcun motore di analisi.
 
-> **[Visita il sito web di Tensor](https://tensor-9.github.io/tensor/it/)** per istruzioni di configurazione, guide illustrate e veri casi studio.
+> **[Apri il sito di Tensor](https://tensor-9.github.io/tensor/it/)** per la configurazione per agente, guide illustrate e casi di studio reali.
 
 ## Avvio rapido
 
@@ -122,17 +108,19 @@ npx tensor-agents@latest setup
 
 Rivedi le modifiche di configurazione e riavvia il tuo agente. Per comandi CLI singoli, usa `npx tensor-agents@latest` seguito dal comando. Con Bun, usa `bunx tensor-agents@latest` al posto di `npx tensor-agents@latest`.
 
-## Come funziona Tensor
+<a id="come-funziona-tensor"></a>
 
-Il tuo agente chiama Tensor tramite MCP per ispezionare il bersaglio e tracciare il codice rilevante. Tensor restituisce i risultati con le relative prove. L'agente li usa per fare domande di approfondimento, spiegare il comportamento o scrivere e testare un'implementazione. Anche i comandi CLI usano gli stessi workflow.
+## Come si svolge una sessione
+
+Il tuo agente invia a Tensor una domanda su un obiettivo locale tramite MCP. Tensor ispeziona e traccia l'obiettivo con gli strumenti di analisi configurati, poi restituisce i risultati con le relative prove, così l'agente può approfondire, spiegare il comportamento o scrivere e testare un'implementazione. La CLI usa gli stessi flussi.
 
 ![Flusso di indagine Tensor: il tuo agente pone domande su un bersaglio locale, Tensor lo ispeziona e ne traccia il codice usando strumenti di analisi, e l'agente usa il codice, i riferimenti e gli elementi sconosciuti restituiti per spiegare, implementare e testare.](../../website/public/assets/figures/tensor-investigation-flow.svg)
 
 [Apri la figura a dimensione intera](../../website/public/assets/figures/tensor-investigation-flow.svg).
 
-<a id="current-status"></a>
+<a id="cosa-puoi-analizzare"></a>
 
-## Cosa puoi analizzare
+## Obiettivi e formati supportati
 
 Tensor richiede Node.js 22.x (>=22.23.4), 24.x (>=24.22.1) o 26+ (>=26.12.1), oltre a npm. Strumenti aggiuntivi e supporto host dipendono dal bersaglio:
 
@@ -189,7 +177,9 @@ Per ispezionare offline i binari nativi, Tensor supporta anche GNU objdump e Riz
 
 I formati nativi e il supporto host variano in base al provider. Vedi la [configurazione di Hopper e Ghidra](../getting-started/installation.md#hopper), la [guida IDA](../providers/ida-provider.md), [Kuna](../kuna-provider.md) e il [supporto sperimentale Windows Ghidra](../providers/windows-ghidra-p0.md). Ghidra supporta anche l'[analisi DOS a 16 bit](../providers/ghidra-dos.md). Per binari di grandi dimensioni, aumenta il timeout di avvio con `TENSOR_GHIDRA_STARTUP_TIMEOUT_MS` / `TENSOR_HOPPER_STARTUP_TIMEOUT_MS`. Per la selezione del provider, vedi la [guida CLI](../getting-started/cli.md#choose-a-provider). Controlla la [disponibilità delle release](../getting-started/installation.md#released-package-and-main) per le funzionalità aggiunte dall'ultima release npm.
 
-## Showcase
+<a id="showcase"></a>
+
+## Casi di studio
 
 <a href="https://tensor-9.github.io/tensor/it/showcase/">
   <picture>
@@ -227,7 +217,7 @@ Se hai usato Tensor su qualcosa di interessante, ci piacerebbe vederlo. Condivid
 
 <a id="build-rl-environments"></a>
 
-## Creare ambienti RL
+## Ambienti per agenti
 
 Crea un ambiente locale in cui un agente IA possa esercitarsi in attività come cercare una issue o creare una cartella, senza eseguire l’app originale. Usalo per l’apprendimento per rinforzo (RL) o per verificare come l’agente completa le attività.
 
@@ -343,20 +333,6 @@ Inizia dalle [guide pratiche](https://tensor-9.github.io/tensor/it/guides/) del 
 - [Catalogo strumenti](../reference/mcp-contracts.md#generated-catalog): inventario generato di strumenti, provider e comandi CLI.
 
 Segnala vulnerabilità tramite [SECURITY.md](../../SECURITY.md).
-
-## Cronologia delle stelle
-
-🎉 **400.000 stelle su GitHub — grazie!**
-
-Grazie a tutti coloro che usano Tensor, segnalano bug, propongono funzionalità, testano le build e contribuiscono con correzioni.
-
-<a href="https://www.star-history.com/?repos=tensor-9%2Ftensor&amp;type=date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-    <img alt="Cronologia stelle GitHub di Tensor" src="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-  </picture>
-</a>
 
 ## Disclaimer
 

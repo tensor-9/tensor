@@ -1,51 +1,37 @@
 <div align="center">
 
+<img src="../assets/tensor-readme-hero.svg" alt="Tensor: reverse engineering for your coding agent" width="1200" />
+
 [English](../../README.md) · [简体中文](README_zh.md) · **繁體中文** · [日本語](README_ja.md) · [한국어](README_ko.md) · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · [Bahasa Indonesia](README_id.md) · [Italiano](README_it.md)
 · [Ελληνικά](README_el.md) · [മലയാളം](README_ml.md) · [Roman Urdu](README_ur-Latn.md) · [Română](README_ro.md) · [Български](README_bg.md)
 
-# Tensor：逆向一切
+# Tensor：逆向工程工具組
 
-### 通過一個 MCP 服務，逆向分析二進位檔案、應用程式和執行階段行為。
+### 從智慧代理出發檢查二進位檔、應用程式與執行中的行程，並查看每個結論背後的證據。
 
-**看到喜歡的功能，弄清它的工作原理，深入到二進位層面。**
-
-[![npm version](https://img.shields.io/npm/v/tensor-agents?style=flat-square&color=cb3837)](https://www.npmjs.com/package/tensor-agents)
-[![MCP tool catalog](https://img.shields.io/badge/MCP-tool_catalog-5c4ee5?style=flat-square)](../reference/mcp-contracts.md#generated-catalog)
-[![Node.js requirements](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#current-status)
-[![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
-[![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
+[npm](https://www.npmjs.com/package/tensor-agents) · [tool catalog](../reference/mcp-contracts.md#generated-catalog) · [Node.js](#current-status) · [skills.sh](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering) · [MIT](../../LICENSE)
 
 **[網站](https://tensor-9.github.io/tensor/zh-TW/) · [指南](https://tensor-9.github.io/tensor/zh-TW/guides/) · [案例](https://tensor-9.github.io/tensor/zh-TW/showcase/)**
 
-[快速開始](#快速開始) · [Tensor 的工作原理](#tensor-的工作原理) · [可以分析什麼](#可以分析什麼) · [案例](#案例) · [建立 RL 環境](#build-rl-environments) · [常見問題](#常見問題) · [文件](#文件)
+[快速開始](#快速開始) · [一次工作階段如何進行](#tensor-的工作原理) · [支援的目標與格式](#可以分析什麼) · [案例研究](#案例) · [智慧代理環境](#build-rl-environments) · [常見問題](#常見問題) · [文件](#文件)
 
 <code>npx tensor-agents setup</code>
 
 </div>
 
 > [!IMPORTANT]
-> Tensor 官方來源： [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/), [tensor-agents](https://www.npmjs.com/package/tensor-agents) (npm).
-> 請透過這些官方來源提供的安裝與發布連結取得 Tensor。相似的儲存庫名稱或複製的 README 不能證明下載內容來自官方。
-
-<div align="center">
-
-<br />
-
-<img src="../assets/tensor-hopper-analysis.png" alt="Tensor 在 Hopper 中啟動分析橋，檢查原生二進位檔案" width="1200" />
-
-<br />
-
-</div>
+> Tensor 透過 [tensor-9/tensor](https://github.com/tensor-9/tensor)、[tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/) 與 [tensor-agents npm 套件](https://www.npmjs.com/package/tensor-agents) 發布。
+> 請只透過上述來源安裝與更新。相似的儲存庫名稱或遭到複製的 README，都不能證明某個建置版本是官方版本。
 
 ---
 
-在應用中看到一個想加入自己產品的功能？讓 AI 代理用 Tensor 調查它。即使沒有原始碼，AI 代理也可以檢查應用、解釋功能的工作方式、展示證據，並為你的專案實現類似功能。
+把想弄清楚的程式交給智慧代理。Tensor 會開啟目標、追蹤相關程式碼，並回報它的行為、支撐這些行為的觀察結果，以及暫時無法確定的部分。
 
-Tensor 將 AI 代理連接到分析工具，用於檢查原生二進位檔案、JavaScript 和 Electron 應用、.NET 程式集以及網站。你也可以在終端中使用同樣的工具。分析在本機執行，結果包含支撐各項結論的證據和相關限制。
+它可以從 MCP 用戶端或終端機分析原生二進位檔、JavaScript 與 Electron 封裝、.NET 組件、Android 應用程式套件、韌體、模型檔與網站。所有分析都在你的機器上執行，每份結果都保留其依據的證據、限制與未解問題。
 
-設定流程會向 AI 代理註冊 Tensor，並安裝對應的工作流程指引。原生分析可以使用已有的 Hopper、Ghidra、IDA 或 Kuna；設定流程也可以在你核准後安裝 Hopper。靜態 JavaScript 分析不需要原生分析引擎。
+`npx tensor-agents setup` 會把 Tensor 註冊到智慧代理並加入調查工作流程。原生分析使用你既有的 Hopper、Ghidra、IDA 或 Kuna；經你核准，設定流程也可以安裝 Hopper。靜態 JavaScript 分析完全不需要分析引擎。
 
-> **[訪問 Tensor 網站](https://tensor-9.github.io/tensor/zh-TW/)**，查看設定說明、圖解指南和真實案例。
+> **[前往 Tensor 網站](https://tensor-9.github.io/tensor/zh-TW/)**，查看各智慧代理的設定方式、圖解步驟與實際案例。
 
 ## 快速開始
 
@@ -121,17 +107,19 @@ npx tensor-agents@latest setup
 
 檢查設定變更並重新啟動 AI 代理。單次 CLI 操作可使用 `npx tensor-agents@latest`，後接所需命令。使用 Bun 時，用 `bunx tensor-agents@latest` 代替 `npx tensor-agents@latest`。
 
-## Tensor 的工作原理
+<a id="tensor-的工作原理"></a>
 
-AI 代理通過 MCP 呼叫 Tensor，檢查目標並追蹤相關程式碼。Tensor 返回發現及對應證據。AI 代理據此提出後續問題、解釋行為，或編寫並測試實現。CLI 命令使用同樣的工作流程。
+## 一次工作階段如何進行
+
+智慧代理透過 MCP 把關於本機目標的問題交給 Tensor。Tensor 以已設定的分析工具檢查並追蹤目標，再連同證據回傳發現，讓智慧代理繼續追問、解釋行為，或撰寫並測試實作。CLI 使用相同的工作流程。
 
 ![Tensor 調查流程：AI 代理詢問本地目標的行為，Tensor 使用分析工具檢查和追蹤目標，AI 代理再利用返回的程式碼、引用和未知項進行解釋、實現與測試。](../../website/public/assets/figures/tensor-investigation-flow.svg)
 
 [打開完整尺寸的圖示](../../website/public/assets/figures/tensor-investigation-flow.svg)。
 
-<a id="current-status"></a>
+<a id="可以分析什麼"></a>
 
-## 可以分析什麼
+## 支援的目標與格式
 
 Tensor 需要 Node.js 22.x（>=22.23.4）、24.x（>=24.22.1）或 26+ (>=26.12.1)，以及 npm。額外工具和主機支援取決於分析目標：
 
@@ -190,7 +178,9 @@ Tensor 需要 Node.js 22.x（>=22.23.4）、24.x（>=24.22.1）或 26+ (>=26.12.
 
 不同提供者支援的原生格式和主機系統有所不同。請參閱 [Hopper 與 Ghidra 設定](../getting-started/installation.md#hopper)、[IDA 指南](../providers/ida-provider.md)、[Kuna](../kuna-provider.md)和[實驗性 Windows Ghidra 支援](../providers/windows-ghidra-p0.md)。Ghidra 也支援 [16 位 DOS 分析](../providers/ghidra-dos.md)。提供者選擇見 [CLI 指南](../getting-started/cli.md#choose-a-provider)。對於最新 npm 版本發佈後新增的功能，請查看[發佈可用性](../getting-started/installation.md#released-package-and-main)。
 
-## 案例
+<a id="案例"></a>
+
+## 案例研究
 
 <a href="https://tensor-9.github.io/tensor/zh-TW/showcase/">
   <picture>
@@ -228,7 +218,7 @@ Tensor 需要 Node.js 22.x（>=22.23.4）、24.x（>=24.22.1）或 26+ (>=26.12.
 
 <a id="build-rl-environments"></a>
 
-## 建立 RL 環境
+## 智慧代理環境
 
 為 AI 代理建立本機練習環境，讓它練習尋找 issue、建立資料夾等任務，無需執行原應用程式。這個環境可用於強化學習（RL），也可用於測試代理完成任務的能力。
 
@@ -344,20 +334,6 @@ npx tensor-agents@latest setup
 - [工具目錄](../reference/mcp-contracts.md#generated-catalog)：建置時生成的工具、提供者和 CLI 命令清單。
 
 請按照 [SECURITY.md](../../SECURITY.md) 報告漏洞。
-
-## Star 歷史
-
-🎉 **GitHub Star 達到 400,000 個，感謝大家！**
-
-感謝每一位使用 Tensor、報告錯誤、提出功能需求、測試建置和貢獻修復的朋友。
-
-<a href="https://www.star-history.com/?repos=tensor-9%2Ftensor&amp;type=date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-    <img alt="Tensor 的 GitHub Star 歷史" src="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-  </picture>
-</a>
 
 ## 免責聲明
 

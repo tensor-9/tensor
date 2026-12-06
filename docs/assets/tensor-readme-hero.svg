@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Tensor: reverse engineering for your coding agent</title>
+  <desc id="desc">A Tensor banner. Terminal on the right shows Tensor setup registering an MCP server, then returning code, evidence and unknowns to the agent.</desc>
+  <rect width="1200" height="300" rx="16" fill="#0b0c0f" stroke="#24262b" stroke-width="2"/>
+  <rect x="64" y="84" width="5" height="58" rx="2.5" fill="#d7263d"/>
+  <g font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="86" y="134" font-size="56" font-weight="700" letter-spacing="8" fill="#f5f6f8">TENSOR</text>
+    <text x="86" y="182" font-size="24" fill="#9aa0aa">Reverse engineering for your coding agent</text>
+    <g font-size="18" fill="#c9cdd4">
+      <rect x="84" y="220" width="166" height="38" rx="19" fill="#131519" stroke="#2e3138" stroke-width="1.5"/>
+      <text x="167" y="245" text-anchor="middle">native binaries</text>
+      <rect x="266" y="220" width="128" height="38" rx="19" fill="#131519" stroke="#2e3138" stroke-width="1.5"/>
+      <text x="330" y="245" text-anchor="middle">JavaScript</text>
+      <rect x="410" y="220" width="132" height="38" rx="19" fill="#131519" stroke="#2e3138" stroke-width="1.5"/>
+      <text x="476" y="245" text-anchor="middle">runtime apps</text>
+    </g>
+  </g>
+  <rect x="612" y="56" width="524" height="188" rx="12" fill="#111318" stroke="#262a30" stroke-width="1.5"/>
+  <g>
+    <circle cx="638" cy="82" r="5" fill="#3a3d44"/>
+    <circle cx="656" cy="82" r="5" fill="#3a3d44"/>
+    <circle cx="674" cy="82" r="5" fill="#3a3d44"/>
+  </g>
+  <g font-family="DejaVu Sans Mono, SFMono-Regular, Consolas, monospace" font-size="18">
+    <text x="636" y="130" fill="#d7263d">$</text>
+    <text x="658" y="130" fill="#eceef2">npx tensor-agents setup</text>
+    <text x="636" y="170" fill="#6bbf7a">&#10003;</text>
+    <text x="658" y="170" fill="#eceef2">MCP server registered</text>
+    <text x="636" y="210" fill="#9aa0aa">&#8250;</text>
+    <text x="658" y="210" fill="#9aa0aa">code, evidence and unknowns</text>
+  </g>
+  <text x="1136" y="276" text-anchor="end" font-family="DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#64686f">tensor-9.github.io/tensor</text>
+</svg>

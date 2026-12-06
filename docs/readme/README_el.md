@@ -1,53 +1,36 @@
 <div align="center">
 
+<img src="../assets/tensor-readme-hero.svg" alt="Tensor: reverse engineering for your coding agent" width="1200" />
+
 [English](../../README.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · [Bahasa Indonesia](README_id.md) · [Italiano](README_it.md) · **Ελληνικά** · [മലയാളം](README_ml.md) · [Roman Urdu](README_ur-Latn.md) · [Română](README_ro.md) · [Български](README_bg.md)
 
-# Tensor: Reverse Engineer Anything
+# Tensor: εργαλειοθήκη αντίστροφης μηχανικής
 
-### Ένα MCP για αντίστροφη μηχανική δυαδικών αρχείων, εφαρμογών και της συμπεριφοράς τους κατά την εκτέλεση.
+### Εξέτασε δυαδικά αρχεία, εφαρμογές και ενεργές διεργασίες από τον agent σου και δες τα στοιχεία πίσω από κάθε απάντηση.
 
-**Βρήκες μια λειτουργία που σου αρέσει; Μάθε πώς λειτουργεί, μέχρι το επίπεδο του δυαδικού κώδικα.**
-
-[![Έκδοση npm](https://img.shields.io/npm/v/tensor-agents?style=flat-square&color=cb3837)](https://www.npmjs.com/package/tensor-agents)
-[![Κατάλογος εργαλείων MCP](https://img.shields.io/badge/MCP-tool_catalog-5c4ee5?style=flat-square)](../reference/mcp-contracts.md#generated-catalog)
-[![Απαιτήσεις Node.js](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#τι-μπορείς-να-αναλύσεις)
-[![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
-[![Άδεια MIT](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
+[npm](https://www.npmjs.com/package/tensor-agents) · [tool catalog](../reference/mcp-contracts.md#generated-catalog) · [Node.js](#τι-μπορείς-να-αναλύσεις) · [skills.sh](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering) · [MIT](../../LICENSE)
 
 **[Ιστότοπος](https://tensor-9.github.io/tensor/) · [Οδηγοί](https://tensor-9.github.io/tensor/guides/) · [Μελέτες περίπτωσης](https://tensor-9.github.io/tensor/showcase/)**
 
-[Γρήγορη εκκίνηση](#γρήγορη-εκκίνηση) · [Πώς λειτουργεί το Tensor](#πώς-λειτουργεί-το-tensor) · [Τι μπορείς να αναλύσεις](#τι-μπορείς-να-αναλύσεις) · [Μελέτες περίπτωσης](#μελέτες-περίπτωσης) · [Δημιουργία περιβαλλόντων RL](#build-rl-environments) · [Συχνές ερωτήσεις](#συχνές-ερωτήσεις) · [Τεκμηρίωση](#τεκμηρίωση)
+[Γρήγορη εκκίνηση](#γρήγορη-εκκίνηση) · [Πώς εξελίσσεται μια συνεδρία](#πώς-λειτουργεί-το-tensor) · [Υποστηριζόμενοι στόχοι και μορφότυποι](#τι-μπορείς-να-αναλύσεις) · [Μελέτες περιπτώσεων](#μελέτες-περίπτωσης) · [Περιβάλλοντα για agents](#build-rl-environments) · [Συχνές ερωτήσεις](#συχνές-ερωτήσεις) · [Τεκμηρίωση](#τεκμηρίωση)
 
 <code>npx tensor-agents setup</code>
 
 </div>
 
 > [!IMPORTANT]
-> Κατέβασε το Tensor από το [tensor-9/tensor](https://github.com/tensor-9/tensor),
-> το [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/) ή το [πακέτο tensor-agents στο npm](https://www.npmjs.com/package/tensor-agents).
-> Ακολούθησε τους συνδέσμους εγκατάστασης και εκδόσεων από αυτές τις επίσημες πηγές.
-> Ένα παρόμοιο όνομα αποθετηρίου ή ένα αντιγραμμένο README δεν αποδεικνύει ότι
-> ένα αρχείο προς λήψη προέρχεται από επίσημη πηγή.
-
-<div align="center">
-
-<br />
-
-<img src="../assets/tensor-hopper-analysis.png" alt="Το Tensor ξεκινά τη γέφυρα ανάλυσής του μέσα στο Hopper κατά την εξέταση ενός δυαδικού αρχείου με κώδικα μηχανής" width="1200" />
-
-<br />
-
-</div>
+> Το Tensor δημοσιεύεται στο [tensor-9/tensor](https://github.com/tensor-9/tensor), στο [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/) και στο [πακέτο npm tensor-agents](https://www.npmjs.com/package/tensor-agents).
+> Εγκατέστησε και ενημέρωνε μόνο από αυτές τις πηγές. Ένα παρόμοιο όνομα αποθετηρίου ή ένα αντιγραμμένο README δεν κάνουν μια έκδοση επίσημη.
 
 ---
 
-Είδες σε μια εφαρμογή μια λειτουργία που θα ήθελες στο δικό σου προϊόν; Ζήτησε από τον πράκτορά σου (agent) να τη διερευνήσει με το Tensor. Μπορεί να εξετάσει την εφαρμογή χωρίς τον πηγαίο κώδικά της, να εξηγήσει πώς λειτουργεί η συγκεκριμένη δυνατότητα, να παρουσιάσει τα τεκμήρια και να υλοποιήσει μια αντίστοιχη έκδοση για το έργο σου.
+Δώσε στον agent σου το πρόγραμμα που θέλεις να καταλάβεις. Το Tensor το ανοίγει, ακολουθεί τον σχετικό κώδικα και αναφέρει τη συμπεριφορά, τις παρατηρήσεις που τη στηρίζουν και όσα δεν μπόρεσε να προσδιορίσει.
 
-Το Tensor συνδέει τον πράκτορά σου με εργαλεία εξέτασης δυαδικών αρχείων με κώδικα μηχανής, εφαρμογών JavaScript και Electron, assemblies .NET και ιστοτόπων. Μπορείς να χρησιμοποιήσεις τα ίδια εργαλεία και από το τερματικό. Η ανάλυση εκτελείται τοπικά και τα αποτελέσματα περιλαμβάνουν τα τεκμήρια και τους περιορισμούς στους οποίους βασίζεται κάθε συμπέρασμα.
+Λειτουργεί με εγγενή δυαδικά αρχεία, πακέτα JavaScript και Electron, συγκροτήματα .NET, πακέτα Android, firmware, αρχεία μοντέλων και ιστότοπους, από MCP client ή τερματικό. Όλα εκτελούνται στον υπολογιστή σου και κάθε αποτέλεσμα διατηρεί τα στοιχεία, τους περιορισμούς και τις ανοιχτές ερωτήσεις που το παρήγαγαν.
 
-Η διαδικασία εγκατάστασης καταχωρίζει το Tensor στον agent σου και εγκαθιστά τις αντίστοιχες οδηγίες εργασίας. Για ανάλυση κώδικα μηχανής μπορείς να χρησιμοποιήσεις μια υπάρχουσα εγκατάσταση του Hopper, του Ghidra, του IDA ή του Kuna. Η διαδικασία εγκατάστασης μπορεί επίσης να εγκαταστήσει το Hopper, εφόσον το εγκρίνεις. Η στατική ανάλυση JavaScript δεν χρειάζεται μηχανή ανάλυσης κώδικα μηχανής.
+Το `npx tensor-agents setup` καταχωρεί το Tensor στον agent σου και προσθέτει τη ροή έρευνας. Η εγγενής ανάλυση χρησιμοποιεί την εγκατάσταση Hopper, Ghidra, IDA ή Kuna που έχεις ήδη, και η εγκατάσταση μπορεί να προσθέσει το Hopper με την έγκρισή σου· η στατική ανάλυση JavaScript δεν χρειάζεται καθόλου μηχανή ανάλυσης.
 
-> **[Επισκέψου τον ιστότοπο του Tensor](https://tensor-9.github.io/tensor/)** για οδηγίες εγκατάστασης, εικονογραφημένους οδηγούς και πραγματικές μελέτες περίπτωσης.
+> **[Άνοιξε τον ιστότοπο του Tensor](https://tensor-9.github.io/tensor/)** για ρύθμιση ανά agent, εικονογραφημένους οδηγούς και πραγματικές μελέτες περιπτώσεων.
 
 ## Γρήγορη εκκίνηση
 
@@ -123,17 +106,19 @@ npx tensor-agents@latest setup
 
 Έλεγξε τις αλλαγές και επανεκκίνησε τον agent σου. Για μεμονωμένες εντολές CLI, χρησιμοποίησε `npx tensor-agents@latest` και στη συνέχεια την εντολή που θέλεις. Με Bun, χρησιμοποίησε `bunx tensor-agents@latest` αντί για `npx tensor-agents@latest`.
 
-## Πώς λειτουργεί το Tensor
+<a id="πώς-λειτουργεί-το-tensor"></a>
 
-Ο agent σου καλεί το Tensor μέσω MCP για να εξετάσει τον στόχο και να ακολουθήσει τον σχετικό κώδικα. Το Tensor επιστρέφει ευρήματα μαζί με τα τεκμήριά τους. Ο agent τα χρησιμοποιεί για να θέσει πρόσθετες ερωτήσεις, να εξηγήσει τη συμπεριφορά ή να γράψει και να δοκιμάσει μια υλοποίηση. Οι εντολές CLI χρησιμοποιούν τις ίδιες ροές εργασίας.
+## Πώς εξελίσσεται μια συνεδρία
+
+Ο agent σου στέλνει στο Tensor μια ερώτηση για έναν τοπικό στόχο μέσω MCP. Το Tensor εξετάζει και ιχνηλατεί τον στόχο με τα ρυθμισμένα εργαλεία ανάλυσης και επιστρέφει τα ευρήματα μαζί με τα στοιχεία τους, ώστε ο agent να μπορεί να ρωτήσει ξανά, να εξηγήσει τη συμπεριφορά ή να γράψει και να δοκιμάσει μια υλοποίηση. Το CLI χρησιμοποιεί τις ίδιες ροές.
 
 ![Ροή διερεύνησης του Tensor: ο agent σου θέτει ένα ερώτημα για έναν τοπικό στόχο, το Tensor τον εξετάζει και ακολουθεί τον κώδικά του με εργαλεία ανάλυσης, και ο agent χρησιμοποιεί τον κώδικα, τις αναφορές και τα άγνωστα στοιχεία που επιστρέφονται για να εξηγήσει, να υλοποιήσει και να δοκιμάσει.](../../website/public/assets/figures/tensor-investigation-flow.svg)
 
 [Άνοιγμα του διαγράμματος σε πλήρες μέγεθος](../../website/public/assets/figures/tensor-investigation-flow.svg).
 
-<a id="current-status"></a>
+<a id="τι-μπορείς-να-αναλύσεις"></a>
 
-## Τι μπορείς να αναλύσεις
+## Υποστηριζόμενοι στόχοι και μορφότυποι
 
 Το Tensor απαιτεί Node.js 22.x (>=22.23.4), 24.x (>=24.22.1) ή 26+ (>=26.12.1), καθώς και npm. Τα πρόσθετα εργαλεία και τα υποστηριζόμενα συστήματα εξαρτώνται από τον στόχο:
 
@@ -194,7 +179,9 @@ npx tensor-agents@latest setup
 
 Οι μορφές κώδικα μηχανής και τα υποστηριζόμενα συστήματα διαφέρουν ανά πάροχο ανάλυσης. Δες τη [ρύθμιση Hopper και Ghidra](../getting-started/installation.md#hopper), τον [οδηγό IDA](../providers/ida-provider.md) (που περιλαμβάνει προαιρετική γέφυρα MCP για κώδικα μηχανής), [Kuna](../kuna-provider.md) και την [πειραματική υποστήριξη Ghidra στα Windows](../providers/windows-ghidra-p0.md). Το Ghidra υποστηρίζει επίσης [ανάλυση DOS 16 bit](../providers/ghidra-dos.md). Για μεγάλα δυαδικά αρχεία, αύξησε το χρονικό όριο εκκίνησης του παρόχου με `TENSOR_GHIDRA_STARTUP_TIMEOUT_MS` ή `TENSOR_HOPPER_STARTUP_TIMEOUT_MS`. Για την επιλογή παρόχου, δες τον [οδηγό CLI](../getting-started/cli.md#choose-a-provider). Έλεγξε τη [διαθεσιμότητα ανά έκδοση](../getting-started/installation.md#released-package-and-main) για λειτουργίες που προστέθηκαν μετά την τελευταία έκδοση στο npm.
 
-## Μελέτες περίπτωσης
+<a id="μελέτες-περίπτωσης"></a>
+
+## Μελέτες περιπτώσεων
 
 <a href="https://tensor-9.github.io/tensor/showcase/">
   <picture>
@@ -232,7 +219,7 @@ npx tensor-agents@latest setup
 
 <a id="build-rl-environments"></a>
 
-## Δημιουργία περιβαλλόντων RL
+## Περιβάλλοντα για agents
 
 Δημιουργήστε ένα τοπικό περιβάλλον όπου ένας πράκτορας AI εξασκείται σε εργασίες όπως η εύρεση ενός issue ή η δημιουργία φακέλου, χωρίς να εκτελείται η αρχική εφαρμογή. Χρησιμοποιήστε το για ενισχυτική μάθηση (RL) ή για να ελέγξετε πόσο καλά ολοκληρώνει εργασίες ο πράκτορας.
 
@@ -348,20 +335,6 @@ npx tensor-agents@latest setup
 - [Κατάλογος εργαλείων](../reference/mcp-contracts.md#generated-catalog): αυτόματα παραγόμενος κατάλογος εργαλείων, παρόχων και εντολών CLI.
 
 Ανάφερε ευπάθειες ακολουθώντας το [SECURITY.md](../../SECURITY.md).
-
-## Ιστορικό αστεριών
-
-🎉 **400.000 αστέρια στο GitHub — σας ευχαριστούμε!**
-
-Ευχαριστούμε όλους όσοι χρησιμοποιούν το Tensor, αναφέρουν σφάλματα, ζητούν νέες λειτουργίες, δοκιμάζουν builds και συνεισφέρουν διορθώσεις.
-
-<a href="https://www.star-history.com/?repos=tensor-9%2Ftensor&amp;type=date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-    <img alt="Ιστορικό αστεριών του Tensor στο GitHub" src="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-  </picture>
-</a>
 
 ## Αποποίηση ευθύνης
 

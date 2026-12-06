@@ -1,51 +1,37 @@
 <div align="center">
 
+<img src="../assets/tensor-readme-hero.svg" alt="Tensor: reverse engineering for your coding agent" width="1200" />
+
 [English](../../README.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · **日本語** · [한국어](README_ko.md) · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · [Bahasa Indonesia](README_id.md) · [Italiano](README_it.md)
 · [Ελληνικά](README_el.md) · [മലയാളം](README_ml.md) · [Roman Urdu](README_ur-Latn.md) · [Română](README_ro.md) · [Български](README_bg.md)
 
-# Tensor：あらゆるものをリバースエンジニアリング
+# Tensor：リバースエンジニアリング・ツールキット
 
-### バイナリ、アプリケーション、実行時の動作を、ひとつの MCP でリバースエンジニアリング。
+### バイナリ、アプリ、実行中のプロセスをエージェントから調べ、すべての答えの根拠を確認できます。
 
-**気に入った機能を見つけたら、その仕組みをバイナリのレベルまで理解する。**
-
-[![npm version](https://img.shields.io/npm/v/tensor-agents?style=flat-square&color=cb3837)](https://www.npmjs.com/package/tensor-agents)
-[![MCP tool catalog](https://img.shields.io/badge/MCP-tool_catalog-5c4ee5?style=flat-square)](../reference/mcp-contracts.md#generated-catalog)
-[![Node.js requirements](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#current-status)
-[![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
-[![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
+[npm](https://www.npmjs.com/package/tensor-agents) · [tool catalog](../reference/mcp-contracts.md#generated-catalog) · [Node.js](#current-status) · [skills.sh](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering) · [MIT](../../LICENSE)
 
 **[ウェブサイト](https://tensor-9.github.io/tensor/ja/) · [ガイド](https://tensor-9.github.io/tensor/ja/guides/) · [事例](https://tensor-9.github.io/tensor/ja/showcase/)**
 
-[クイックスタート](#クイックスタート) · [Tensor の仕組み](#tensor-の仕組み) · [分析できる対象](#分析できる対象) · [事例](#事例) · [RL 環境を構築する](#build-rl-environments) · [よくある質問](#よくある質問) · [ドキュメント](#ドキュメント)
+[クイックスタート](#クイックスタート) · [セッションの流れ](#tensor-の仕組み) · [対応する対象と形式](#分析できる対象) · [事例研究](#事例) · [エージェント環境](#build-rl-environments) · [よくある質問](#よくある質問) · [ドキュメント](#ドキュメント)
 
 <code>npx tensor-agents setup</code>
 
 </div>
 
 > [!IMPORTANT]
-> Tensor の公式配布元： [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/), [tensor-agents](https://www.npmjs.com/package/tensor-agents) (npm).
-> インストールとリリースのリンクは、これらの公式配布元からたどってください。似たリポジトリ名やコピーされた README だけでは、公式の配布物とは確認できません。
-
-<div align="center">
-
-<br />
-
-<img src="../assets/tensor-hopper-analysis.png" alt="Tensor が Hopper 内で分析ブリッジを起動し、ネイティブバイナリを調べる様子" width="1200" />
-
-<br />
-
-</div>
+> Tensor は [tensor-9/tensor](https://github.com/tensor-9/tensor)、[tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/)、[tensor-agents npm パッケージ](https://www.npmjs.com/package/tensor-agents) から公開しています。
+> インストールと更新はこれらの提供元から行ってください。似たリポジトリ名やコピーされた README は、そのビルドが公式であることを示しません。
 
 ---
 
-アプリに、自分の製品にも取り入れたい機能を見つけましたか？エージェントに Tensor で調査を依頼してください。ソースコードがなくてもアプリを調べ、機能の仕組みを説明し、根拠を示したうえで、あなたのプロジェクト向けに実装できます。
+理解したいプログラムをエージェントに渡してください。Tensor が対象を開き、関係するコードをたどり、動作、その裏付けとなる観察、判断できなかった部分を報告します。
 
-Tensor はエージェントを分析ツールにつなぎ、ネイティブバイナリ、JavaScript や Electron のアプリ、.NET アセンブリ、ウェブサイトを調べられるようにします。同じツールをターミナルからも使えます。分析はローカルで実行され、結果には各結論を裏付ける根拠と制限事項が含まれます。
+ネイティブバイナリ、JavaScript／Electron のバンドル、.NET アセンブリ、Android パッケージ、ファームウェア、モデルファイル、Web サイトを、MCP クライアントまたはターミナルから扱えます。解析はすべてお使いのマシン上で実行され、各結果には根拠、限界、未解決の問いが残ります。
 
-セットアップはエージェントに Tensor を登録し、対応するワークフロー指示をインストールします。ネイティブ解析には既存の Hopper、Ghidra、IDA、Kuna を使用でき、承認すれば Hopper をインストールできます。静的 JavaScript 解析にネイティブ解析エンジンは不要です。
+`npx tensor-agents setup` は Tensor をエージェントに登録し、調査ワークフローを追加します。ネイティブ解析には既存の Hopper、Ghidra、IDA、Kuna を使い、承認があればセットアップで Hopper を導入できます。静的 JavaScript 解析には解析エンジンが不要です。
 
-> **[Tensor のウェブサイト](https://tensor-9.github.io/tensor/ja/)**で、セットアップ手順、図解ガイド、実際の事例を確認できます。
+> **[Tensor のサイトを開く](https://tensor-9.github.io/tensor/ja/)** と、エージェント別のセットアップ、図解付きの手順、実際の事例を確認できます。
 
 ## クイックスタート
 
@@ -123,17 +109,19 @@ npx tensor-agents@latest setup
 
 Bun では `npx tensor-agents@latest` の代わりに `bunx tensor-agents@latest` を使ってください。
 
-## Tensor の仕組み
+<a id="tensor-の仕組み"></a>
 
-エージェントは MCP 経由で Tensor を呼び出し、対象を調べて関連するコードを追跡します。Tensor は調査結果と根拠を返します。エージェントはそれを使って追加の質問をしたり、動作を説明したり、実装を書いてテストしたりします。CLI コマンドも同じワークフローを使います。
+## セッションの流れ
+
+エージェントは MCP 経由でローカル対象についての質問を Tensor に送ります。Tensor は設定済みの解析ツールで対象を調査・追跡し、根拠とともに結果を返すので、エージェントは追加の質問、動作の説明、実装の作成とテストを行えます。CLI も同じワークフローを使います。
 
 ![Tensor の調査フロー：エージェントがローカルの対象について質問し、Tensor が分析ツールで調査・追跡します。エージェントは返されたコード、参照、未解明の点を使い、説明、実装、テストを行います。](../../website/public/assets/figures/tensor-investigation-flow.svg)
 
 [原寸大の図を開く](../../website/public/assets/figures/tensor-investigation-flow.svg)。
 
-<a id="current-status"></a>
+<a id="分析できる対象"></a>
 
-## 分析できる対象
+## 対応する対象と形式
 
 Tensor には Node.js 22.x（>=22.23.4）、24.x（>=24.22.1）、または 26+ (>=26.12.1) と npm が必要です。追加のツールや対応ホストは、対象によって異なります。
 
@@ -192,7 +180,9 @@ Tensor には Node.js 22.x（>=22.23.4）、24.x（>=24.22.1）、または 26+ 
 
 対応するネイティブ形式とホストは、プロバイダーによって異なります。[Hopper と Ghidra のセットアップ](../getting-started/installation.md#hopper)、[IDA ガイド](../providers/ida-provider.md)、[Kuna](../kuna-provider.md)、[Windows 向け Ghidra の実験的対応](../providers/windows-ghidra-p0.md)を参照してください。Ghidra は [16 ビット DOS 分析](../providers/ghidra-dos.md)にも対応しています。プロバイダーの選択は [CLI ガイド](../getting-started/cli.md#choose-a-provider)を参照してください。最新の npm リリース以降に追加された機能については、[リリースでの利用可否](../getting-started/installation.md#released-package-and-main)を確認してください。
 
-## 事例
+<a id="事例"></a>
+
+## 事例研究
 
 <a href="https://tensor-9.github.io/tensor/ja/showcase/">
   <picture>
@@ -230,7 +220,7 @@ Tensor で興味深い対象を調べたら、ぜひ共有してください。[
 
 <a id="build-rl-environments"></a>
 
-## RL 環境を構築する
+## エージェント環境
 
 元のアプリを動かさずに、AI エージェントが issue の検索やフォルダーの作成などを練習できるローカル環境を構築します。強化学習（RL）や、エージェントのタスク遂行能力のテストに使えます。
 
@@ -346,20 +336,6 @@ npx tensor-agents@latest setup
 - [ツールカタログ](../reference/mcp-contracts.md#generated-catalog)：ビルド時に生成されるツール、プロバイダー、CLI コマンドの一覧。
 
 脆弱性の報告は [SECURITY.md](../../SECURITY.md) に従ってください。
-
-## スター履歴
-
-🎉 **GitHub スター 400,000 件、ありがとうございます！**
-
-Tensor の利用、バグ報告、機能の要望、ビルドのテスト、修正への貢献に感謝します。
-
-<a href="https://www.star-history.com/?repos=tensor-9%2Ftensor&amp;type=date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-    <img alt="Tensor の GitHub スター履歴" src="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-  </picture>
-</a>
 
 ## 免責事項
 

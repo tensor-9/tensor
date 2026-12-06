@@ -48,8 +48,8 @@ const README_LINK_DRIFT_MUTATIONS = [
     "https://tensor-9.github.io/tensor/zh-CN/guides/?other=1",
   ],
   [
-    'src="../assets/tensor-hopper-analysis.png"',
-    'src="../assets/missing-hopper.png"',
+    'src="../assets/tensor-showcases.svg"',
+    'src="../assets/missing-showcases.svg"',
   ],
   [
     "(docs/reference/mcp-contracts.md#generated-catalog)",

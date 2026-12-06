@@ -1,51 +1,37 @@
 <div align="center">
 
+<img src="../assets/tensor-readme-hero.svg" alt="Tensor: reverse engineering for your coding agent" width="1200" />
+
 [English](../../README.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · **العربية** · [فارسی](README_fa.md) · [Bahasa Indonesia](README_id.md) · [Italiano](README_it.md)
 · [Ελληνικά](README_el.md) · [മലയാളം](README_ml.md) · [Roman Urdu](README_ur-Latn.md) · [Română](README_ro.md) · [Български](README_bg.md)
 
-# Tensor: هندسة عكسية لأي شيء
+# Tensor: مجموعة أدوات الهندسة العكسية
 
-### خادم MCP واحد للهندسة العكسية للملفات الثنائية والتطبيقات والسلوك أثناء التشغيل.
+### افحص الملفات الثنائية والتطبيقات والعمليات قيد التشغيل من وكيلك، واطّلع على الأدلة وراء كل إجابة.
 
-**وجدت ميزة تعجبك؟ افهم طريقة عملها حتى مستوى الشيفرة الثنائية.**
-
-[![npm version](https://img.shields.io/npm/v/tensor-agents?style=flat-square&color=cb3837)](https://www.npmjs.com/package/tensor-agents)
-[![MCP tool catalog](https://img.shields.io/badge/MCP-tool_catalog-5c4ee5?style=flat-square)](../reference/mcp-contracts.md#generated-catalog)
-[![Node.js requirements](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#current-status)
-[![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
-[![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
+[npm](https://www.npmjs.com/package/tensor-agents) · [tool catalog](../reference/mcp-contracts.md#generated-catalog) · [Node.js](#current-status) · [skills.sh](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering) · [MIT](../../LICENSE)
 
 **[الموقع](https://tensor-9.github.io/tensor/ar/) · [الأدلة](https://tensor-9.github.io/tensor/ar/guides/) · [دراسات الحالة](https://tensor-9.github.io/tensor/ar/showcase/)**
 
-[البدء السريع](#البدء-السريع) · [كيف يعمل Tensor](#كيف-يعمل-tensor) · [ما الذي يمكنك تحليله](#ما-الذي-يمكنك-تحليله) · [دراسات الحالة](#دراسات-الحالة) · [إنشاء بيئات التعلم المعزز](#build-rl-environments) · [الأسئلة الشائعة](#الأسئلة-الشائعة) · [أدوات GNU objdump وRizin](../reverse-engineering-tools.md) · [التوثيق](#التوثيق)
+[البدء السريع](#البدء-السريع) · [كيف تسير الجلسة](#كيف-يعمل-tensor) · [الأهداف والصيغ المدعومة](#ما-الذي-يمكنك-تحليله) · [دراسات الحالة](#دراسات-الحالة) · [بيئات للوكلاء](#build-rl-environments) · [الأسئلة الشائعة](#الأسئلة-الشائعة) · [أدوات GNU objdump وRizin](../reverse-engineering-tools.md) · [التوثيق](#التوثيق)
 
 <code>npx tensor-agents setup</code>
 
 </div>
 
 > [!IMPORTANT]
-> المصادر الرسمية لـ Tensor: [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/), [tensor-agents](https://www.npmjs.com/package/tensor-agents) (npm).
-> استخدم روابط التثبيت والإصدارات المنشورة في هذه المصادر الرسمية. تشابه اسم المستودع أو نسخ ملف README لا يثبت أن التنزيل رسمي.
-
-<div align="center">
-
-<br />
-
-<img src="../assets/tensor-hopper-analysis.png" alt="Tensor يشغّل جسر التحليل داخل Hopper لفحص ملف ثنائي للشيفرة الأصلية" width="1200" />
-
-<br />
-
-</div>
+> يُنشر Tensor عبر [tensor-9/tensor](https://github.com/tensor-9/tensor) و[tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/) و[حزمة npm tensor-agents](https://www.npmjs.com/package/tensor-agents).
+> ثبّت وحدّث من هذه المصادر فقط. اسم مستودع مشابه أو README منسوخ لا يجعل البناء رسميًا.
 
 ---
 
-هل وجدت في تطبيق ميزة تريد إضافتها إلى منتجك؟ اطلب من وكيلك استقصاءها باستخدام Tensor. يستطيع فحص التطبيق من دون شيفرته المصدرية، وشرح طريقة عمل الميزة وعرض الأدلة، ثم بناء نسخة تناسب مشروعك.
+أعطِ وكيلك البرنامج الذي تريد فهمه. يفتح Tensor الهدف ويتتبّع الشيفرة ذات الصلة ثم يبلّغ بالسلوك والملاحظات التي تسنده والجوانب التي تعذّر تحديدها.
 
-يربط Tensor وكيلك بأدوات لفحص الملفات الثنائية للشيفرة الأصلية، وتطبيقات JavaScript وElectron، وتجميعات .NET، والمواقع. يمكنك أيضًا استخدام الأدوات نفسها من الطرفية. يجري التحليل محليًا، وتتضمن النتائج الأدلة والقيود التي تستند إليها كل خلاصة.
+يعمل مع الملفات الثنائية الأصلية وحزم JavaScript وElectron وتجميعات .NET وحزم Android والبرامج الثابتة وملفات النماذج والمواقع، من عميل MCP أو الطرفية. كل شيء يعمل على جهازك، وكل نتيجة تحتفظ بالأدلة والحدود والأسئلة المفتوحة التي أنتجتها.
 
-يسجّل الإعداد Tensor لدى وكيلك ويثبّت تعليمات العمل المطابقة. يمكن للتحليل الأصلي استخدام Hopper أو Ghidra أو IDA أو Kuna المثبّت مسبقًا؛ ويمكن تثبيت Hopper بعد موافقتك. لا يحتاج التحليل الثابت لـ JavaScript إلى محرك تحليل أصلي.
+يسجّل `npx tensor-agents setup` Tensor لدى وكيلك ويضيف مسار التحقيق. يستخدم التحليل الأصلي تثبيت Hopper أو Ghidra أو IDA أو Kuna الموجود لديك، ويمكن للإعداد تثبيت Hopper بموافقتك؛ أما التحليل الساكن لـ JavaScript فلا يحتاج إلى محرك تحليل على الإطلاق.
 
-> **[زر موقع Tensor](https://tensor-9.github.io/tensor/ar/)** للاطلاع على تعليمات الإعداد والأدلة المصوّرة ودراسات الحالة الفعلية.
+> **[افتح موقع Tensor](https://tensor-9.github.io/tensor/ar/)** للاطلاع على الإعداد لكل وكيل والأدلة المصوّرة ودراسات الحالة الفعلية.
 
 ## البدء السريع
 
@@ -123,17 +109,19 @@ npx tensor-agents@latest setup
 
 مع Bun، استخدم `bunx tensor-agents@latest` بدلًا من `npx tensor-agents@latest`.
 
-## كيف يعمل Tensor
+<a id="كيف-يعمل-tensor"></a>
 
-يستدعي وكيلك Tensor عبر MCP لفحص الهدف وتتبع الشيفرة ذات الصلة. يعيد Tensor النتائج مع أدلتها. يستخدمها الوكيل لطرح أسئلة متابعة، أو شرح السلوك، أو كتابة تنفيذ واختباره. تستخدم أوامر CLI سير العمل نفسه.
+## كيف تسير الجلسة
+
+يرسل وكيلك سؤالًا عن هدف محلي إلى Tensor عبر MCP. يفحص Tensor الهدف ويتتبّعه بأدوات التحليل المهيأة، ثم يعيد النتائج مع أدلتها كي يواصل الوكيل الأسئلة أو يشرح السلوك أو يكتب تنفيذًا ويختبره. تستخدم واجهة CLI المسارات نفسها.
 
 ![مسار الاستقصاء في Tensor: يسأل وكيلك عن هدف محلي، ويفحصه Tensor ويتتبعه بأدوات التحليل، ثم يستخدم الوكيل الشيفرة والمراجع والجوانب غير المحسومة التي أعادتها الأدوات لشرح السلوك وتنفيذه واختباره.](../../website/public/assets/figures/tensor-investigation-flow.svg)
 
 [افتح الشكل بحجمه الكامل](../../website/public/assets/figures/tensor-investigation-flow.svg).
 
-<a id="current-status"></a>
+<a id="ما-الذي-يمكنك-تحليله"></a>
 
-## ما الذي يمكنك تحليله
+## الأهداف والصيغ المدعومة
 
 يتطلب Tensor إصدار Node.js 22.x (>=22.23.4) أو 24.x (>=24.22.1) أو 26+ (>=26.12.1)، إضافة إلى npm. تعتمد الأدوات الإضافية والأنظمة المضيفة المدعومة على الهدف:
 
@@ -190,6 +178,8 @@ npx tensor-agents@latest setup
 
 تختلف صيغ ملفات الشيفرة الأصلية والأنظمة المضيفة المدعومة باختلاف الموفّر. راجع [إعداد Hopper وGhidra](../getting-started/installation.md#hopper)، و[دليل IDA](../providers/ida-provider.md)، [Kuna](../kuna-provider.md)، و[دعم Ghidra التجريبي على Windows](../providers/windows-ghidra-p0.md). يدعم Ghidra أيضًا [تحليل DOS ذي 16 بت](../providers/ghidra-dos.md). لاختيار الموفّر، راجع [دليل CLI](../getting-started/cli.md#choose-a-provider). تحقّق من [توفر الميزات في الإصدارات](../getting-started/installation.md#released-package-and-main) للميزات المضافة بعد أحدث إصدار على npm.
 
+<a id="دراسات-الحالة"></a>
+
 ## دراسات الحالة
 
 <a href="https://tensor-9.github.io/tensor/ar/showcase/">
@@ -228,7 +218,7 @@ npx tensor-agents@latest setup
 
 <a id="build-rl-environments"></a>
 
-## إنشاء بيئات التعلم المعزز
+## بيئات للوكلاء
 
 أنشئ بيئة محلية يتدرب فيها وكيل الذكاء الاصطناعي على مهام مثل البحث عن مشكلة أو إنشاء مجلد، دون تشغيل التطبيق الأصلي. استخدمها للتعلم المعزز (RL) أو لاختبار قدرة الوكيل على إنجاز المهام.
 
@@ -344,20 +334,6 @@ npx tensor-agents@latest setup
 - [كتالوج الأدوات](../reference/mcp-contracts.md#generated-catalog): قائمة الأدوات والموفّرين وأوامر CLI المولّدة أثناء البناء.
 
 أبلغ عن الثغرات وفق [SECURITY.md](../../SECURITY.md).
-
-## سجل النجوم
-
-🎉 **400,000 نجمة على GitHub — شكرًا لكم!**
-
-شكرًا لكل من يستخدم Tensor، ويبلّغ عن الأخطاء، ويقترح ميزات، ويختبر إصدارات البناء، ويساهم بالإصلاحات.
-
-<a href="https://www.star-history.com/?repos=tensor-9%2Ftensor&amp;type=date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-    <img alt="سجل نجوم Tensor على GitHub" src="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-  </picture>
-</a>
 
 ## إخلاء المسؤولية
 

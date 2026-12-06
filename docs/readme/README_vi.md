@@ -1,51 +1,37 @@
 <div align="center">
 
+<img src="../assets/tensor-readme-hero.svg" alt="Tensor: reverse engineering for your coding agent" width="1200" />
+
 [English](../../README.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Türkçe](README_tr.md) · [Русский](README_ru.md) · **Tiếng Việt** · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · [Bahasa Indonesia](README_id.md) · [Italiano](README_it.md)
 · [Ελληνικά](README_el.md) · [മലയാളം](README_ml.md) · [Roman Urdu](README_ur-Latn.md) · [Română](README_ro.md) · [Български](README_bg.md)
 
-# Tensor: Kỹ thuật dịch ngược cho mọi thứ
+# Tensor: bộ công cụ dịch ngược
 
-### Một MCP để dịch ngược tệp nhị phân, ứng dụng và hành vi khi chạy.
+### Kiểm tra tệp nhị phân, ứng dụng và tiến trình đang chạy từ tác nhân của bạn, kèm bằng chứng cho mỗi câu trả lời.
 
-**Thấy một tính năng bạn thích? Hiểu cách nó hoạt động, đến tận mức mã nhị phân.**
-
-[![npm version](https://img.shields.io/npm/v/tensor-agents?style=flat-square&color=cb3837)](https://www.npmjs.com/package/tensor-agents)
-[![MCP tool catalog](https://img.shields.io/badge/MCP-tool_catalog-5c4ee5?style=flat-square)](../reference/mcp-contracts.md#generated-catalog)
-[![Node.js requirements](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#current-status)
-[![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
-[![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
+[npm](https://www.npmjs.com/package/tensor-agents) · [tool catalog](../reference/mcp-contracts.md#generated-catalog) · [Node.js](#current-status) · [skills.sh](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering) · [MIT](../../LICENSE)
 
 **[Trang web](https://tensor-9.github.io/tensor/vi/) · [Hướng dẫn](https://tensor-9.github.io/tensor/vi/guides/) · [Các nghiên cứu điển hình](https://tensor-9.github.io/tensor/vi/showcase/)**
 
-[Bắt đầu nhanh](#bắt-đầu-nhanh) · [Cách Tensor hoạt động](#cách-tensor-hoạt-động) · [Những gì bạn có thể phân tích](#những-gì-bạn-có-thể-phân-tích) · [Các nghiên cứu điển hình](#các-nghiên-cứu-điển-hình) · [Xây dựng môi trường RL](#build-rl-environments) · [Câu hỏi thường gặp](#câu-hỏi-thường-gặp) · [Tài liệu](#tài-liệu)
+[Bắt đầu nhanh](#bắt-đầu-nhanh) · [Một phiên diễn ra thế nào](#cách-tensor-hoạt-động) · [Mục tiêu và định dạng được hỗ trợ](#những-gì-bạn-có-thể-phân-tích) · [Nghiên cứu tình huống](#các-nghiên-cứu-điển-hình) · [Môi trường cho tác nhân](#build-rl-environments) · [Câu hỏi thường gặp](#câu-hỏi-thường-gặp) · [Tài liệu](#tài-liệu)
 
 <code>npx tensor-agents setup</code>
 
 </div>
 
 > [!IMPORTANT]
-> Các nguồn chính thức của Tensor: [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/), [tensor-agents](https://www.npmjs.com/package/tensor-agents) (npm).
-> Hãy dùng các liên kết cài đặt và bản phát hành từ những nguồn chính thức này. Tên kho mã tương tự hoặc README được sao chép không chứng minh rằng tệp tải xuống là bản chính thức.
-
-<div align="center">
-
-<br />
-
-<img src="../assets/tensor-hopper-analysis.png" alt="Tensor khởi chạy cầu nối phân tích bên trong Hopper khi kiểm tra tệp nhị phân mã máy" width="1200" />
-
-<br />
-
-</div>
+> Tensor được phát hành qua [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/) và [gói npm tensor-agents](https://www.npmjs.com/package/tensor-agents).
+> Chỉ cài đặt và cập nhật từ những nguồn đó. Tên kho tương tự hay README bị sao chép không làm cho một bản dựng trở thành chính thức.
 
 ---
 
-Bạn thấy một tính năng trong ứng dụng và muốn đưa nó vào sản phẩm của mình? Hãy nhờ tác nhân của bạn điều tra bằng Tensor. Tác nhân có thể kiểm tra ứng dụng mà không cần mã nguồn, giải thích cách tính năng hoạt động, đưa ra bằng chứng và xây dựng một phiên bản cho dự án của bạn.
+Giao cho tác nhân chương trình bạn muốn hiểu. Tensor mở mục tiêu, lần theo đoạn mã liên quan và báo cáo hành vi, những quan sát làm căn cứ và phần chưa thể xác định.
 
-Tensor kết nối tác nhân của bạn với các công cụ kiểm tra tệp nhị phân mã máy, ứng dụng JavaScript và Electron, assembly .NET và trang web. Bạn cũng có thể dùng các công cụ đó từ terminal. Việc phân tích chạy cục bộ; kết quả bao gồm bằng chứng và giới hạn làm cơ sở cho từng kết luận.
+Công cụ xử lý tệp nhị phân gốc, gói JavaScript và Electron, assembly .NET, gói Android, firmware, tệp mô hình và trang web, từ máy khách MCP hoặc terminal. Mọi thứ chạy trên máy của bạn, và mỗi kết quả giữ lại bằng chứng, giới hạn và câu hỏi còn mở.
 
-Thiết lập đăng ký Tensor với tác nhân và cài hướng dẫn công việc tương ứng. Phân tích native dùng Hopper, Ghidra, IDA hoặc Kuna có sẵn; có thể cài Hopper sau khi bạn chấp thuận. Phân tích tĩnh JavaScript không cần công cụ phân tích native.
+`npx tensor-agents setup` đăng ký Tensor với tác nhân của bạn và thêm quy trình điều tra. Phân tích gốc dùng bản cài Hopper, Ghidra, IDA hoặc Kuna sẵn có, và trình thiết lập có thể cài Hopper khi bạn chấp thuận; phân tích JavaScript tĩnh không cần công cụ phân tích nào.
 
-> **[Truy cập trang web Tensor](https://tensor-9.github.io/tensor/vi/)** để xem cách thiết lập, hướng dẫn có hình minh họa và các nghiên cứu điển hình thực tế.
+> **[Mở trang Tensor](https://tensor-9.github.io/tensor/vi/)** để xem thiết lập cho từng tác nhân, hướng dẫn có hình và các tình huống thực tế.
 
 ## Bắt đầu nhanh
 
@@ -123,17 +109,19 @@ Xem lại thay đổi cấu hình và khởi động lại tác nhân. Với l�
 
 Với Bun, dùng `bunx tensor-agents@latest` thay cho `npx tensor-agents@latest`.
 
-## Cách Tensor hoạt động
+<a id="cách-tensor-hoạt-động"></a>
 
-Tác nhân gọi Tensor qua MCP để kiểm tra mục tiêu và lần theo mã liên quan. Tensor trả về các phát hiện kèm bằng chứng. Tác nhân dùng chúng để đặt câu hỏi tiếp theo, giải thích hành vi hoặc viết và kiểm thử một cách triển khai. Các lệnh CLI sử dụng cùng quy trình.
+## Một phiên diễn ra thế nào
+
+Tác nhân gửi Tensor câu hỏi về mục tiêu cục bộ qua MCP. Tensor kiểm tra và lần theo mục tiêu bằng các công cụ phân tích đã cấu hình, rồi trả về phát hiện kèm bằng chứng để tác nhân hỏi tiếp, giải thích hành vi hoặc viết và kiểm thử bản triển khai. CLI dùng cùng các quy trình đó.
 
 ![Quy trình điều tra của Tensor: tác nhân hỏi về mục tiêu cục bộ, Tensor kiểm tra và lần theo mục tiêu bằng công cụ phân tích, rồi tác nhân dùng mã, tham chiếu và những điểm chưa biết được trả về để giải thích, triển khai và kiểm thử.](../../website/public/assets/figures/tensor-investigation-flow.svg)
 
 [Mở hình ở kích thước đầy đủ](../../website/public/assets/figures/tensor-investigation-flow.svg).
 
-<a id="current-status"></a>
+<a id="những-gì-bạn-có-thể-phân-tích"></a>
 
-## Những gì bạn có thể phân tích
+## Mục tiêu và định dạng được hỗ trợ
 
 Tensor yêu cầu Node.js 22.x (>=22.23.4), 24.x (>=24.22.1) hoặc 26+ (>=26.12.1), cùng với npm. Công cụ bổ sung và nền tảng chạy Tensor được hỗ trợ tùy thuộc vào mục tiêu:
 
@@ -192,7 +180,9 @@ Với tệp nhị phân lớn, tăng hạn khởi động bằng `TENSOR_GHIDRA_
 
 Định dạng mã máy và nền tảng chạy Tensor được hỗ trợ khác nhau tùy trình phân tích. Xem [thiết lập Hopper và Ghidra](../getting-started/installation.md#hopper), [hướng dẫn IDA](../providers/ida-provider.md), [Kuna](../kuna-provider.md) và [hỗ trợ Ghidra thử nghiệm trên Windows](../providers/windows-ghidra-p0.md). Ghidra cũng hỗ trợ [phân tích DOS 16 bit](../providers/ghidra-dos.md). Để chọn trình phân tích, xem [hướng dẫn CLI](../getting-started/cli.md#choose-a-provider). Kiểm tra [khả năng sử dụng theo bản phát hành](../getting-started/installation.md#released-package-and-main) đối với tính năng được bổ sung sau phiên bản npm mới nhất.
 
-## Các nghiên cứu điển hình
+<a id="các-nghiên-cứu-điển-hình"></a>
+
+## Nghiên cứu tình huống
 
 <a href="https://tensor-9.github.io/tensor/vi/showcase/">
   <picture>
@@ -230,7 +220,7 @@ Nếu bạn dùng Tensor cho một mục tiêu thú vị, chúng tôi muốn bi�
 
 <a id="build-rl-environments"></a>
 
-## Xây dựng môi trường RL
+## Môi trường cho tác nhân
 
 Tạo môi trường cục bộ để tác tử AI luyện các tác vụ như tìm issue hoặc tạo thư mục mà không cần chạy ứng dụng gốc. Dùng môi trường này cho học tăng cường (RL) hoặc để kiểm tra khả năng hoàn thành tác vụ của tác tử.
 
@@ -346,20 +336,6 @@ Bắt đầu với [hướng dẫn thực hành](https://tensor-9.github.io/tens
 - [Danh mục công cụ](../reference/mcp-contracts.md#generated-catalog): danh sách công cụ, trình phân tích và lệnh CLI được tạo khi dựng dự án.
 
 Báo cáo lỗ hổng theo [SECURITY.md](../../SECURITY.md).
-
-## Lịch sử sao
-
-🎉 **400.000 sao trên GitHub — xin cảm ơn!**
-
-Cảm ơn mọi người đã sử dụng Tensor, báo lỗi, đề xuất tính năng, kiểm thử bản dựng và đóng góp bản sửa lỗi.
-
-<a href="https://www.star-history.com/?repos=tensor-9%2Ftensor&amp;type=date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-    <img alt="Lịch sử sao GitHub của Tensor" src="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-  </picture>
-</a>
 
 ## Miễn trừ trách nhiệm
 

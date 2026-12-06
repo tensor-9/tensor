@@ -1,53 +1,39 @@
 <div align="center" dir="rtl">
 
+<img src="../assets/tensor-readme-hero.svg" alt="Tensor: reverse engineering for your coding agent" width="1200" />
+
 [English](../../README.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · **فارسی** · [Bahasa Indonesia](README_id.md) · [Italiano](README_it.md)
 · [Ελληνικά](README_el.md) · [മലയാളം](README_ml.md) · [Roman Urdu](README_ur-Latn.md) · [Română](README_ro.md) · [Български](README_bg.md)
 
-# Tensor: مهندسی معکوس هر چیزی
+# Tensor: جعبه‌ابزار مهندسی معکوس
 
-### یک MCP برای مهندسی معکوس فایل‌های باینری، برنامه‌ها و رفتار زمان اجرا.
+### فایل‌های باینری، برنامه‌ها و فرایندهای در حال اجرا را از ایجنت خود بررسی کنید و شواهد پشت هر پاسخ را ببینید.
 
-**قابلیتی دیده‌اید که دوستش دارید؟ سازوکارش را تا سطح باینری درک کنید.**
-
-[![npm version](https://img.shields.io/npm/v/tensor-agents?style=flat-square&color=cb3837)](https://www.npmjs.com/package/tensor-agents)
-[![MCP tool catalog](https://img.shields.io/badge/MCP-tool_catalog-5c4ee5?style=flat-square)](../reference/mcp-contracts.md#generated-catalog)
-[![Node.js requirements](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#current-status)
-[![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
-[![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
+[npm](https://www.npmjs.com/package/tensor-agents) · [tool catalog](../reference/mcp-contracts.md#generated-catalog) · [Node.js](#current-status) · [skills.sh](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering) · [MIT](../../LICENSE)
 
 **[وب‌سایت](https://tensor-9.github.io/tensor/fa/) · [راهنماها](https://tensor-9.github.io/tensor/fa/guides/) · [نمونه‌های عملی](https://tensor-9.github.io/tensor/fa/showcase/)**
 
-[شروع سریع](#شروع-سریع) · [Tensor چگونه کار می‌کند؟](#tensor-چگونه-کار-می‌کند) · [چه چیزهایی را میتوان تحلیل کرد؟](#چه-چیزهایی-را-می‌توان-تحلیل-کرد) · [نمونه‌های عملی](#نمونه‌های-عملی) · [ساخت محیط‌های RL](#build-rl-environments) · [پرسش‌های متداول](#پرسش‌های-متداول) · [مستندات](#مستندات)
+[شروع سریع](#شروع-سریع) · [یک جلسه چگونه پیش می‌رود](#tensor-چگونه-کار-می‌کند) · [هدف‌ها و قالب‌های پشتیبانی‌شده](#چه-چیزهایی-را-می‌توان-تحلیل-کرد) · [بررسی موارد](#نمونه‌های-عملی) · [محیط‌های ایجنت](#build-rl-environments) · [پرسش‌های متداول](#پرسش‌های-متداول) · [مستندات](#مستندات)
 
 <code>npx tensor-agents setup</code>
 
 </div>
 
 > [!IMPORTANT]
-> منابع رسمی Tensor: [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/), [tensor-agents](https://www.npmjs.com/package/tensor-agents) (npm).
-> از پیوندهای نصب و انتشار در این منابع رسمی استفاده کنید. نام مشابه مخزن یا README کپی‌شده ثابت نمی‌کند که فایل دانلودی رسمی است.
-
-<div align="center" dir="rtl">
-
-<br />
-
-<img src="../assets/tensor-hopper-analysis.png" alt="اجرای پل تحلیل Tensor در Hopper هنگام بررسی یک فایل باینری بومی" width="1200" />
-
-<br />
-
-</div>
+> Tensor از طریق [tensor-9/tensor](https://github.com/tensor-9/tensor)، [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/) و [بستهٔ npm tensor-agents](https://www.npmjs.com/package/tensor-agents) منتشر می‌شود.
+> نصب و به‌روزرسانی را فقط از همین منابع انجام دهید. نام مخزن مشابه یا README کپی‌شده یک ساخت را رسمی نمی‌کند.
 
 ---
 
 <div dir="rtl">
 
-قابلیتی در یک برنامه دیده‌اید که می‌خواهید در محصول خودتان داشته باشید؟ از ایجنت خود بخواهید با Tensor آن را بررسی کند. ایجنت می‌تواند بدون دسترسی به کد منبع برنامه، نحوهٔ کار قابلیت را بررسی و توضیح دهد، شواهد را نشان دهد و نسخه‌ای مشابه برای پروژهٔ شما بسازد.
+برنامه‌ای را که می‌خواهید درک کنید به ایجنت خود بدهید. Tensor آن را باز می‌کند، کد مرتبط را دنبال می‌کند و رفتار، مشاهدات پشتیبان آن و بخش‌هایی را که نتوانسته تعیین کند گزارش می‌دهد.
 
-Tensor ایجنت شما را به ابزارهایی برای بررسی باینری‌های بومی، برنامه‌های JavaScript و Electron، اسمبلی‌های .NET و وب‌سایت‌ها متصل می‌کند. همین ابزارها از ترمینال نیز قابل استفاده‌اند. تحلیل به‌صورت محلی انجام می‌شود و نتایج شامل شواهد و محدودیت‌های پشت هر نتیجه‌گیری هستند.
+روی باینری‌های بومی، بسته‌های JavaScript و Electron، اسمبلی‌های .NET، بسته‌های Android، فریم‌ور، فایل‌های مدل و وب‌سایت‌ها کار می‌کند، از یک کلاینت MCP یا ترمینال. همه‌چیز روی رایانهٔ شما اجرا می‌شود و هر نتیجه شواهد، محدودیت‌ها و پرسش‌های باز خود را نگه می‌دارد.
 
-راه‌اندازی، Tensor را در ایجنت ثبت و دستورالعمل‌های متناظر را نصب می‌کند. تحلیل بومی می‌تواند از Hopper، Ghidra، IDA یا Kuna موجود استفاده کند؛ نصب Hopper پس از تأیید شما ممکن است. تحلیل ایستای JavaScript به موتور تحلیل بومی نیاز ندارد.
+`npx tensor-agents setup` تنسور را در ایجنت شما ثبت می‌کند و گردش‌کار بررسی را اضافه می‌کند. تحلیل بومی از نصب موجود Hopper، Ghidra، IDA یا Kuna استفاده می‌کند و نصب‌کننده با تأیید شما می‌تواند Hopper را هم نصب کند؛ تحلیل ایستای JavaScript به هیچ موتور تحلیلی نیاز ندارد.
 
-> برای دستورالعمل‌های راه‌اندازی، راهنماهای تصویری و مطالعات موردی واقعی، **[به وب‌سایت Tensor مراجعه کنید](https://tensor-9.github.io/tensor/fa/)**.
+> **[وب‌سایت Tensor را باز کنید](https://tensor-9.github.io/tensor/fa/)** تا راه‌اندازی برای هر ایجنت، راهنماهای تصویری و مطالعات موردی واقعی را ببینید.
 
 ## شروع سریع
 
@@ -125,17 +111,19 @@ npx tensor-agents@latest setup
 
 با Bun، به‌جای `npx tensor-agents@latest` از `bunx tensor-agents@latest` استفاده کنید.
 
-## Tensor چگونه کار می‌کند؟
+<a id="tensor-چگونه-کار-می‌کند"></a>
 
-ایجنت شما از طریق MCP، Tensor را فراخوانی می‌کند تا هدف را بررسی و کد مرتبط را ردیابی کند. Tensor یافته‌ها را همراه با شواهد برمی‌گرداند. ایجنت از این نتایج برای طرح پرسش‌های تکمیلی، توضیح رفتار یا نوشتن و آزمایش یک پیاده‌سازی استفاده می‌کند. دستورات CLI نیز از همین گردش‌کارها بهره می‌برند.
+## یک جلسه چگونه پیش می‌رود
+
+ایجنت شما پرسشی دربارهٔ یک هدف محلی را از طریق MCP به Tensor می‌فرستد. Tensor هدف را با ابزارهای تحلیل پیکربندی‌شده بررسی و ردیابی می‌کند و سپس یافته‌ها را همراه با شواهد برمی‌گرداند تا ایجنت ادامه دهد، رفتار را توضیح دهد یا پیاده‌سازی را بنویسد و آزمایش کند. CLI از همان گردش‌کارها استفاده می‌کند.
 
 ![جریان بررسی Tensor: ایجنت دربارهٔ هدف محلی سؤال می‌پرسد، Tensor آن را با ابزارهای تحلیل بررسی و ردیابی می‌کند و ایجنت از کد، ارجاعات و ناشناخته‌های بازگردانده‌شده برای توضیح، پیاده‌سازی و آزمایش استفاده می‌کند.](../../website/public/assets/figures/tensor-investigation-flow.svg)
 
 [نمایش تصویر در اندازهٔ کامل](../../website/public/assets/figures/tensor-investigation-flow.svg).
 
-<a id="current-status"></a>
+<a id="چه-چیزهایی-را-می‌توان-تحلیل-کرد"></a>
 
-## چه چیزهایی را می‌توان تحلیل کرد؟
+## هدف‌ها و قالب‌های پشتیبانی‌شده
 
 Tensor به Node.js 22.x (>=22.23.4)، 24.x (>=24.22.1) یا 26+ (>=26.12.1)، به‌همراه npm نیاز دارد. ابزارهای اضافی و پشتیبانی سیستم میزبان به نوع هدف بستگی دارند:
 
@@ -194,7 +182,9 @@ Tensor به Node.js 22.x (>=22.23.4)، 24.x (>=24.22.1) یا 26+ (>=26.12.1)، �
 
 فرمت‌های بومی و پشتیبانی سیستم میزبان بر اساس ارائه‌دهنده متفاوت‌اند. [راه‌اندازی Hopper و Ghidra](../getting-started/installation.md#hopper)، [راهنمای IDA](../providers/ida-provider.md)، [Kuna](../kuna-provider.md) و [پشتیبانی آزمایشی Ghidra در ویندوز](../providers/windows-ghidra-p0.md) را ببینید. Ghidra همچنین از [تحلیل DOS شانزده‌بیتی](../providers/ghidra-dos.md) پشتیبانی می‌کند. برای انتخاب ارائه‌دهنده، به [راهنمای CLI](../getting-started/cli.md#choose-a-provider) مراجعه کنید. برای قابلیت‌هایی که پس از آخرین انتشار npm اضافه شده‌اند، [وضعیت انتشار](../getting-started/installation.md#released-package-and-main) را بررسی کنید.
 
-## نمونه‌های عملی
+<a id="نمونه‌های-عملی"></a>
+
+## بررسی موارد
 
 <a href="https://tensor-9.github.io/tensor/fa/showcase/">
   <picture>
@@ -232,7 +222,7 @@ API کلیپ‌بورد در renderer را پیدا کنید، مسیر آن ر�
 
 <a id="build-rl-environments"></a>
 
-## ساخت محیط‌های RL
+## محیط‌های ایجنت
 
 محیطی محلی بسازید تا عامل هوش مصنوعی بدون اجرای برنامهٔ اصلی، کارهایی مثل پیدا کردن یک مسئله یا ساخت پوشه را تمرین کند. از آن برای یادگیری تقویتی (RL) یا سنجش توانایی عامل در انجام کارها استفاده کنید.
 
@@ -341,14 +331,6 @@ npx tensor-agents@latest setup
 - [فهرست ابزارها](../reference/mcp-contracts.md#generated-catalog): فهرست تولیدشده هنگام build از ابزارها، ارائه‌دهندگان و دستورات CLI.
 
 آسیب‌پذیری‌ها را از طریق [SECURITY.md](../../SECURITY.md) گزارش کنید.
-
-## تاریخچهٔ ستاره‌ها
-
-🎉 **۴۰۰٬۰۰۰ ستارهٔ GitHub — سپاسگزاریم!**
-
-از همهٔ کسانی که از Tensor استفاده می‌کنند، خطاها را گزارش می‌دهند، قابلیت‌های جدید پیشنهاد می‌کنند، buildها را آزمایش می‌کنند و در بهبود پروژه مشارکت دارند سپاسگزاریم.
-
-<a href="https://www.star-history.com/?repos=tensor-9%2Ftensor&amp;type=date"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date&amp;theme=dark&amp;legend=top-left" /><source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" /><img alt="تاریخچهٔ ستاره‌های GitHub پروژهٔ Tensor" src="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" /></picture></a>
 
 ## سلب مسئولیت
 

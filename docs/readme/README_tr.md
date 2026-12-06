@@ -1,51 +1,37 @@
 <div align="center">
 
+<img src="../assets/tensor-readme-hero.svg" alt="Tensor: reverse engineering for your coding agent" width="1200" />
+
 [English](../../README.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · **Türkçe** · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · [Bahasa Indonesia](README_id.md) · [Italiano](README_it.md)
 · [Ελληνικά](README_el.md) · [മലയാളം](README_ml.md) · [Roman Urdu](README_ur-Latn.md) · [Română](README_ro.md) · [Български](README_bg.md)
 
-# Tensor: Her şeyi tersine mühendislikle inceleyin
+# Tensor: Tersine Mühendislik Araç Seti
 
-### İkili dosyaların, uygulamaların ve çalışma zamanı davranışının tersine mühendisliği için tek bir MCP.
+### İkili dosyaları, uygulamaları ve çalışan süreçleri ajanınızdan inceleyin; her yanıtın arkasındaki kanıtı görün.
 
-**Beğendiğiniz bir özellik mi gördünüz? İkili kod düzeyine kadar nasıl çalıştığını anlayın.**
-
-[![npm version](https://img.shields.io/npm/v/tensor-agents?style=flat-square&color=cb3837)](https://www.npmjs.com/package/tensor-agents)
-[![MCP tool catalog](https://img.shields.io/badge/MCP-tool_catalog-5c4ee5?style=flat-square)](../reference/mcp-contracts.md#generated-catalog)
-[![Node.js requirements](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#current-status)
-[![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
-[![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
+[npm](https://www.npmjs.com/package/tensor-agents) · [tool catalog](../reference/mcp-contracts.md#generated-catalog) · [Node.js](#current-status) · [skills.sh](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering) · [MIT](../../LICENSE)
 
 **[Web sitesi](https://tensor-9.github.io/tensor/tr/) · [Rehberler](https://tensor-9.github.io/tensor/tr/guides/) · [Örnek çalışmalar](https://tensor-9.github.io/tensor/tr/showcase/)**
 
-[Hızlı başlangıç](#hızlı-başlangıç) · [Tensor nasıl çalışır](#tensor-nasıl-çalışır) · [Neleri analiz edebilirsiniz](#neleri-analiz-edebilirsiniz) · [Örnek çalışmalar](#örnek-çalışmalar) · [RL ortamları oluşturun](#build-rl-environments) · [Sık sorulan sorular](#sık-sorulan-sorular) · [GNU objdump ve Rizin araçları](../reverse-engineering-tools.md) · [Belgeler](#belgeler)
+[Hızlı başlangıç](#hızlı-başlangıç) · [Bir oturum nasıl ilerler](#tensor-nasıl-çalışır) · [Desteklenen hedefler ve biçimler](#neleri-analiz-edebilirsiniz) · [Vaka incelemeleri](#örnek-çalışmalar) · [Ajan ortamları](#build-rl-environments) · [Sık sorulan sorular](#sık-sorulan-sorular) · [GNU objdump ve Rizin araçları](../reverse-engineering-tools.md) · [Belgeler](#belgeler)
 
 <code>npx tensor-agents setup</code>
 
 </div>
 
 > [!IMPORTANT]
-> Tensor’nın resmî kaynakları: [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/), [tensor-agents](https://www.npmjs.com/package/tensor-agents) (npm).
-> Kurulum ve sürüm bağlantılarını bu resmî kaynaklardan takip edin. Benzer bir depo adı veya kopyalanmış bir README, indirilen dosyanın resmî olduğunu kanıtlamaz.
-
-<div align="center">
-
-<br />
-
-<img src="../assets/tensor-hopper-analysis.png" alt="Tensor, yerel bir ikili dosyayı incelerken Hopper içinde analiz köprüsünü başlatıyor" width="1200" />
-
-<br />
-
-</div>
+> Tensor, [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/) ve [tensor-agents npm paketi](https://www.npmjs.com/package/tensor-agents) üzerinden yayımlanır.
+> Kurulum ve güncellemeleri bu kaynaklardan yapın. Benzer bir depo adı veya kopyalanmış bir README, bir derlemenin resmî olduğunu göstermez.
 
 ---
 
-Bir uygulamada kendi ürününüze eklemek istediğiniz bir özellik mi gördünüz? Ajanınızdan Tensor ile araştırmasını isteyin. Kaynak kodu olmadan uygulamayı inceleyebilir, özelliğin nasıl çalıştığını açıklayabilir, kanıtları gösterebilir ve projenize uygun bir sürümünü geliştirebilir.
+Anlamak istediğiniz programı ajanınıza verin. Tensor hedefi açar, ilgili kodu izler ve davranışı, bu davranışı destekleyen gözlemleri ve belirleyemediği kısımları bildirir.
 
-Tensor, ajanınızı yerel makine kodu içeren ikili dosyaları, JavaScript ve Electron uygulamalarını, .NET derlemelerini ve web sitelerini inceleyen araçlara bağlar. Aynı araçları terminalden de kullanabilirsiniz. Analiz yerel olarak çalışır; sonuçlar her çıkarımın dayandığı kanıtları ve sınırlamaları içerir.
+Yerel ikili dosyalar, JavaScript ve Electron paketleri, .NET derlemeleri, Android paketleri, firmware, model dosyaları ve web siteleri üzerinde MCP istemcisinden veya terminalden çalışır. Her şey kendi makinenizde çalışır; her sonuç, kendisini üreten kanıtları, sınırlamaları ve açık soruları saklar.
 
-Kurulum, Tensor'yı ajanınıza kaydeder ve uyumlu iş akışı talimatlarını yükler. Yerel makine kodu analizi mevcut bir Hopper, Ghidra, IDA veya Kuna kurulumunu kullanabilir; kurulum işlemi, onayınızla isteğe bağlı olarak Hopper da yükleyebilir. Statik JavaScript analizi bu yerel analiz motorlarından hiçbirine ihtiyaç duymaz.
+`npx tensor-agents setup`, Tensor'ı ajanınıza kaydeder ve inceleme iş akışını ekler. Yerel analiz mevcut Hopper, Ghidra, IDA veya Kuna kurulumunuzu kullanır; onayınızla kurulum Hopper'ı da yükleyebilir. Statik JavaScript analizi hiçbir analiz motoruna ihtiyaç duymaz.
 
-> Kurulum talimatları, görselli rehberler ve gerçek örnek çalışmalar için **[Tensor web sitesini ziyaret edin](https://tensor-9.github.io/tensor/tr/)**.
+> Ajan bazında kurulum, görselli adımlar ve gerçek örnekler için **[Tensor sitesini açın](https://tensor-9.github.io/tensor/tr/)**.
 
 ## Hızlı başlangıç
 
@@ -121,17 +107,19 @@ npx tensor-agents@latest setup
 
 Kurulum değişikliklerini inceleyin ve ajanınızı yeniden başlatın. Tek seferlik CLI işlemleri için `npx tensor-agents@latest` komutunun ardından istediğiniz komutu yazın. Bun kullanıyorsanız `npx tensor-agents@latest` yerine `bunx tensor-agents@latest` kullanın.
 
-## Tensor nasıl çalışır
+<a id="tensor-nasıl-çalışır"></a>
 
-Ajanınız, hedefi incelemek ve ilgili kodu izlemek için MCP üzerinden Tensor'yı çağırır. Tensor bulguları kanıtlarıyla birlikte döndürür. Ajan bunları takip soruları sormak, davranışı açıklamak veya bir uygulama yazıp test etmek için kullanır. CLI komutları aynı iş akışlarını kullanır.
+## Bir oturum nasıl ilerler
+
+Ajanınız yerel bir hedefle ilgili soruyu MCP üzerinden Tensor'a gönderir. Tensor hedefi yapılandırılmış analiz araçlarıyla inceler ve izler, ardından bulguları kanıtlarıyla döndürür; böylece ajan takip soruları sorabilir, davranışı açıklayabilir ya da bir uygulamayı yazıp test edebilir. CLI aynı iş akışlarını kullanır.
 
 ![Tensor araştırma akışı: ajanınız yerel bir hedef hakkında soru sorar, Tensor analiz araçlarıyla hedefi inceler ve izler; ajan döndürülen kodu, referansları ve bilinmeyenleri açıklama, geliştirme ve test için kullanır.](../../website/public/assets/figures/tensor-investigation-flow.svg)
 
 [Şekli tam boyutuyla açın](../../website/public/assets/figures/tensor-investigation-flow.svg).
 
-<a id="current-status"></a>
+<a id="neleri-analiz-edebilirsiniz"></a>
 
-## Neleri analiz edebilirsiniz
+## Desteklenen hedefler ve biçimler
 
 Tensor; Node.js 22.x (>=22.23.4), 24.x (>=24.22.1) veya 26+ (>=26.12.1) ve npm gerektirir. Ek araçlar ve desteklenen ana bilgisayar sistemleri hedefe bağlıdır:
 
@@ -186,7 +174,9 @@ Statik JavaScript ve .NET incelemesi, uygulamayı çalıştırmadan sağlanan do
 
 Yerel makine kodu içeren ikili dosya biçimleri ve ana bilgisayar desteği sağlayıcıya göre değişir. [Hopper ve Ghidra kurulumu](../getting-started/installation.md#hopper), isteğe bağlı native MCP bridge'i de açıklayan [IDA rehberi](../providers/ida-provider.md), [Kuna](../kuna-provider.md) ve [Windows için deneysel Ghidra desteği](../providers/windows-ghidra-p0.md) belgelerine bakın. Ghidra ayrıca [16 bit DOS analizini](../providers/ghidra-dos.md) destekler. Büyük ikili dosyalar için sağlayıcının başlatma zaman aşımını `TENSOR_GHIDRA_STARTUP_TIMEOUT_MS` veya `TENSOR_HOPPER_STARTUP_TIMEOUT_MS` ile artırın. Sağlayıcı seçimi için [CLI rehberine](../getting-started/cli.md#choose-a-provider) bakın. En son npm sürümünden sonra eklenen özellikler için [sürümlerde kullanılabilirliği](../getting-started/installation.md#released-package-and-main) kontrol edin.
 
-## Örnek çalışmalar
+<a id="örnek-çalışmalar"></a>
+
+## Vaka incelemeleri
 
 <a href="https://tensor-9.github.io/tensor/tr/showcase/">
   <picture>
@@ -224,7 +214,7 @@ Tensor'yı ilginç bir konuda kullandıysanız görmek isteriz. Hedefi, sorunuzu
 
 <a id="build-rl-environments"></a>
 
-## RL ortamları oluşturun
+## Ajan ortamları
 
 Asıl uygulamayı çalıştırmadan, yapay zekâ ajanının sorun bulma veya klasör oluşturma gibi görevleri deneyeceği yerel bir ortam oluşturun. Bunu pekiştirmeli öğrenme (RL) veya ajanın görevleri ne kadar iyi tamamladığını test etmek için kullanın.
 
@@ -340,20 +330,6 @@ Web sitesindeki [uygulamalı rehberlerden](https://tensor-9.github.io/tensor/tr/
 - [Araç kataloğu](../reference/mcp-contracts.md#generated-catalog): derleme sırasında oluşturulan araç, sağlayıcı ve CLI komutu envanteri.
 
 Güvenlik açıklarını [SECURITY.md](../../SECURITY.md) üzerinden bildirin.
-
-## Yıldız geçmişi
-
-🎉 **GitHub'da 400.000 yıldız — teşekkürler!**
-
-Tensor'yı kullanan, hata bildiren, özellik talep eden, derlemeleri test eden ve düzeltmelere katkıda bulunan herkese teşekkürler.
-
-<a href="https://www.star-history.com/?repos=tensor-9%2Ftensor&amp;type=date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-    <img alt="Tensor GitHub yıldız geçmişi" src="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-  </picture>
-</a>
 
 ## Sorumluluk reddi
 

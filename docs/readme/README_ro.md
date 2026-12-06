@@ -1,53 +1,37 @@
 <div align="center">
 
+<img src="../assets/tensor-readme-hero.svg" alt="Tensor: reverse engineering for your coding agent" width="1200" />
+
 [English](../../README.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · [Bahasa Indonesia](README_id.md) · [Italiano](README_it.md)
 · [Ελληνικά](README_el.md) · [മലയാളം](README_ml.md) · [Roman Urdu](README_ur-Latn.md) · **Română** · [Български](README_bg.md)
 
-# Tensor: Reverse Engineer Anything
+# Tensor: set de instrumente pentru inginerie inversă
 
-### Un singur server MCP pentru inginerie inversă: fișiere binare, aplicații și comportament în timpul execuției.
+### Inspectează binare, aplicații și procese active din agentul tău și vezi dovezile din spatele fiecărui răspuns.
 
-**Ai găsit o funcționalitate care îți place? Înțelege cum funcționează, până la nivel de cod binar.**
-
-[![Versiunea npm](https://img.shields.io/npm/v/tensor-agents?style=flat-square&color=cb3837)](https://www.npmjs.com/package/tensor-agents)
-[![Catalogul uneltelor MCP](https://img.shields.io/badge/MCP-tool_catalog-5c4ee5?style=flat-square)](../reference/mcp-contracts.md#generated-catalog)
-[![Cerințe Node.js](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#ce-poți-analiza)
-[![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
-[![Licența MIT](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
+[npm](https://www.npmjs.com/package/tensor-agents) · [tool catalog](../reference/mcp-contracts.md#generated-catalog) · [Node.js](#ce-poți-analiza) · [skills.sh](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering) · [MIT](../../LICENSE)
 
 **[Site web](https://tensor-9.github.io/tensor/) · [Ghiduri](https://tensor-9.github.io/tensor/guides/) · [Studii de caz](https://tensor-9.github.io/tensor/showcase/)**
 
-[Pornire rapidă](#pornire-rapidă) · [Cum funcționează Tensor](#cum-funcționează-tensor) · [Ce poți analiza](#ce-poți-analiza) · [Studii de caz](#studii-de-caz) · [Construiește medii RL](#build-rl-environments) · [Întrebări frecvente](#întrebări-frecvente) · [Documentație](#documentație)
+[Pornire rapidă](#pornire-rapidă) · [Cum se desfășoară o sesiune](#cum-funcționează-tensor) · [Ținte și formate acceptate](#ce-poți-analiza) · [Studii de caz](#studii-de-caz) · [Medii pentru agenți](#build-rl-environments) · [Întrebări frecvente](#întrebări-frecvente) · [Documentație](#documentație)
 
 <code>npx tensor-agents setup</code>
 
 </div>
 
 > [!IMPORTANT]
-> Descarcă Tensor din [tensor-9/tensor](https://github.com/tensor-9/tensor),
-> de pe [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/) sau prin [pachetul npm tensor-agents](https://www.npmjs.com/package/tensor-agents).
-> Urmează linkurile de instalare și către versiunile publicate oferite de aceste surse oficiale.
-> Un nume de repository asemănător sau un README copiat nu dovedește că descărcarea provine dintr-o sursă oficială.
-
-<div align="center">
-
-<br />
-
-<img src="../assets/tensor-hopper-analysis.png" alt="Tensor pornește componenta de legătură pentru analiză în Hopper în timp ce inspectează un fișier binar nativ" width="1200" />
-
-<br />
-
-</div>
+> Tensor este publicat prin [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/) și [pachetul npm tensor-agents](https://www.npmjs.com/package/tensor-agents).
+> Instalează și actualizează doar din aceste surse. Un nume de depozit asemănător sau un README copiat nu fac o compilare oficială.
 
 ---
 
-Ai văzut într-o aplicație o funcționalitate pe care ai vrea să o incluzi în propriul produs? Cere-i agentului tău să o investigheze cu Tensor. Poate inspecta aplicația fără codul ei sursă, poate explica modul în care funcționează acea funcționalitate, poate prezenta dovezile și poate construi o variantă pentru proiectul tău.
+Dă agentului programul pe care vrei să-l înțelegi. Tensor îl deschide, urmărește codul relevant și raportează comportamentul, observațiile care îl susțin și părțile pe care nu le-a putut determina.
 
-Tensor conectează agentul tău la unelte pentru inspectarea fișierelor binare native, a aplicațiilor JavaScript și Electron, a ansamblurilor .NET și a site-urilor web. Poți folosi aceleași unelte și din terminal. Analiza rulează local, iar rezultatele includ dovezile și limitările care stau la baza fiecărei concluzii.
+Lucrează cu binare native, pachete JavaScript și Electron, ansambluri .NET, pachete Android, firmware, fișiere de modele și site-uri, dintr-un client MCP sau din terminal. Totul rulează pe mașina ta, iar fiecare rezultat păstrează dovezile, limitele și întrebările deschise care l-au produs.
 
-Programul de configurare înregistrează Tensor în agentul tău și instalează instrucțiunile corespunzătoare pentru fluxul de lucru. Analiza nativă poate folosi o instalare existentă de Hopper, Ghidra, IDA sau Kuna; programul de configurare poate instala opțional Hopper, cu aprobarea ta. Analiza statică JavaScript nu necesită un motor de analiză nativă.
+`npx tensor-agents setup` înregistrează Tensor în agentul tău și adaugă fluxul de investigare. Analiza nativă folosește instalarea Hopper, Ghidra, IDA sau Kuna pe care o ai deja, iar configurarea poate instala Hopper cu aprobarea ta; analiza statică JavaScript nu are nevoie de niciun motor de analiză.
 
-> **[Vizitează site-ul Tensor](https://tensor-9.github.io/tensor/)** pentru instrucțiuni de configurare, ghiduri ilustrate și studii de caz reale.
+> **[Deschide site-ul Tensor](https://tensor-9.github.io/tensor/)** pentru configurare pe agent, ghiduri ilustrate și studii de caz reale.
 
 ## Pornire rapidă
 
@@ -152,20 +136,19 @@ Verifică modificările de configurare și repornește agentul. Pentru comenzi C
 ocazionale, folosește `npx tensor-agents@latest` urmat de comandă. Cu Bun, folosește
 `bunx tensor-agents@latest` în loc de `npx tensor-agents@latest`.
 
-## Cum funcționează Tensor
+<a id="cum-funcționează-tensor"></a>
 
-Agentul tău apelează Tensor prin MCP pentru a inspecta ținta și a urmări codul relevant.
-Tensor returnează constatările împreună cu dovezile aferente. Agentul le folosește
-pentru a pune întrebări suplimentare, a explica comportamentul sau a scrie și
-testa o implementare. Comenzile CLI folosesc aceleași fluxuri de lucru.
+## Cum se desfășoară o sesiune
+
+Agentul trimite lui Tensor o întrebare despre un target local prin MCP. Tensor inspectează și urmărește ținta cu instrumentele de analiză configurate, apoi returnează constatările împreună cu dovezile, astfel încât agentul să poată aprofunda, explica comportamentul sau scrie și testa o implementare. CLI folosește aceleași fluxuri.
 
 ![Fluxul unei investigații Tensor: agentul întreabă despre o țintă locală, Tensor o inspectează și îi urmărește comportamentul cu ajutorul uneltelor de analiză, iar agentul folosește codul, referințele și necunoscutele returnate pentru a explica, implementa și testa.](../../website/public/assets/figures/tensor-investigation-flow.svg)
 
 [Deschide figura la dimensiunea originală](../../website/public/assets/figures/tensor-investigation-flow.svg).
 
-<a id="current-status"></a>
+<a id="ce-poți-analiza"></a>
 
-## Ce poți analiza
+## Ținte și formate acceptate
 
 Tensor necesită Node.js 22.x (>=22.23.4), 24.x (>=24.22.1) sau 26.12.1+, plus npm.
 Uneltele suplimentare și platformele acceptate depind de ținta analizată:
@@ -239,6 +222,8 @@ Pentru selectarea motorului, consultă [ghidul CLI](../getting-started/cli.md#ch
 Verifică [disponibilitatea în versiunile publicate](../getting-started/installation.md#released-package-and-main)
 pentru funcționalitățile adăugate după cea mai recentă versiune npm.
 
+<a id="studii-de-caz"></a>
+
 ## Studii de caz
 
 <a href="https://tensor-9.github.io/tensor/showcase/">
@@ -286,7 +271,7 @@ Prezintă cazul într-un [issue](https://github.com/tensor-9/tensor/issues) sau 
 
 <a id="build-rl-environments"></a>
 
-## Construiește medii RL
+## Medii pentru agenți
 
 Creează un mediu local în care un agent AI să exerseze sarcini precum găsirea unui issue sau crearea unui dosar, fără a rula aplicația originală. Folosește-l pentru învățare prin recompensă (RL) sau pentru a testa cât de bine îndeplinește agentul sarcinile.
 
@@ -421,21 +406,6 @@ Pentru opțiunile exacte, cerințele preliminare și contractele rezultatelor:
 - [Catalogul uneltelor](../reference/mcp-contracts.md#generated-catalog): inventarul generat al uneltelor, motoarelor de analiză și comenzilor CLI.
 
 Raportează vulnerabilitățile conform [SECURITY.md](../../SECURITY.md).
-
-## Istoricul stelelor
-
-🎉 **400.000 de stele pe GitHub — vă mulțumim!**
-
-Mulțumim tuturor celor care folosesc Tensor, raportează erori, propun funcționalități,
-testează versiuni și contribuie cu remedieri.
-
-<a href="https://www.star-history.com/?repos=tensor-9%2Ftensor&amp;type=date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-    <img alt="Istoricul stelelor Tensor pe GitHub" src="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-  </picture>
-</a>
 
 ## Precizări privind utilizarea
 

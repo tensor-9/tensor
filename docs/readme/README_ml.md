@@ -1,53 +1,37 @@
 <div align="center">
 
+<img src="../assets/tensor-readme-hero.svg" alt="Tensor: reverse engineering for your coding agent" width="1200" />
+
 [English](../../README.md) · [简体中文](README_zh.md) · [繁體中文](README_zh-TW.md) · [日本語](README_ja.md) · [한국어](README_ko.md) · [Türkçe](README_tr.md) · [Русский](README_ru.md) · [Tiếng Việt](README_vi.md) · [ไทย](README_th.md) · [Deutsch](README_de.md) · [Español](README_es.md) · [Français](README_fr.md) · [Українська](README_uk.md) · [Polski](README_pl.md) · [Português (Brasil)](README_pt-BR.md) · [العربية](README_ar.md) · [فارسی](README_fa.md) · [Bahasa Indonesia](README_id.md) · [Italiano](README_it.md)
 · [Ελληνικά](README_el.md) · **മലയാളം** · [Roman Urdu](README_ur-Latn.md) · [Română](README_ro.md) · [Български](README_bg.md)
 
-# Tensor: എന്തും Reverse Engineer ചെയ്യുക
+# Tensor: റിവേഴ്സ് എൻജിനീയറിംഗ് ടൂൾകിറ്റ്
 
-### Binaries, applications, runtime behavior എന്നിവയുടെ Reverse Engineering-നായി ഒരൊറ്റ MCP.
+### നിങ്ങളുടെ ഏജന്റിൽ നിന്ന് ബൈനറികൾ, ആപ്പുകൾ, പ്രവർത്തിക്കുന്ന പ്രോസസുകൾ എന്നിവ പരിശോധിച്ച് ഓരോ ഉത്തരത്തിനും പിന്നിലെ തെളിവുകൾ കാണുക.
 
-**നിങ്ങൾക്ക് ഇഷ്ടപ്പെട്ട ഒരു feature കണ്ടോ? അത് എങ്ങനെ പ്രവർത്തിക്കുന്നു എന്ന് binary തലത്തിലേക്ക് വരെ മനസ്സിലാക്കൂ.**
-
-[![npm version](https://img.shields.io/npm/v/tensor-agents?style=flat-square&color=cb3837)](https://www.npmjs.com/package/tensor-agents)
-[![MCP tool catalog](https://img.shields.io/badge/MCP-tool_catalog-5c4ee5?style=flat-square)](../reference/mcp-contracts.md#generated-catalog)
-[![Node.js requirements](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#എന്തൊക്കെ-വിശകലനം-ചെയ്യാം)
-[![skills.sh](https://skills.sh/b/tensor-9/tensor?style=flat-square)](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering)
-[![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](../../LICENSE)
+[npm](https://www.npmjs.com/package/tensor-agents) · [tool catalog](../reference/mcp-contracts.md#generated-catalog) · [Node.js](#എന്തൊക്കെ-വിശകലനം-ചെയ്യാം) · [skills.sh](https://skills.sh/tensor-9/tensor/tensor-reverse-engineering) · [MIT](../../LICENSE)
 
 **[വെബ്സൈറ്റ്](https://tensor-9.github.io/tensor/) · [ഗൈഡുകൾ](https://tensor-9.github.io/tensor/guides/) · [ഉദാഹരണങ്ങൾ](https://tensor-9.github.io/tensor/showcase/)**
 
-[ദ്രുതാരംഭം](#ദ്രുതാരംഭം) · [Tensor എങ്ങനെ പ്രവർത്തിക്കുന്നു](#tensor-എങ്ങനെ-പ്രവർത്തിക്കുന്നു) · [എന്തൊക്കെ വിശകലനം ചെയ്യാം](#എന്തൊക്കെ-വിശകലനം-ചെയ്യാം) · [ഉദാഹരണങ്ങൾ](#ഉദാഹരണങ്ങൾ) · [RL പരിതസ്ഥിതികൾ നിർമ്മിക്കുക](#build-rl-environments) · [പതിവുചോദ്യങ്ങൾ](#പതിവുചോദ്യങ്ങൾ) · [ഡോക്യുമെന്റേഷൻ](#ഡോക്യുമെന്റേഷൻ)
+[ദ്രുതാരംഭം](#ദ്രുതാരംഭം) · [ഒരു സെഷൻ എങ്ങനെ നടക്കുന്നു](#tensor-എങ്ങനെ-പ്രവർത്തിക്കുന്നു) · [പിന്തുണയ്ക്കുന്ന ലക്ഷ്യങ്ങളും ഫോർമാറ്റുകളും](#എന്തൊക്കെ-വിശകലനം-ചെയ്യാം) · [കേസ് പഠനങ്ങൾ](#ഉദാഹരണങ്ങൾ) · [ഏജന്റ് പരിസ്ഥിതികൾ](#build-rl-environments) · [പതിവുചോദ്യങ്ങൾ](#പതിവുചോദ്യങ്ങൾ) · [ഡോക്യുമെന്റേഷൻ](#ഡോക്യുമെന്റേഷൻ)
 
 <code>npx tensor-agents setup</code>
 
 </div>
 
 > [!IMPORTANT]
-> Tensor ലഭ്യമാക്കേണ്ടത് [tensor-9/tensor](https://github.com/tensor-9/tensor),
-> [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/), അല്ലെങ്കിൽ [tensor-agents npm package](https://www.npmjs.com/package/tensor-agents) എന്നിവയിൽ നിന്നാണ്.
-> ഈ ഔദ്യോഗിക ഉറവിടങ്ങളിലെ ഇൻസ്റ്റലേഷൻ, റിലീസ് ലിങ്കുകൾ പിന്തുടരുക. സമാനമായ
-> repository പേരോ പകർത്തിയ README-യോ മാത്രം ഒരു download ഔദ്യോഗികമാണെന്ന് ഉറപ്പാക്കുന്നില്ല.
-
-<div align="center">
-
-<br />
-
-<img src="../assets/tensor-hopper-analysis.png" alt="ഒരു native binary പരിശോധിക്കുന്നതിനിടെ Hopper-ൽ Tensor അതിന്റെ analysis bridge ആരംഭിക്കുന്നു" width="1200" />
-
-<br />
-
-</div>
+> Tensor [tensor-9/tensor](https://github.com/tensor-9/tensor), [tensor-9.github.io/tensor](https://tensor-9.github.io/tensor/), [tensor-agents npm പാക്കേജ്](https://www.npmjs.com/package/tensor-agents) എന്നിവ വഴി പ്രസിദ്ധീകരിക്കുന്നു.
+> ഈ സ്രോതസ്സുകളിൽ നിന്ന് മാത്രം ഇൻസ്റ്റാൾ ചെയ്ത് അപ്ഡേറ്റ് ചെയ്യുക. സമാനമായ റിപ്പോ നാമമോ പകർത്തിയ README-യോ ഒരു ബിൽഡിനെ ഔദ്യോഗികമാക്കുന്നില്ല.
 
 ---
 
-നിങ്ങളുടെ സ്വന്തം product-ൽ ഉൾപ്പെടുത്താൻ ആഗ്രഹിക്കുന്ന ഒരു feature ഏതെങ്കിലും app-ൽ കണ്ടോ? Tensor ഉപയോഗിച്ച് അത് പരിശോധിക്കാൻ നിങ്ങളുടെ agent-നോട് ആവശ്യപ്പെടുക. source code ഇല്ലാതെയും അതിന് app പരിശോധിക്കാനും feature എങ്ങനെ പ്രവർത്തിക്കുന്നുവെന്ന് വിശദീകരിക്കാനും അതിനുള്ള തെളിവുകൾ കാണിക്കാനും നിങ്ങളുടെ project-നായി അതിന് സമാനമായൊരു പതിപ്പ് നിർമ്മിക്കാനും കഴിയും.
+മനസ്സിലാക്കാൻ ആഗ്രഹിക്കുന്ന പ്രോഗ്രാം നിങ്ങളുടെ ഏജന്റിന് നൽകുക. Tensor അത് തുറന്ന്, ബന്ധപ്പെട്ട കോഡ് പിന്തുടർന്ന്, സ്വഭാവവും അതിനെ പിന്തുണയ്ക്കുന്ന നിരീക്ഷണങ്ങളും വ്യക്തമാക്കാനാകാത്ത ഭാഗങ്ങളും റിപ്പോർട്ട് ചെയ്യുന്നു.
 
-Native binaries, JavaScript, Electron apps, .NET assemblies, websites എന്നിവ പരിശോധിക്കുന്നതിനുള്ള tools-ലേക്ക് Tensor നിങ്ങളുടെ agent-നെ ബന്ധിപ്പിക്കുന്നു. ഇതേ tools നിങ്ങളുടെ terminal-ൽ നിന്നും ഉപയോഗിക്കാം. വിശകലനം local ആയി നടക്കുന്നു; ഓരോ നിഗമനത്തിനും പിന്നിലെ തെളിവുകളും പരിമിതികളും ഫലങ്ങളിൽ ഉൾപ്പെടുന്നു.
+നേറ്റീവ് ബൈനറികൾ, JavaScript, Electron ബണ്ടിലുകൾ, .NET അസംബ്ലികൾ, Android പാക്കേജുകൾ, ഫേംവെയർ, മോഡൽ ഫയലുകൾ, വെബ്സൈറ്റുകൾ എന്നിവയിൽ MCP ക്ലയന്റിൽ നിന്നോ ടെർമിനലിൽ നിന്നോ ഇത് പ്രവർത്തിക്കുന്നു. എല്ലാം നിങ്ങളുടെ കമ്പ്യൂട്ടറിൽ പ്രവർത്തിക്കുന്നു; ഓരോ ഫലവും അതിന്റെ തെളിവുകളും പരിധികളും തുറന്ന ചോദ്യങ്ങളും സൂക്ഷിക്കുന്നു.
 
-Setup നിങ്ങളുടെ agent-ിൽ Tensor രജിസ്റ്റർ ചെയ്യുകയും അനുയോജ്യമായ workflow നിർദ്ദേശങ്ങൾ ഇൻസ്റ്റാൾ ചെയ്യുകയും ചെയ്യുന്നു. Native analysis-നായി നിലവിലുള്ള Hopper, Ghidra, IDA, അല്ലെങ്കിൽ Kuna installation ഉപയോഗിക്കാം; അനുമതി നൽകിയാൽ setup-ന് Hopper ഇൻസ്റ്റാൾ ചെയ്യാനും കഴിയും. Static JavaScript analysis-ന് native analysis engine ആവശ്യമില്ല.
+`npx tensor-agents setup` Tensor-നെ നിങ്ങളുടെ ഏജന്റിൽ രജിസ്റ്റർ ചെയ്ത് അന്വേഷണ പ്രവാഹം ചേർക്കുന്നു. നേറ്റീവ് വിശകലനം നിങ്ങളുടെ നിലവിലുള്ള Hopper, Ghidra, IDA അല്ലെങ്കിൽ Kuna ഇൻസ്റ്റലേഷൻ ഉപയോഗിക്കുന്നു; നിങ്ങളുടെ അനുമതിയോടെ സെറ്റപ്പിന് Hopper ഇൻസ്റ്റാൾ ചെയ്യാം. സ്റ്റാറ്റിക് JavaScript വിശകലനത്തിന് വിശകലന എൻജിൻ ആവശ്യമില്ല.
 
-> **[Tensor വെബ്സൈറ്റ് സന്ദർശിക്കുക](https://tensor-9.github.io/tensor/)** — setup നിർദ്ദേശങ്ങൾക്കും ചിത്രങ്ങളോടുകൂടിയ ഗൈഡുകൾക്കും യഥാർത്ഥ case study-കൾക്കും.
+> ഓരോ ഏജന്റിനുമുള്ള സെറ്റപ്പ്, ചിത്രീകരിച്ച ഗൈഡുകൾ, യഥാർത്ഥ കേസ് പഠനങ്ങൾ എന്നിവയ്ക്ക് **[Tensor വെബ്സൈറ്റ് തുറക്കുക](https://tensor-9.github.io/tensor/)**.
 
 ## ദ്രുതാരംഭം
 
@@ -123,17 +107,19 @@ npx tensor-agents@latest setup
 
 Setup-ൽ വരുത്തുന്ന മാറ്റങ്ങൾ പരിശോധിച്ച് നിങ്ങളുടെ agent വീണ്ടും ആരംഭിക്കുക. ഒറ്റത്തവണ മാത്രം ഉപയോഗിക്കുന്ന CLI commands-നായി command-ന് മുമ്പ് `npx tensor-agents@latest` ഉപയോഗിക്കുക. Bun ഉപയോഗിക്കുമ്പോൾ `npx tensor-agents@latest`-ന് പകരം `bunx tensor-agents@latest` ഉപയോഗിക്കുക.
 
-## Tensor എങ്ങനെ പ്രവർത്തിക്കുന്നു
+<a id="tensor-എങ്ങനെ-പ്രവർത്തിക്കുന്നു"></a>
 
-Target പരിശോധിക്കാനും പ്രസക്തമായ code-ന്റെ പാത പിന്തുടരാനും നിങ്ങളുടെ agent MCP വഴി Tensor-യെ വിളിക്കുന്നു. Tensor കണ്ടെത്തലുകളും അവയ്ക്കുള്ള തെളിവുകളും തിരികെ നൽകുന്നു. തുടർന്ന് agent കൂടുതൽ ചോദ്യങ്ങൾ ചോദിക്കാനും പെരുമാറ്റം വിശദീകരിക്കാനും implementation എഴുതുകയും പരിശോധിക്കുകയും ചെയ്യാനും അവ ഉപയോഗിക്കുന്നു. CLI commands-ഉം ഇതേ workflows ഉപയോഗിക്കുന്നു.
+## ഒരു സെഷൻ എങ്ങനെ നടക്കുന്നു
+
+നിങ്ങളുടെ ഏജന്റ് പ്രാദേശിക ലക്ഷ്യത്തെക്കുറിച്ചുള്ള ചോദ്യം MCP വഴി Tensor-ന് അയയ്ക്കുന്നു. Tensor കോൺഫിഗർ ചെയ്ത വിശകലന ഉപകരണങ്ങൾ ഉപയോഗിച്ച് ലക്ഷ്യം പരിശോധിച്ച് പിന്തുടർന്ന്, തെളിവുകളോടെ കണ്ടെത്തലുകൾ തിരികെ നൽകുന്നു; അതിനാൽ ഏജന്റിന് തുടർച്ചോദ്യങ്ങൾ ചോദിക്കാം, സ്വഭാവം വിശദീകരിക്കാം, അല്ലെങ്കിൽ ഒരു നടപ്പാക്കൽ എഴുതി പരിശോധിക്കാം. CLI അതേ പ്രവാഹങ്ങൾ ഉപയോഗിക്കുന്നു.
 
 ![Tensor അന്വേഷണ പ്രവാഹം: നിങ്ങളുടെ agent ഒരു local target-നെക്കുറിച്ച് ചോദിക്കുന്നു; Tensor analysis tools ഉപയോഗിച്ച് അത് പരിശോധിക്കുകയും code-ന്റെ പാത പിന്തുടരുകയും ചെയ്യുന്നു; തിരികെ ലഭിക്കുന്ന code, references, അറിയാത്ത കാര്യങ്ങൾ എന്നിവ ഉപയോഗിച്ച് agent വിശദീകരിക്കുകയും implementation നടത്തുകയും പരിശോധിക്കുകയും ചെയ്യുന്നു.](../../website/public/assets/figures/tensor-investigation-flow.svg)
 
 [പൂർണ്ണ വലുപ്പത്തിലുള്ള ചിത്രം തുറക്കുക](../../website/public/assets/figures/tensor-investigation-flow.svg).
 
-<a id="current-status"></a>
+<a id="എന്തൊക്കെ-വിശകലനം-ചെയ്യാം"></a>
 
-## എന്തൊക്കെ വിശകലനം ചെയ്യാം
+## പിന്തുണയ്ക്കുന്ന ലക്ഷ്യങ്ങളും ഫോർമാറ്റുകളും
 
 Tensor-യ്ക്ക് Node.js 22.x (>=22.23.4), 24.x (>=24.22.1), അല്ലെങ്കിൽ 26+ (>=26.12.1) പതിപ്പും npm-ഉം ആവശ്യമാണ്. Target അനുസരിച്ച് അധിക tools-ഉം host support-ഉം വ്യത്യാസപ്പെടും:
 
@@ -194,7 +180,9 @@ Ghidra, [16-bit DOS analysis](../providers/ghidra-dos.md)-ഉം പിന്ത
 Provider തിരഞ്ഞെടുക്കാൻ [CLI guide](../getting-started/cli.md#choose-a-provider) കാണുക.
 ഏറ്റവും പുതിയ npm release-നുശേഷം ചേർത്ത features അറിയാൻ [release availability](../getting-started/installation.md#released-package-and-main) പരിശോധിക്കുക.
 
-## ഉദാഹരണങ്ങൾ
+<a id="ഉദാഹരണങ്ങൾ"></a>
+
+## കേസ് പഠനങ്ങൾ
 
 <a href="https://tensor-9.github.io/tensor/showcase/">
   <picture>
@@ -232,7 +220,7 @@ Tensor ഉപയോഗിച്ച് നിങ്ങൾ രസകരമായ �
 
 <a id="build-rl-environments"></a>
 
-## RL പരിതസ്ഥിതികൾ നിർമ്മിക്കുക
+## ഏജന്റ് പരിസ്ഥിതികൾ
 
 യഥാർഥ ആപ്പ് പ്രവർത്തിപ്പിക്കാതെ issue കണ്ടെത്തൽ, ഫോൾഡർ സൃഷ്ടിക്കൽ തുടങ്ങിയ ജോലികൾ AI ഏജന്റിന് പരിശീലിക്കാൻ ഒരു പ്രാദേശിക പരിതസ്ഥിതി നിർമ്മിക്കുക. റീഇൻഫോഴ്‌സ്‌മെന്റ് ലേണിംഗിനോ (RL) ഏജന്റ് ജോലികൾ എത്ര നന്നായി പൂർത്തിയാക്കുന്നു എന്ന് പരിശോധിക്കാനോ ഇത് ഉപയോഗിക്കാം.
 
@@ -349,20 +337,6 @@ npx tensor-agents@latest setup
 - [Tool catalog](../reference/mcp-contracts.md#generated-catalog): tools, providers, CLI commands എന്നിവയുടെ സ്വയമേവ സൃഷ്ടിച്ച പട്ടിക.
 
 സുരക്ഷാ ദുർബലതകൾ [SECURITY.md](../../SECURITY.md) വഴി റിപ്പോർട്ട് ചെയ്യുക.
-
-## Star ചരിത്രം
-
-🎉 **400,000 GitHub stars — നന്ദി!**
-
-Tensor ഉപയോഗിക്കുന്നവർക്കും, bugs റിപ്പോർട്ട് ചെയ്യുന്നവർക്കും, features ആവശ്യപ്പെടുന്നവർക്കും, builds പരിശോധിക്കുന്നവർക്കും, fixes സംഭാവന ചെയ്യുന്നവർക്കും നന്ദി.
-
-<a href="https://www.star-history.com/?repos=tensor-9%2Ftensor&amp;type=date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-    <img alt="Tensor GitHub star ചരിത്രം" src="https://api.star-history.com/chart?repos=tensor-9/tensor&amp;type=date" />
-  </picture>
-</a>
 
 ## നിരാകരണം
 

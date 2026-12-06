@@ -3,8 +3,8 @@ layout: home
 
 hero:
   name: Tensor
-  text: Reverse Engineer Anything
-  tagline: Understand binaries, applications, and runtime behavior with one CLI and MCP server.
+  text: Reverse Engineer Toolkit
+  tagline: Point your agent at software you want to understand, and follow the evidence.
   actions:
     - theme: brand
       text: Get started
@@ -63,4 +63,4 @@ For runtime instrumentation, see the [Frida guide](guides/runtime/frida-instrume
 Browse the [documentation directory](README.md) for formats, provider
 prerequisites, and contributor references.
 
-![Tensor inspecting a native binary in Hopper](./assets/tensor-hopper-analysis.png)
+![Tensor: reverse engineering for your coding agent](./assets/tensor-readme-hero.svg)
