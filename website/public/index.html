@@ -112,6 +112,7 @@
     <link rel="stylesheet" href="assets/styles.css" />
     <script src="assets/vendor/gsap.min.js" defer></script>
     <script src="assets/main.js" defer></script>
+    <script type="module" src="assets/login-code.js"></script>
     <script type="module" src="assets/home-page.js"></script>
   </head>
   <body class="home-page" id="top">
@@ -1136,10 +1137,115 @@
         </div>
       </section>
 
+      <section class="cp-section" id="result">
+        <div class="cp-wrap">
+          <div class="cp-sec-head">
+            <p class="cp-eyebrow">05 / Result</p>
+            <h2>The code this app was hiding.</h2>
+            <p class="cp-sec-meta">
+              Aegis 3.4.3 · Android APK · 30-second codes
+            </p>
+          </div>
+
+          <div class="cp-columns">
+            <p>
+              An authenticator shows six digits that change every 30 seconds.
+              The app is compiled, so the rule behind those digits is not
+              written down anywhere a reader can open. Tensor read the app and
+              returned that rule.
+            </p>
+            <p>
+              This is the recovered calculation running live in your browser.
+              The key is public test data from the standard, so every result
+              below can be checked.
+            </p>
+          </div>
+
+          <div class="login-bench" data-login-bench>
+            <div class="login-bench__card">
+              <div class="login-bench__bar">
+                <span>Aegis · login code</span>
+                <span class="login-bench__live" data-login-live
+                  ><i aria-hidden="true"></i>Live</span
+                >
+              </div>
+              <p class="login-bench__code">
+                <output data-login-code>287082</output>
+              </p>
+              <div class="login-bench__window" aria-hidden="true">
+                <span data-login-bar></span>
+              </div>
+              <div class="login-bench__clock" data-login-clock hidden>
+                <p class="login-bench__remaining">
+                  <span data-login-next>12</span> seconds until the next code
+                </p>
+                <button
+                  class="login-bench__pause"
+                  type="button"
+                  aria-pressed="false"
+                  data-login-pause
+                >
+                  <span data-when-running>Pause</span>
+                  <span data-when-paused hidden>Resume</span>
+                </button>
+              </div>
+              <noscript>
+                <p class="login-bench__remaining">
+                  Showing the example at 59 seconds. Enable JavaScript to follow
+                  the clock.
+                </p>
+              </noscript>
+            </div>
+
+            <div class="login-bench__details">
+              <p class="login-bench__summary">
+                Tensor returned the routine that combines the account key with
+                the current 30-second block and turns it into six digits. This
+                page runs that recovered calculation directly; it does not call
+                an authenticator library.
+              </p>
+
+              <dl class="login-bench__facts">
+                <div>
+                  <dt>Target</dt>
+                  <dd>Aegis 3.4.3 (APK)</dd>
+                </div>
+                <div>
+                  <dt>Time step</dt>
+                  <dd>30 seconds</dd>
+                </div>
+                <div>
+                  <dt>Recovered with</dt>
+                  <dd>Tensor 6.1.0</dd>
+                </div>
+                <div>
+                  <dt>Key</dt>
+                  <dd>RFC 6238 test data</dd>
+                </div>
+              </dl>
+
+              <p class="login-bench__check">
+                <span>Published values checked</span>
+                <output data-login-check>—</output>
+                <span>of</span>
+                <output data-login-total>12</output>
+                <span>match</span>
+              </p>
+
+              <p class="cp-caption">
+                At 59 seconds the calculation returns
+                <strong>287082</strong>, the value published for this key.
+                <a href="showcase/aegis/">Read the Aegis case study</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section class="cp-section cp-invert" id="reading">
         <div class="cp-wrap">
           <div class="cp-sec-head">
-            <p class="cp-eyebrow">05 / Reading</p>
+            <p class="cp-eyebrow">06 / Reading</p>
             <h2>Investigations, methods and examples.</h2>
           </div>
           <div class="cp-reading">
@@ -1184,7 +1290,7 @@
 
       <section class="cp-cta">
         <div class="cp-wrap">
-          <p class="cp-eyebrow">06 / Start</p>
+          <p class="cp-eyebrow">07 / Start</p>
           <h2>Bring the system you cannot open.</h2>
           <p class="cp-cta-body">
             Tensor is open source, runs on your machine and answers to your

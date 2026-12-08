@@ -108,6 +108,7 @@
     <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="../assets/styles.css" />
     <script src="../assets/main.js" defer></script>
+    <script type="module" src="../assets/prompt-finder.js"></script>
   </head>
   <body id="top">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -197,11 +198,321 @@
           move down as you need more.
         </p>
       </div>
-      <nav class="contents contents-tabs" aria-label="On this page">
-        <a href="#core-engine">Core engine</a>
-        <a href="#quick-start">Quick start</a>
-        <a href="#command-library">Command library</a>
-        <a href="#workflow-library">Workflow library</a>
+      <div class="prompt-workspace">
+        <section class="prompt-path" aria-labelledby="prompt-path-title">
+          <p class="prompt-path__eyebrow" id="prompt-path-title">
+            The beginner path
+          </p>
+          <p class="prompt-path__lede">
+            Four questions that build on each other, each answered from what
+            you can already see on screen. Pick a step and its prompt opens
+            below, ready to copy into your agent.
+          </p>
+          <ol class="prompt-path__steps">
+            <li class="prompt-path__step">
+              <button type="button" data-start-prompt="first-look">
+                <span class="prompt-path__num" aria-hidden="true">1</span>
+                <span class="prompt-path__name">Look</span>
+                <span class="prompt-path__ask"
+                  >What kind of application is this?</span
+                >
+                <span class="prompt-path__level">Beginner</span>
+              </button>
+            </li>
+            <li class="prompt-path__step">
+              <button type="button" data-start-prompt="what-does-it-do">
+                <span class="prompt-path__num" aria-hidden="true">2</span>
+                <span class="prompt-path__name">Understand</span>
+                <span class="prompt-path__ask"
+                  >What does it do, in plain language?</span
+                >
+                <span class="prompt-path__level">Beginner</span>
+              </button>
+            </li>
+            <li class="prompt-path__step">
+              <button type="button" data-start-prompt="find-text">
+                <span class="prompt-path__num" aria-hidden="true">3</span>
+                <span class="prompt-path__name">Find</span>
+                <span class="prompt-path__ask"
+                  >Where does this text come from?</span
+                >
+                <span class="prompt-path__level">Beginner</span>
+              </button>
+            </li>
+            <li class="prompt-path__step">
+              <button type="button" data-start-prompt="trace-screen-action">
+                <span class="prompt-path__num" aria-hidden="true">4</span>
+                <span class="prompt-path__name">Trace</span>
+                <span class="prompt-path__ask"
+                  >Follow one click to what it changes.</span
+                >
+                <span class="prompt-path__level">Intermediate</span>
+              </button>
+            </li>
+          </ol>
+          <p class="prompt-path__foot">
+            <button type="button" data-start-level="beginner">
+              Show all beginner prompts
+            </button>
+            <span>33 prompts below, searchable and filterable.</span>
+          </p>
+        </section>
+
+        <section
+          class="prompt-builder"
+          data-prompt-builder
+          aria-labelledby="prompt-builder-title"
+        >
+          <p class="prompt-builder__eyebrow" id="prompt-builder-title">
+            Build a prompt
+          </p>
+          <p class="prompt-builder__lede">
+            Two choices write a complete prompt for you. Anything in
+            <code translate="no">&lt;angle brackets&gt;</code> is yours to
+            replace.
+          </p>
+          <div class="prompt-builder__fields">
+            <div class="prompt-builder__field">
+              <label for="prompt-builder-task">What do you want to know?</label>
+              <select id="prompt-builder-task" data-builder-task>
+                <option data-prompt-task="first-look">
+                  What kind of application is this?
+                </option>
+                <option data-prompt-task="what-does-it-do">
+                  What does this app do?
+                </option>
+                <option data-prompt-task="find-text">
+                  Where does this text appear?
+                </option>
+                <option data-prompt-task="trace-screen-action">
+                  Where does this click lead?
+                </option>
+                <option data-prompt-task="find-data-source">
+                  Where does this data come from?
+                </option>
+                <option data-prompt-task="inventory-target">
+                  What is inside this application?
+                </option>
+                <option data-prompt-task="map-screens">
+                  How many screens does it have?
+                </option>
+                <option data-prompt-task="explain-function">
+                  What does this function do?
+                </option>
+                <option data-prompt-task="find-network-calls">
+                  What does it send over the network?
+                </option>
+                <option data-prompt-task="audit-unknowns">
+                  What is still unknown?
+                </option>
+                <option data-prompt-task="verify-reconstruction">
+                  Is my rebuild correct?
+                </option>
+              </select>
+            </div>
+            <div class="prompt-builder__field">
+              <label for="prompt-builder-target"
+                >What should Tensor look at?</label
+              >
+              <select id="prompt-builder-target" data-builder-target>
+                <option>the app I have open</option>
+                <option>the file at &lt;absolute path&gt;</option>
+                <option>the folder at &lt;absolute path&gt;</option>
+              </select>
+            </div>
+          </div>
+          <div class="prompt-builder__preview">
+            <div class="prompt-builder__preview-head">
+              <span class="prompt-builder__preview-label">Your prompt</span>
+              <span class="prompt-builder__meta" data-builder-meta></span>
+            </div>
+            <p class="prompt-builder__target-line">
+              <span class="prompt-builder__tag">Target</span>
+              <span data-builder-target-text>the app I have open</span>
+            </p>
+            <p class="prompt-builder__text" data-builder-text></p>
+            <div class="prompt-builder__actions">
+              <button
+                class="prompt-builder__copy"
+                type="button"
+                data-builder-copy
+              >
+                <span data-builder-copy-label>Copy prompt</span
+                ><span data-builder-copy-done hidden>Copied</span>
+              </button>
+              <a class="prompt-builder__open" data-builder-open href="#quick-start"
+                >Read the full prompt</a
+              >
+            </div>
+          </div>
+        </section>
+      </div>
+      <div class="prompt-finder" data-prompt-finder>
+        <div class="prompt-finder__search">
+          <input
+            id="prompt-search"
+            type="search"
+            aria-label="Search prompts"
+            placeholder="Search prompts by task, level or keyword"
+            autocomplete="off"
+            spellcheck="false"
+            data-prompt-search
+          />
+          <button
+            class="prompt-finder__clear"
+            type="button"
+            data-prompt-clear
+            hidden
+          >
+            Clear
+          </button>
+        </div>
+        <div class="prompt-finder__group">
+          <span class="prompt-finder__label" id="prompt-level-label">Level</span>
+          <div
+            class="prompt-finder__chips"
+            role="group"
+            aria-labelledby="prompt-level-label"
+          >
+            <button type="button" aria-pressed="true" data-level-filter="all">
+              All
+              <span class="prompt-finder__chip-count" data-chip-count>33</span>
+            </button>
+            <button
+              type="button"
+              aria-pressed="false"
+              data-level-filter="beginner"
+            >
+              Beginner
+              <span class="prompt-finder__chip-count" data-chip-count>7</span>
+            </button>
+            <button
+              type="button"
+              aria-pressed="false"
+              data-level-filter="intermediate"
+            >
+              Intermediate
+              <span class="prompt-finder__chip-count" data-chip-count>11</span>
+            </button>
+            <button
+              type="button"
+              aria-pressed="false"
+              data-level-filter="advanced"
+            >
+              Advanced
+              <span class="prompt-finder__chip-count" data-chip-count>15</span>
+            </button>
+          </div>
+        </div>
+        <div class="prompt-finder__group">
+          <span class="prompt-finder__label" id="prompt-topic-label">Topic</span>
+          <div
+            class="prompt-finder__chips"
+            role="group"
+            aria-labelledby="prompt-topic-label"
+          >
+            <button type="button" aria-pressed="true" data-topic-filter="all">
+              All topics
+              <span class="prompt-finder__chip-count" data-chip-count>33</span>
+            </button>
+            <button
+              type="button"
+              aria-pressed="false"
+              data-topic-filter="quick-start"
+            >
+              Quick start
+              <span class="prompt-finder__chip-count" data-chip-count>9</span>
+            </button>
+            <button
+              type="button"
+              aria-pressed="false"
+              data-topic-filter="software-analysis"
+            >
+              Software analysis
+              <span class="prompt-finder__chip-count" data-chip-count>4</span>
+            </button>
+            <button
+              type="button"
+              aria-pressed="false"
+              data-topic-filter="architecture"
+            >
+              Architecture
+              <span class="prompt-finder__chip-count" data-chip-count>4</span>
+            </button>
+            <button
+              type="button"
+              aria-pressed="false"
+              data-topic-filter="ui-analysis"
+            >
+              UI analysis
+              <span class="prompt-finder__chip-count" data-chip-count>4</span>
+            </button>
+            <button
+              type="button"
+              aria-pressed="false"
+              data-topic-filter="code-analysis"
+            >
+              Code analysis
+              <span class="prompt-finder__chip-count" data-chip-count>4</span>
+            </button>
+            <button
+              type="button"
+              aria-pressed="false"
+              data-topic-filter="reconstruction"
+            >
+              Reconstruction
+              <span class="prompt-finder__chip-count" data-chip-count>4</span>
+            </button>
+            <button
+              type="button"
+              aria-pressed="false"
+              data-topic-filter="workflows"
+            >
+              Workflows
+              <span class="prompt-finder__chip-count" data-chip-count>4</span>
+            </button>
+          </div>
+        </div>
+        <div class="prompt-finder__actions">
+          <p class="prompt-finder__count" role="status">
+            <span data-prompt-shown>33</span> of
+            <span data-prompt-total>33</span> shown
+          </p>
+          <button
+            class="prompt-finder__toggle"
+            type="button"
+            data-prompt-expand-all
+          >
+            <span data-label-expand>Expand all</span
+            ><span data-label-collapse hidden>Collapse all</span>
+          </button>
+        </div>
+        <p class="prompt-finder__empty" data-prompt-empty hidden>
+          No prompts match these filters.
+          <button type="button" data-prompt-reset>Show all prompts</button>
+        </p>
+      </div>
+      <div class="prompt-results" data-prompt-results-wrap hidden>
+        <p class="prompt-results__label" id="prompt-results-label">
+          Jump to a prompt
+        </p>
+        <ol
+          class="prompt-results__list"
+          data-prompt-results
+          aria-labelledby="prompt-results-label"
+        ></ol>
+      </div>
+      <nav class="prompt-jump" aria-label="Prompt sections">
+        <span class="prompt-jump__label">Sections</span>
+        <a href="#quick-start" data-jump="quick-start"
+          >Quick start <span>9</span></a
+        >
+        <a href="#command-library" data-jump="command-library"
+          >Command library <span>20</span></a
+        >
+        <a href="#workflow-library" data-jump="workflow-library"
+          >Workflow library <span>4</span></a
+        >
       </nav>
       <article class="article">
         <section class="article-section" id="core-engine">
@@ -264,7 +575,7 @@
           </p>
 
           <h3>Beginner prompts</h3>
-          <details class="evidence-details" data-prompt="first-look">
+          <details class="evidence-details" data-prompt="first-look" data-level="beginner" data-topic="quick-start">
             <summary>What am I looking at?</summary>
             <p>
               Identify an application, its platform and its build shape before
@@ -299,7 +610,7 @@
             </p>
           </details>
 
-          <details class="evidence-details" data-prompt="what-does-it-do">
+          <details class="evidence-details" data-prompt="what-does-it-do" data-level="beginner" data-topic="quick-start">
             <summary>Explain what this app does</summary>
             <p>
               Get a plain-language tour of the features a user sees, with no
@@ -334,7 +645,7 @@
             </p>
           </details>
 
-          <details class="evidence-details" data-prompt="find-text">
+          <details class="evidence-details" data-prompt="find-text" data-level="beginner" data-topic="quick-start">
             <summary>Find where a text appears</summary>
             <p>
               Start from a string you can see on screen, such as an error
@@ -372,7 +683,7 @@
           </details>
 
           <h3>Intermediate prompts</h3>
-          <details class="evidence-details" data-prompt="trace-screen-action">
+          <details class="evidence-details" data-prompt="trace-screen-action" data-level="intermediate" data-topic="quick-start">
             <summary>Trace one UI action</summary>
             <p>
               Follow a single click, command or keystroke from the event to its
@@ -410,7 +721,7 @@
             </p>
           </details>
 
-          <details class="evidence-details" data-prompt="find-data-source">
+          <details class="evidence-details" data-prompt="find-data-source" data-level="intermediate" data-topic="quick-start">
             <summary>Where does this data come from?</summary>
             <p>
               Connect something shown on screen to the file, network call or
@@ -447,7 +758,7 @@
             </p>
           </details>
 
-          <details class="evidence-details" data-prompt="compare-two-builds">
+          <details class="evidence-details" data-prompt="compare-two-builds" data-level="intermediate" data-topic="quick-start">
             <summary>Compare two versions</summary>
             <p>
               Find what changed between two builds without assuming every
@@ -488,7 +799,7 @@
           <details
             class="evidence-details"
             data-prompt="trace-feature-end-to-end"
-          >
+           data-level="advanced" data-topic="quick-start">
             <summary>Trace a feature end to end</summary>
             <p>
               Answer a real product question with one finding ledger instead of
@@ -525,7 +836,7 @@
             </p>
           </details>
 
-          <details class="evidence-details" data-prompt="audit-unknowns">
+          <details class="evidence-details" data-prompt="audit-unknowns" data-level="advanced" data-topic="quick-start">
             <summary>Audit what is still unknown</summary>
             <p>
               Review open questions before trusting an investigation's
@@ -560,7 +871,7 @@
             </p>
           </details>
 
-          <details class="evidence-details" data-prompt="reconstruct-module">
+          <details class="evidence-details" data-prompt="reconstruct-module" data-level="advanced" data-topic="quick-start">
             <summary>Reconstruct one module</summary>
             <p>
               Turn observed behavior of a small area into readable source you
@@ -606,7 +917,7 @@
           </p>
 
           <h3>Software Analysis</h3>
-          <details class="evidence-details" data-prompt="inventory-target">
+          <details class="evidence-details" data-prompt="inventory-target" data-level="beginner" data-topic="software-analysis">
             <summary>Inventory an application</summary>
             <p>
               Get the file-level picture: formats, entry points, dependencies
@@ -641,7 +952,7 @@
             </p>
           </details>
 
-          <details class="evidence-details" data-prompt="map-entry-points">
+          <details class="evidence-details" data-prompt="map-entry-points" data-level="intermediate" data-topic="software-analysis">
             <summary>Map the entry points</summary>
             <p>
               Find how execution starts and which code the platform calls first.
@@ -676,7 +987,7 @@
             </p>
           </details>
 
-          <details class="evidence-details" data-prompt="find-network-calls">
+          <details class="evidence-details" data-prompt="find-network-calls" data-level="intermediate" data-topic="software-analysis">
             <summary>Find network calls</summary>
             <p>
               List the endpoints an application talks to and where each request
@@ -716,7 +1027,7 @@
           <details
             class="evidence-details"
             data-prompt="check-signing-integrity"
-          >
+           data-level="intermediate" data-topic="software-analysis">
             <summary>Check signing and integrity</summary>
             <p>
               Establish whether a build is signed as shipped and whether it was
@@ -752,7 +1063,7 @@
           </details>
 
           <h3>Architecture</h3>
-          <details class="evidence-details" data-prompt="map-modules">
+          <details class="evidence-details" data-prompt="map-modules" data-level="intermediate" data-topic="architecture">
             <summary>Map modules and dependencies</summary>
             <p>
               See the real module boundaries and which direction dependencies
@@ -788,7 +1099,7 @@
             </p>
           </details>
 
-          <details class="evidence-details" data-prompt="trace-request-path">
+          <details class="evidence-details" data-prompt="trace-request-path" data-level="advanced" data-topic="architecture">
             <summary>Follow one request path</summary>
             <p>
               Document one path from input to storage, including the layers it
@@ -823,7 +1134,7 @@
             </p>
           </details>
 
-          <details class="evidence-details" data-prompt="find-state-owners">
+          <details class="evidence-details" data-prompt="find-state-owners" data-level="advanced" data-topic="architecture">
             <summary>Find who owns state</summary>
             <p>
               Identify the owner of each piece of persistent or shared state.
@@ -860,7 +1171,7 @@
           <details
             class="evidence-details"
             data-prompt="document-extension-points"
-          >
+           data-level="advanced" data-topic="architecture">
             <summary>Document extension points</summary>
             <p>
               Find plugins, scripts, updates and other places where outside code
@@ -897,7 +1208,7 @@
           </details>
 
           <h3>UI Analysis</h3>
-          <details class="evidence-details" data-prompt="map-screens">
+          <details class="evidence-details" data-prompt="map-screens" data-level="beginner" data-topic="ui-analysis">
             <summary>Map every screen</summary>
             <p>
               Inventory the user interface: screens, dialogs and how you reach
@@ -933,7 +1244,7 @@
             </p>
           </details>
 
-          <details class="evidence-details" data-prompt="trace-ui-action">
+          <details class="evidence-details" data-prompt="trace-ui-action" data-level="intermediate" data-topic="ui-analysis">
             <summary>Trace a UI action in detail</summary>
             <p>
               Follow one interaction through validation, update and error paths.
@@ -969,7 +1280,7 @@
             </p>
           </details>
 
-          <details class="evidence-details" data-prompt="inspect-ui-assets">
+          <details class="evidence-details" data-prompt="inspect-ui-assets" data-level="intermediate" data-topic="ui-analysis">
             <summary>Inspect UI resources</summary>
             <p>
               Read layouts, strings, icons and styles for what they reveal about
@@ -1004,7 +1315,7 @@
             </p>
           </details>
 
-          <details class="evidence-details" data-prompt="compare-ui-versions">
+          <details class="evidence-details" data-prompt="compare-ui-versions" data-level="advanced" data-topic="ui-analysis">
             <summary>Compare the UI across versions</summary>
             <p>
               Diff two builds from the user's point of view: screens, labels and
@@ -1040,7 +1351,7 @@
           </details>
 
           <h3>Code Analysis</h3>
-          <details class="evidence-details" data-prompt="explain-function">
+          <details class="evidence-details" data-prompt="explain-function" data-level="beginner" data-topic="code-analysis">
             <summary>Explain a function</summary>
             <p>
               Understand one function's intent, inputs, outputs and side
@@ -1076,7 +1387,7 @@
             </p>
           </details>
 
-          <details class="evidence-details" data-prompt="find-callers">
+          <details class="evidence-details" data-prompt="find-callers" data-level="intermediate" data-topic="code-analysis">
             <summary>Find callers and conditions</summary>
             <p>See who reaches a function and under which conditions.</p>
             <div class="agent-terminal">
@@ -1109,7 +1420,7 @@
             </p>
           </details>
 
-          <details class="evidence-details" data-prompt="recover-types">
+          <details class="evidence-details" data-prompt="recover-types" data-level="advanced" data-topic="code-analysis">
             <summary>Recover data types</summary>
             <p>
               Rebuild the structures a piece of code relies on, field by field.
@@ -1146,7 +1457,7 @@
             </p>
           </details>
 
-          <details class="evidence-details" data-prompt="review-error-handling">
+          <details class="evidence-details" data-prompt="review-error-handling" data-level="advanced" data-topic="code-analysis">
             <summary>Review error handling</summary>
             <p>
               Check failure paths, swallowed errors and what the user is told.
@@ -1184,7 +1495,7 @@
           </details>
 
           <h3>Reconstruction</h3>
-          <details class="evidence-details" data-prompt="rebuild-module">
+          <details class="evidence-details" data-prompt="rebuild-module" data-level="advanced" data-topic="reconstruction">
             <summary>Rebuild a module</summary>
             <p>
               Produce working source for one module that matches observed
@@ -1225,7 +1536,7 @@
           <details
             class="evidence-details"
             data-prompt="rank-reconstruction-gaps"
-          >
+           data-level="advanced" data-topic="reconstruction">
             <summary>Rank the remaining gaps</summary>
             <p>
               Decide what to investigate next instead of chasing every unknown.
@@ -1259,7 +1570,7 @@
             </p>
           </details>
 
-          <details class="evidence-details" data-prompt="verify-reconstruction">
+          <details class="evidence-details" data-prompt="verify-reconstruction" data-level="advanced" data-topic="reconstruction">
             <summary>Verify a reconstruction</summary>
             <p>
               Test a rebuild claim by claim instead of declaring it equivalent.
@@ -1294,7 +1605,7 @@
             </p>
           </details>
 
-          <details class="evidence-details" data-prompt="rebuild-bundle">
+          <details class="evidence-details" data-prompt="rebuild-bundle" data-level="advanced" data-topic="reconstruction">
             <summary>Rebuild a runnable bundle</summary>
             <p>Turn an extracted bundle into a project that runs again.</p>
             <div class="agent-terminal">
@@ -1337,7 +1648,7 @@
             open the individual prompts when a step needs more detail.
           </p>
 
-          <details class="evidence-details" data-prompt="understand-software">
+          <details class="evidence-details" data-prompt="understand-software" data-level="beginner" data-topic="workflows">
             <summary>Understand a piece of software</summary>
             <p>Go from a first look to a working mental model in one pass.</p>
             <div class="agent-terminal">
@@ -1376,7 +1687,7 @@
             </ol>
           </details>
 
-          <details class="evidence-details" data-prompt="analyze-application">
+          <details class="evidence-details" data-prompt="analyze-application" data-level="intermediate" data-topic="workflows">
             <summary>Analyze an application</summary>
             <p>
               Build a behavior map of screens, actions, data sources and network
@@ -1417,7 +1728,7 @@
             </ol>
           </details>
 
-          <details class="evidence-details" data-prompt="compare-versions">
+          <details class="evidence-details" data-prompt="compare-versions" data-level="advanced" data-topic="workflows">
             <summary>Compare two versions</summary>
             <p>Produce a defensible change report between two builds.</p>
             <div class="agent-terminal">
@@ -1460,7 +1771,7 @@
           <details
             class="evidence-details"
             data-prompt="reconstruct-application"
-          >
+           data-level="advanced" data-topic="workflows">
             <summary>Reconstruct an application</summary>
             <p>
               Move from one module rebuild to a verified, prioritized

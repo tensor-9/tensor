@@ -75,7 +75,7 @@ msgstr "によってTensor•10 10月2026"
 #: website/public/guides/javascript/index.html:511
 #: website/public/guides/native/index.html:511
 #: website/public/guides/rl-environments/index.html:498
-#: website/public/index.html:1220 website/public/prompts/index.html:1528
+#: website/public/index.html:1326 website/public/prompts/index.html:1839
 #: website/public/showcase/aegis/index.html:813
 #: website/public/showcase/ctf/index.html:775
 #: website/public/showcase/dx-ball/index.html:790
@@ -111,7 +111,7 @@ msgstr "TensorとAIエージェントの実践的な経験に基づいて、リ�
 #: website/public/guides/javascript/index.html:128
 #: website/public/guides/native/index.html:128
 #: website/public/guides/rl-environments/index.html:128
-#: website/public/index.html:133 website/public/prompts/index.html:128
+#: website/public/index.html:134 website/public/prompts/index.html:129
 #: website/public/showcase/aegis/index.html:129
 #: website/public/showcase/ctf/index.html:128
 #: website/public/showcase/dx-ball/index.html:128
@@ -5012,22 +5012,22 @@ msgctxt "page:guides/native/index.html"
 msgid "Back to top"
 msgstr "ページ上部へ"
 
-#: website/public/index.html:118
+#: website/public/index.html:119
 msgctxt "page:index.html"
 msgid "Skip to content"
 msgstr "コンテンツにスキップ"
 
-#: website/public/index.html:1114
+#: website/public/index.html:1115
 msgctxt "page:index.html"
 msgid "Copy"
 msgstr "コピー"
 
-#: website/public/index.html:1114
+#: website/public/index.html:1115
 msgctxt "page:index.html"
 msgid "Copy setup command"
 msgstr "Copy setupコマンド"
 
-#: website/public/index.html:1220
+#: website/public/index.html:1326
 msgctxt "page:index.html"
 msgid "Back to top"
 msgstr "ページ上部へ"
@@ -9214,7 +9214,7 @@ msgstr "同じ間隔:256÷16=16角度単位=22.5°"
 #: website/public/guides/javascript/index.html:132
 #: website/public/guides/native/index.html:132
 #: website/public/guides/rl-environments/index.html:132
-#: website/public/index.html:137 website/public/prompts/index.html:132
+#: website/public/index.html:138 website/public/prompts/index.html:133
 #: website/public/showcase/aegis/index.html:133
 #: website/public/showcase/ctf/index.html:132
 #: website/public/showcase/dx-ball/index.html:132
@@ -9237,7 +9237,7 @@ msgstr "事例"
 #: website/public/guides/javascript/index.html:133
 #: website/public/guides/native/index.html:133
 #: website/public/guides/rl-environments/index.html:133
-#: website/public/index.html:138 website/public/prompts/index.html:133
+#: website/public/index.html:139 website/public/prompts/index.html:134
 #: website/public/showcase/aegis/index.html:134
 #: website/public/showcase/ctf/index.html:133
 #: website/public/showcase/dx-ball/index.html:133
@@ -9260,7 +9260,7 @@ msgstr "ブログ"
 #: website/public/guides/javascript/index.html:129
 #: website/public/guides/native/index.html:129
 #: website/public/guides/rl-environments/index.html:129
-#: website/public/index.html:134 website/public/prompts/index.html:129
+#: website/public/index.html:135 website/public/prompts/index.html:130
 #: website/public/showcase/aegis/index.html:130
 #: website/public/showcase/ctf/index.html:129
 #: website/public/showcase/dx-ball/index.html:129
@@ -9283,7 +9283,7 @@ msgstr "はじめる"
 #: website/public/guides/javascript/index.html:134
 #: website/public/guides/native/index.html:134
 #: website/public/guides/rl-environments/index.html:134
-#: website/public/index.html:139 website/public/prompts/index.html:134
+#: website/public/index.html:140 website/public/prompts/index.html:135
 #: website/public/showcase/aegis/index.html:135
 #: website/public/showcase/ctf/index.html:134
 #: website/public/showcase/dx-ball/index.html:134
@@ -9306,7 +9306,7 @@ msgstr "ガイド"
 #: website/public/guides/javascript/index.html:504
 #: website/public/guides/native/index.html:504
 #: website/public/guides/rl-environments/index.html:491
-#: website/public/index.html:1213 website/public/prompts/index.html:1521
+#: website/public/index.html:1319 website/public/prompts/index.html:1832
 #: website/public/showcase/aegis/index.html:806
 #: website/public/showcase/ctf/index.html:768
 #: website/public/showcase/dx-ball/index.html:783
@@ -9329,7 +9329,7 @@ msgstr "ソースコード"
 #: website/public/guides/javascript/index.html:505
 #: website/public/guides/native/index.html:505
 #: website/public/guides/rl-environments/index.html:492
-#: website/public/index.html:1214 website/public/prompts/index.html:1522
+#: website/public/index.html:1320 website/public/prompts/index.html:1833
 #: website/public/showcase/aegis/index.html:807
 #: website/public/showcase/ctf/index.html:769
 #: website/public/showcase/dx-ball/index.html:784
@@ -9352,7 +9352,7 @@ msgstr "MIT ライセンス"
 #: website/public/guides/javascript/index.html:506
 #: website/public/guides/native/index.html:506
 #: website/public/guides/rl-environments/index.html:493
-#: website/public/index.html:1215 website/public/prompts/index.html:1523
+#: website/public/index.html:1321 website/public/prompts/index.html:1834
 #: website/public/showcase/aegis/index.html:808
 #: website/public/showcase/ctf/index.html:770
 #: website/public/showcase/dx-ball/index.html:785
@@ -12426,7 +12426,7 @@ msgctxt "page:get-started/index.html"
 msgid "Then check Ghidra and save its paths for your client:"
 msgstr "その後、Ghidraをチェックし、クライアント用にパスを保存します。"
 
-#: website/public/index.html:1195
+#: website/public/index.html:1301
 msgctxt "page:index.html"
 msgid "Get started"
 msgstr "はじめる"
@@ -13129,7 +13129,7 @@ msgstr ""
 #: website/public/guides/javascript/index.html:130
 #: website/public/guides/native/index.html:130
 #: website/public/guides/rl-environments/index.html:130
-#: website/public/index.html:135 website/public/prompts/index.html:130
+#: website/public/index.html:136 website/public/prompts/index.html:131
 #: website/public/showcase/aegis/index.html:131
 #: website/public/showcase/ctf/index.html:130
 #: website/public/showcase/dx-ball/index.html:130
@@ -13140,25 +13140,25 @@ msgctxt "shared"
 msgid "Prompts"
 msgstr "プロンプト"
 
-#: website/public/prompts/index.html:113
+#: website/public/prompts/index.html:114
 msgctxt "page:prompts/index.html"
 msgid "Skip to content"
 msgstr ""
 
 #. {ph0}: <a href="../">
 #. {ph1}: </a>
-#: website/public/prompts/index.html:192
+#: website/public/prompts/index.html:193
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid "{ph0}Home{ph1} / Prompts"
 msgstr ""
 
-#: website/public/prompts/index.html:193
+#: website/public/prompts/index.html:194
 msgctxt "page:prompts/index.html"
 msgid "Prompt library"
 msgstr ""
 
-#: website/public/prompts/index.html:194
+#: website/public/prompts/index.html:195
 msgctxt "page:prompts/index.html"
 msgid ""
 "Copy-ready questions and workflows for your coding agent, from a first look "
@@ -13166,28 +13166,27 @@ msgid ""
 "you need more."
 msgstr ""
 
-#: website/public/prompts/index.html:201 website/public/prompts/index.html:208
+#: website/public/prompts/index.html:519
 msgctxt "page:prompts/index.html"
 msgid "Core engine"
 msgstr ""
 
-#: website/public/prompts/index.html:202 website/public/prompts/index.html:259
+#: website/public/prompts/index.html:570
 msgctxt "page:prompts/index.html"
 msgid "Quick start"
 msgstr ""
 
-#: website/public/prompts/index.html:203 website/public/prompts/index.html:602
+#: website/public/prompts/index.html:913
 msgctxt "page:prompts/index.html"
 msgid "Command library"
 msgstr ""
 
-#: website/public/prompts/index.html:204
-#: website/public/prompts/index.html:1333
+#: website/public/prompts/index.html:1644
 msgctxt "page:prompts/index.html"
 msgid "Workflow library"
 msgstr ""
 
-#: website/public/prompts/index.html:209
+#: website/public/prompts/index.html:520
 msgctxt "page:prompts/index.html"
 msgid ""
 "Every prompt below drives the same loop. Tensor inspects the target, returns"
@@ -13197,7 +13196,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:215
+#: website/public/prompts/index.html:526
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13207,7 +13206,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:220
+#: website/public/prompts/index.html:531
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13217,7 +13216,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:224
+#: website/public/prompts/index.html:535
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13227,7 +13226,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:229
+#: website/public/prompts/index.html:540
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13238,7 +13237,7 @@ msgstr ""
 #. {ph0}: <code translate="no">&lt;angle brackets&gt;</code>
 #. {ph1}: <a href="../get-started/">
 #. {ph2}: </a>
-#: website/public/prompts/index.html:234
+#: website/public/prompts/index.html:545
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13247,40 +13246,44 @@ msgid ""
 "terminal, which is handy when you want the text without the page."
 msgstr ""
 
-#: website/public/prompts/index.html:244
+#: website/public/prompts/index.html:555
 msgctxt "page:prompts/index.html"
 msgid "Terminal"
 msgstr ""
 
-#: website/public/prompts/index.html:245 website/public/prompts/index.html:276
-#: website/public/prompts/index.html:311 website/public/prompts/index.html:346
-#: website/public/prompts/index.html:384 website/public/prompts/index.html:422
-#: website/public/prompts/index.html:459 website/public/prompts/index.html:500
-#: website/public/prompts/index.html:537 website/public/prompts/index.html:572
-#: website/public/prompts/index.html:618 website/public/prompts/index.html:652
-#: website/public/prompts/index.html:688 website/public/prompts/index.html:728
-#: website/public/prompts/index.html:764 website/public/prompts/index.html:800
-#: website/public/prompts/index.html:834 website/public/prompts/index.html:872
-#: website/public/prompts/index.html:909 website/public/prompts/index.html:944
-#: website/public/prompts/index.html:981
-#: website/public/prompts/index.html:1016
-#: website/public/prompts/index.html:1052
-#: website/public/prompts/index.html:1085
-#: website/public/prompts/index.html:1120
-#: website/public/prompts/index.html:1157
-#: website/public/prompts/index.html:1196
-#: website/public/prompts/index.html:1236
-#: website/public/prompts/index.html:1270
-#: website/public/prompts/index.html:1303
-#: website/public/prompts/index.html:1346
-#: website/public/prompts/index.html:1388
-#: website/public/prompts/index.html:1426
-#: website/public/prompts/index.html:1472
+#: website/public/prompts/index.html:556 website/public/prompts/index.html:587
+#: website/public/prompts/index.html:622 website/public/prompts/index.html:657
+#: website/public/prompts/index.html:695 website/public/prompts/index.html:733
+#: website/public/prompts/index.html:770 website/public/prompts/index.html:811
+#: website/public/prompts/index.html:848 website/public/prompts/index.html:883
+#: website/public/prompts/index.html:929 website/public/prompts/index.html:963
+#: website/public/prompts/index.html:999
+#: website/public/prompts/index.html:1039
+#: website/public/prompts/index.html:1075
+#: website/public/prompts/index.html:1111
+#: website/public/prompts/index.html:1145
+#: website/public/prompts/index.html:1183
+#: website/public/prompts/index.html:1220
+#: website/public/prompts/index.html:1255
+#: website/public/prompts/index.html:1292
+#: website/public/prompts/index.html:1327
+#: website/public/prompts/index.html:1363
+#: website/public/prompts/index.html:1396
+#: website/public/prompts/index.html:1431
+#: website/public/prompts/index.html:1468
+#: website/public/prompts/index.html:1507
+#: website/public/prompts/index.html:1547
+#: website/public/prompts/index.html:1581
+#: website/public/prompts/index.html:1614
+#: website/public/prompts/index.html:1657
+#: website/public/prompts/index.html:1699
+#: website/public/prompts/index.html:1737
+#: website/public/prompts/index.html:1783
 msgctxt "page:prompts/index.html"
 msgid "Copy"
 msgstr ""
 
-#: website/public/prompts/index.html:260
+#: website/public/prompts/index.html:571
 msgctxt "page:prompts/index.html"
 msgid ""
 "Pick a level, not a tool. Beginner prompts answer questions you can see on "
@@ -13288,27 +13291,27 @@ msgid ""
 "findings you can hand to someone else."
 msgstr ""
 
-#: website/public/prompts/index.html:266
+#: website/public/prompts/index.html:577
 msgctxt "page:prompts/index.html"
 msgid "Beginner prompts"
 msgstr ""
 
-#: website/public/prompts/index.html:268
-#: website/public/prompts/index.html:1372
+#: website/public/prompts/index.html:579
+#: website/public/prompts/index.html:1683
 msgctxt "page:prompts/index.html"
 msgid "What am I looking at?"
 msgstr ""
 
-#: website/public/prompts/index.html:269
+#: website/public/prompts/index.html:580
 msgctxt "page:prompts/index.html"
 msgid ""
 "Identify an application, its platform and its build shape before asking "
 "anything harder."
 msgstr ""
 
-#: website/public/prompts/index.html:275 website/public/prompts/index.html:310
-#: website/public/prompts/index.html:345 website/public/prompts/index.html:617
-#: website/public/prompts/index.html:908
+#: website/public/prompts/index.html:586 website/public/prompts/index.html:621
+#: website/public/prompts/index.html:656 website/public/prompts/index.html:928
+#: website/public/prompts/index.html:1219
 msgctxt "page:prompts/index.html"
 msgid "Beginner · Any target"
 msgstr ""
@@ -13317,7 +13320,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-first-look" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:285
+#: website/public/prompts/index.html:596
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13330,7 +13333,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:296
+#: website/public/prompts/index.html:607
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13338,12 +13341,12 @@ msgid ""
 " or framework, main files, and explicit unknowns."
 msgstr ""
 
-#: website/public/prompts/index.html:303
+#: website/public/prompts/index.html:614
 msgctxt "page:prompts/index.html"
 msgid "Explain what this app does"
 msgstr ""
 
-#: website/public/prompts/index.html:304
+#: website/public/prompts/index.html:615
 msgctxt "page:prompts/index.html"
 msgid "Get a plain-language tour of the features a user sees, with no jargon."
 msgstr ""
@@ -13352,7 +13355,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-what-does-it-do" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:320
+#: website/public/prompts/index.html:631
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13365,7 +13368,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:331
+#: website/public/prompts/index.html:642
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13373,12 +13376,12 @@ msgid ""
 "and how they join, with inferences labeled."
 msgstr ""
 
-#: website/public/prompts/index.html:338
+#: website/public/prompts/index.html:649
 msgctxt "page:prompts/index.html"
 msgid "Find where a text appears"
 msgstr ""
 
-#: website/public/prompts/index.html:339
+#: website/public/prompts/index.html:650
 msgctxt "page:prompts/index.html"
 msgid ""
 "Start from a string you can see on screen, such as an error message or a "
@@ -13390,7 +13393,7 @@ msgstr ""
 #. {ph2}: <span id="prompt-find-text" >
 #. {ph3}: <code translate="no" >&lt;paste the text here&gt;</code >
 #. {ph4}: </span >
-#: website/public/prompts/index.html:355
+#: website/public/prompts/index.html:666
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13402,7 +13405,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:367
+#: website/public/prompts/index.html:678
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13410,27 +13413,29 @@ msgid ""
 " plus the parts of the application that reference it."
 msgstr ""
 
-#: website/public/prompts/index.html:374
+#: website/public/prompts/index.html:685
 msgctxt "page:prompts/index.html"
 msgid "Intermediate prompts"
 msgstr ""
 
-#: website/public/prompts/index.html:376
-#: website/public/prompts/index.html:1414
+#: website/public/prompts/index.html:687
+#: website/public/prompts/index.html:1725
 msgctxt "page:prompts/index.html"
 msgid "Trace one UI action"
 msgstr ""
 
-#: website/public/prompts/index.html:377
+#: website/public/prompts/index.html:688
 msgctxt "page:prompts/index.html"
 msgid ""
 "Follow a single click, command or keystroke from the event to its effect."
 msgstr ""
 
-#: website/public/prompts/index.html:383 website/public/prompts/index.html:421
-#: website/public/prompts/index.html:458 website/public/prompts/index.html:687
-#: website/public/prompts/index.html:727 website/public/prompts/index.html:763
-#: website/public/prompts/index.html:943 website/public/prompts/index.html:980
+#: website/public/prompts/index.html:694 website/public/prompts/index.html:732
+#: website/public/prompts/index.html:769 website/public/prompts/index.html:998
+#: website/public/prompts/index.html:1038
+#: website/public/prompts/index.html:1074
+#: website/public/prompts/index.html:1254
+#: website/public/prompts/index.html:1291
 msgctxt "page:prompts/index.html"
 msgid "Intermediate · Any target"
 msgstr ""
@@ -13441,7 +13446,7 @@ msgstr ""
 #. {ph3}: <code translate="no" >&lt;the button, menu item or command&gt;</code
 #. >
 #. {ph4}: </span >
-#: website/public/prompts/index.html:393
+#: website/public/prompts/index.html:704
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13453,7 +13458,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:406
+#: website/public/prompts/index.html:717
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13461,13 +13466,13 @@ msgid ""
 "result, with the evidence for each hop and any break in the chain."
 msgstr ""
 
-#: website/public/prompts/index.html:414
-#: website/public/prompts/index.html:1415
+#: website/public/prompts/index.html:290 website/public/prompts/index.html:725
+#: website/public/prompts/index.html:1726
 msgctxt "page:prompts/index.html"
 msgid "Where does this data come from?"
 msgstr ""
 
-#: website/public/prompts/index.html:415
+#: website/public/prompts/index.html:726
 msgctxt "page:prompts/index.html"
 msgid ""
 "Connect something shown on screen to the file, network call or service "
@@ -13479,7 +13484,7 @@ msgstr ""
 #. {ph2}: <span id="prompt-find-data-source" >
 #. {ph3}: <code translate="no" >&lt;the screen or field&gt;</code >
 #. {ph4}: </span >
-#: website/public/prompts/index.html:431
+#: website/public/prompts/index.html:742
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13491,7 +13496,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:443
+#: website/public/prompts/index.html:754
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13499,14 +13504,14 @@ msgid ""
 "involved, and the failure behavior when data is absent."
 msgstr ""
 
-#: website/public/prompts/index.html:451
-#: website/public/prompts/index.html:1421
-#: website/public/prompts/index.html:1453
+#: website/public/prompts/index.html:762
+#: website/public/prompts/index.html:1732
+#: website/public/prompts/index.html:1764
 msgctxt "page:prompts/index.html"
 msgid "Compare two versions"
 msgstr ""
 
-#: website/public/prompts/index.html:452
+#: website/public/prompts/index.html:763
 msgctxt "page:prompts/index.html"
 msgid ""
 "Find what changed between two builds without assuming every difference "
@@ -13517,7 +13522,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-compare-two-builds" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:468
+#: website/public/prompts/index.html:779
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13530,7 +13535,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:480
+#: website/public/prompts/index.html:791
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13538,31 +13543,33 @@ msgid ""
 "with the same-as and could-not-compare results kept separate."
 msgstr ""
 
-#: website/public/prompts/index.html:487
+#: website/public/prompts/index.html:798
 msgctxt "page:prompts/index.html"
 msgid "Advanced prompts"
 msgstr ""
 
-#: website/public/prompts/index.html:492
+#: website/public/prompts/index.html:803
 msgctxt "page:prompts/index.html"
 msgid "Trace a feature end to end"
 msgstr ""
 
-#: website/public/prompts/index.html:493
+#: website/public/prompts/index.html:804
 msgctxt "page:prompts/index.html"
 msgid ""
 "Answer a real product question with one finding ledger instead of scattered "
 "calls."
 msgstr ""
 
-#: website/public/prompts/index.html:499 website/public/prompts/index.html:536
-#: website/public/prompts/index.html:571 website/public/prompts/index.html:799
-#: website/public/prompts/index.html:833 website/public/prompts/index.html:871
-#: website/public/prompts/index.html:1015
-#: website/public/prompts/index.html:1156
-#: website/public/prompts/index.html:1195
-#: website/public/prompts/index.html:1235
-#: website/public/prompts/index.html:1269
+#: website/public/prompts/index.html:810 website/public/prompts/index.html:847
+#: website/public/prompts/index.html:882
+#: website/public/prompts/index.html:1110
+#: website/public/prompts/index.html:1144
+#: website/public/prompts/index.html:1182
+#: website/public/prompts/index.html:1326
+#: website/public/prompts/index.html:1467
+#: website/public/prompts/index.html:1506
+#: website/public/prompts/index.html:1546
+#: website/public/prompts/index.html:1580
 msgctxt "page:prompts/index.html"
 msgid "Advanced · Any target"
 msgstr ""
@@ -13572,7 +13579,7 @@ msgstr ""
 #. {ph2}: <span id="prompt-trace-feature-end-to-end" >
 #. {ph3}: <code translate="no" >&lt;the feature&gt;</code >
 #. {ph4}: </span >
-#: website/public/prompts/index.html:509
+#: website/public/prompts/index.html:820
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13585,7 +13592,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:522
+#: website/public/prompts/index.html:833
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13593,13 +13600,13 @@ msgid ""
 "observed evidence and states the remaining unknowns."
 msgstr ""
 
-#: website/public/prompts/index.html:529
-#: website/public/prompts/index.html:1456
+#: website/public/prompts/index.html:840
+#: website/public/prompts/index.html:1767
 msgctxt "page:prompts/index.html"
 msgid "Audit what is still unknown"
 msgstr ""
 
-#: website/public/prompts/index.html:530
+#: website/public/prompts/index.html:841
 msgctxt "page:prompts/index.html"
 msgid "Review open questions before trusting an investigation's conclusions."
 msgstr ""
@@ -13608,7 +13615,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-audit-unknowns" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:546
+#: website/public/prompts/index.html:857
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13621,7 +13628,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:557
+#: website/public/prompts/index.html:868
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13629,13 +13636,13 @@ msgid ""
 "decides it and the specific next probe for the rest."
 msgstr ""
 
-#: website/public/prompts/index.html:564
-#: website/public/prompts/index.html:1498
+#: website/public/prompts/index.html:875
+#: website/public/prompts/index.html:1809
 msgctxt "page:prompts/index.html"
 msgid "Reconstruct one module"
 msgstr ""
 
-#: website/public/prompts/index.html:565
+#: website/public/prompts/index.html:876
 msgctxt "page:prompts/index.html"
 msgid ""
 "Turn observed behavior of a small area into readable source you can keep."
@@ -13647,7 +13654,7 @@ msgstr ""
 #. {ph3}: <code translate="no" >&lt;the module, class or set of
 #. functions&gt;</code >
 #. {ph4}: </span >
-#: website/public/prompts/index.html:581
+#: website/public/prompts/index.html:892
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13659,7 +13666,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:593
+#: website/public/prompts/index.html:904
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13667,25 +13674,25 @@ msgid ""
 "with inferred decisions marked and unverified behavior listed."
 msgstr ""
 
-#: website/public/prompts/index.html:603
+#: website/public/prompts/index.html:914
 msgctxt "page:prompts/index.html"
 msgid ""
 "One question per job. Use these when you already know what kind of answer "
 "you need and want a proven way to ask for it."
 msgstr ""
 
-#: website/public/prompts/index.html:608
+#: website/public/prompts/index.html:919
 msgctxt "page:prompts/index.html"
 msgid "Software Analysis"
 msgstr ""
 
-#: website/public/prompts/index.html:610
-#: website/public/prompts/index.html:1373
+#: website/public/prompts/index.html:921
+#: website/public/prompts/index.html:1684
 msgctxt "page:prompts/index.html"
 msgid "Inventory an application"
 msgstr ""
 
-#: website/public/prompts/index.html:611
+#: website/public/prompts/index.html:922
 msgctxt "page:prompts/index.html"
 msgid ""
 "Get the file-level picture: formats, entry points, dependencies and "
@@ -13696,7 +13703,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-inventory-target" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:627
+#: website/public/prompts/index.html:938
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13709,7 +13716,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:638
+#: website/public/prompts/index.html:949
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13717,19 +13724,19 @@ msgid ""
 "code, dependencies, resources and metadata."
 msgstr ""
 
-#: website/public/prompts/index.html:645
-#: website/public/prompts/index.html:1375
+#: website/public/prompts/index.html:956
+#: website/public/prompts/index.html:1686
 msgctxt "page:prompts/index.html"
 msgid "Map the entry points"
 msgstr ""
 
-#: website/public/prompts/index.html:646
+#: website/public/prompts/index.html:957
 msgctxt "page:prompts/index.html"
 msgid "Find how execution starts and which code the platform calls first."
 msgstr ""
 
-#: website/public/prompts/index.html:651
-#: website/public/prompts/index.html:1084
+#: website/public/prompts/index.html:962
+#: website/public/prompts/index.html:1395
 msgctxt "page:prompts/index.html"
 msgid "Intermediate · Native binary"
 msgstr ""
@@ -13738,7 +13745,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-map-entry-points" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:661
+#: website/public/prompts/index.html:972
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13751,7 +13758,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:673
+#: website/public/prompts/index.html:984
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13759,13 +13766,13 @@ msgid ""
 "and the evidence for each hop."
 msgstr ""
 
-#: website/public/prompts/index.html:680
-#: website/public/prompts/index.html:1416
+#: website/public/prompts/index.html:991
+#: website/public/prompts/index.html:1727
 msgctxt "page:prompts/index.html"
 msgid "Find network calls"
 msgstr ""
 
-#: website/public/prompts/index.html:681
+#: website/public/prompts/index.html:992
 msgctxt "page:prompts/index.html"
 msgid ""
 "List the endpoints an application talks to and where each request starts."
@@ -13775,7 +13782,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-find-network-calls" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:697
+#: website/public/prompts/index.html:1008
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13788,7 +13795,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:709
+#: website/public/prompts/index.html:1020
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13796,13 +13803,13 @@ msgid ""
 "confidence, separating observed calls from inferred ones."
 msgstr ""
 
-#: website/public/prompts/index.html:720
-#: website/public/prompts/index.html:1455
+#: website/public/prompts/index.html:1031
+#: website/public/prompts/index.html:1766
 msgctxt "page:prompts/index.html"
 msgid "Check signing and integrity"
 msgstr ""
 
-#: website/public/prompts/index.html:721
+#: website/public/prompts/index.html:1032
 msgctxt "page:prompts/index.html"
 msgid ""
 "Establish whether a build is signed as shipped and whether it was modified."
@@ -13812,7 +13819,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-check-signing-integrity" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:737
+#: website/public/prompts/index.html:1048
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13824,7 +13831,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:748
+#: website/public/prompts/index.html:1059
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13832,18 +13839,18 @@ msgid ""
 "their results and the limits of each claim."
 msgstr ""
 
-#: website/public/prompts/index.html:754
+#: website/public/prompts/index.html:1065
 msgctxt "page:prompts/index.html"
 msgid "Architecture"
 msgstr ""
 
-#: website/public/prompts/index.html:756
-#: website/public/prompts/index.html:1374
+#: website/public/prompts/index.html:1067
+#: website/public/prompts/index.html:1685
 msgctxt "page:prompts/index.html"
 msgid "Map modules and dependencies"
 msgstr ""
 
-#: website/public/prompts/index.html:757
+#: website/public/prompts/index.html:1068
 msgctxt "page:prompts/index.html"
 msgid "See the real module boundaries and which direction dependencies run."
 msgstr ""
@@ -13852,7 +13859,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-map-modules" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:773
+#: website/public/prompts/index.html:1084
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13865,7 +13872,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:785
+#: website/public/prompts/index.html:1096
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13873,12 +13880,12 @@ msgid ""
 "cycles and boundary violations called out."
 msgstr ""
 
-#: website/public/prompts/index.html:792
+#: website/public/prompts/index.html:1103
 msgctxt "page:prompts/index.html"
 msgid "Follow one request path"
 msgstr ""
 
-#: website/public/prompts/index.html:793
+#: website/public/prompts/index.html:1104
 msgctxt "page:prompts/index.html"
 msgid ""
 "Document one path from input to storage, including the layers it crosses."
@@ -13888,7 +13895,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-trace-request-path" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:809
+#: website/public/prompts/index.html:1120
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13901,7 +13908,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:820
+#: website/public/prompts/index.html:1131
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13909,12 +13916,12 @@ msgid ""
 "step and explicit gaps."
 msgstr ""
 
-#: website/public/prompts/index.html:827
+#: website/public/prompts/index.html:1138
 msgctxt "page:prompts/index.html"
 msgid "Find who owns state"
 msgstr ""
 
-#: website/public/prompts/index.html:828
+#: website/public/prompts/index.html:1139
 msgctxt "page:prompts/index.html"
 msgid "Identify the owner of each piece of persistent or shared state."
 msgstr ""
@@ -13923,7 +13930,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-find-state-owners" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:843
+#: website/public/prompts/index.html:1154
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13936,7 +13943,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:854
+#: website/public/prompts/index.html:1165
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13944,12 +13951,12 @@ msgid ""
 " sites and unclear ownership flagged."
 msgstr ""
 
-#: website/public/prompts/index.html:864
+#: website/public/prompts/index.html:1175
 msgctxt "page:prompts/index.html"
 msgid "Document extension points"
 msgstr ""
 
-#: website/public/prompts/index.html:865
+#: website/public/prompts/index.html:1176
 msgctxt "page:prompts/index.html"
 msgid ""
 "Find plugins, scripts, updates and other places where outside code enters."
@@ -13959,7 +13966,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-document-extension-points" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:881
+#: website/public/prompts/index.html:1192
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13972,7 +13979,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:893
+#: website/public/prompts/index.html:1204
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -13980,18 +13987,18 @@ msgid ""
 "decisions and the evidence behind each."
 msgstr ""
 
-#: website/public/prompts/index.html:899
+#: website/public/prompts/index.html:1210
 msgctxt "page:prompts/index.html"
 msgid "UI Analysis"
 msgstr ""
 
-#: website/public/prompts/index.html:901
-#: website/public/prompts/index.html:1413
+#: website/public/prompts/index.html:1212
+#: website/public/prompts/index.html:1724
 msgctxt "page:prompts/index.html"
 msgid "Map every screen"
 msgstr ""
 
-#: website/public/prompts/index.html:902
+#: website/public/prompts/index.html:1213
 msgctxt "page:prompts/index.html"
 msgid "Inventory the user interface: screens, dialogs and how you reach them."
 msgstr ""
@@ -14000,7 +14007,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-map-screens" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:918
+#: website/public/prompts/index.html:1229
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14012,7 +14019,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:929
+#: website/public/prompts/index.html:1240
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14020,12 +14027,12 @@ msgid ""
 "data, written settings and hidden surfaces called out."
 msgstr ""
 
-#: website/public/prompts/index.html:937
+#: website/public/prompts/index.html:1248
 msgctxt "page:prompts/index.html"
 msgid "Trace a UI action in detail"
 msgstr ""
 
-#: website/public/prompts/index.html:938
+#: website/public/prompts/index.html:1249
 msgctxt "page:prompts/index.html"
 msgid "Follow one interaction through validation, update and error paths."
 msgstr ""
@@ -14035,7 +14042,7 @@ msgstr ""
 #. {ph2}: <span id="prompt-trace-ui-action" >
 #. {ph3}: <code translate="no" >&lt;the control&gt;</code >
 #. {ph4}: </span >
-#: website/public/prompts/index.html:953
+#: website/public/prompts/index.html:1264
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14047,7 +14054,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:966
+#: website/public/prompts/index.html:1277
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14055,12 +14062,12 @@ msgid ""
 "state changes, redraws and error paths."
 msgstr ""
 
-#: website/public/prompts/index.html:973
+#: website/public/prompts/index.html:1284
 msgctxt "page:prompts/index.html"
 msgid "Inspect UI resources"
 msgstr ""
 
-#: website/public/prompts/index.html:974
+#: website/public/prompts/index.html:1285
 msgctxt "page:prompts/index.html"
 msgid ""
 "Read layouts, strings, icons and styles for what they reveal about the "
@@ -14071,7 +14078,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-inspect-ui-assets" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:990
+#: website/public/prompts/index.html:1301
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14083,7 +14090,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:1001
+#: website/public/prompts/index.html:1312
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14091,13 +14098,13 @@ msgid ""
 "including features or languages the UI hides."
 msgstr ""
 
-#: website/public/prompts/index.html:1008
-#: website/public/prompts/index.html:1454
+#: website/public/prompts/index.html:1319
+#: website/public/prompts/index.html:1765
 msgctxt "page:prompts/index.html"
 msgid "Compare the UI across versions"
 msgstr ""
 
-#: website/public/prompts/index.html:1009
+#: website/public/prompts/index.html:1320
 msgctxt "page:prompts/index.html"
 msgid ""
 "Diff two builds from the user's point of view: screens, labels and flows."
@@ -14107,7 +14114,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-compare-ui-versions" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:1025
+#: website/public/prompts/index.html:1336
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14119,7 +14126,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:1036
+#: website/public/prompts/index.html:1347
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14127,22 +14134,22 @@ msgid ""
 "observed and inferred changes separated."
 msgstr ""
 
-#: website/public/prompts/index.html:1042
+#: website/public/prompts/index.html:1353
 msgctxt "page:prompts/index.html"
 msgid "Code Analysis"
 msgstr ""
 
-#: website/public/prompts/index.html:1044
+#: website/public/prompts/index.html:1355
 msgctxt "page:prompts/index.html"
 msgid "Explain a function"
 msgstr ""
 
-#: website/public/prompts/index.html:1045
+#: website/public/prompts/index.html:1356
 msgctxt "page:prompts/index.html"
 msgid "Understand one function's intent, inputs, outputs and side effects."
 msgstr ""
 
-#: website/public/prompts/index.html:1051
+#: website/public/prompts/index.html:1362
 msgctxt "page:prompts/index.html"
 msgid "Beginner · Native binary"
 msgstr ""
@@ -14152,7 +14159,7 @@ msgstr ""
 #. {ph2}: <span id="prompt-explain-function" >
 #. {ph3}: <code translate="no" >&lt;function name or address&gt;</code >
 #. {ph4}: </span >
-#: website/public/prompts/index.html:1061
+#: website/public/prompts/index.html:1372
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14164,7 +14171,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:1073
+#: website/public/prompts/index.html:1384
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14172,12 +14179,12 @@ msgid ""
 "effects and a plain-language purpose."
 msgstr ""
 
-#: website/public/prompts/index.html:1080
+#: website/public/prompts/index.html:1391
 msgctxt "page:prompts/index.html"
 msgid "Find callers and conditions"
 msgstr ""
 
-#: website/public/prompts/index.html:1081
+#: website/public/prompts/index.html:1392
 msgctxt "page:prompts/index.html"
 msgid "See who reaches a function and under which conditions."
 msgstr ""
@@ -14187,7 +14194,7 @@ msgstr ""
 #. {ph2}: <span id="prompt-find-callers" >
 #. {ph3}: <code translate="no" >&lt;function name or address&gt;</code >
 #. {ph4}: </span >
-#: website/public/prompts/index.html:1094
+#: website/public/prompts/index.html:1405
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14199,7 +14206,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:1106
+#: website/public/prompts/index.html:1417
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14207,17 +14214,17 @@ msgid ""
 "unresolved indirect references labeled as such."
 msgstr ""
 
-#: website/public/prompts/index.html:1113
+#: website/public/prompts/index.html:1424
 msgctxt "page:prompts/index.html"
 msgid "Recover data types"
 msgstr ""
 
-#: website/public/prompts/index.html:1114
+#: website/public/prompts/index.html:1425
 msgctxt "page:prompts/index.html"
 msgid "Rebuild the structures a piece of code relies on, field by field."
 msgstr ""
 
-#: website/public/prompts/index.html:1119
+#: website/public/prompts/index.html:1430
 msgctxt "page:prompts/index.html"
 msgid "Advanced · Native binary"
 msgstr ""
@@ -14227,7 +14234,7 @@ msgstr ""
 #. {ph2}: <span id="prompt-recover-types" >
 #. {ph3}: <code translate="no" >&lt;function, module or area&gt;</code >
 #. {ph4}: </span >
-#: website/public/prompts/index.html:1129
+#: website/public/prompts/index.html:1440
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14239,7 +14246,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:1142
+#: website/public/prompts/index.html:1453
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14247,12 +14254,12 @@ msgid ""
 "evidence and guessed or unknown fields clearly marked."
 msgstr ""
 
-#: website/public/prompts/index.html:1150
+#: website/public/prompts/index.html:1461
 msgctxt "page:prompts/index.html"
 msgid "Review error handling"
 msgstr ""
 
-#: website/public/prompts/index.html:1151
+#: website/public/prompts/index.html:1462
 msgctxt "page:prompts/index.html"
 msgid "Check failure paths, swallowed errors and what the user is told."
 msgstr ""
@@ -14262,7 +14269,7 @@ msgstr ""
 #. {ph2}: <span id="prompt-review-error-handling" >
 #. {ph3}: <code translate="no" >&lt;area or feature&gt;</code >
 #. {ph4}: </span >
-#: website/public/prompts/index.html:1166
+#: website/public/prompts/index.html:1477
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14275,7 +14282,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:1179
+#: website/public/prompts/index.html:1490
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14283,18 +14290,18 @@ msgid ""
 "swallowed errors, retry behavior and user-visible messages."
 msgstr ""
 
-#: website/public/prompts/index.html:1186
+#: website/public/prompts/index.html:1497
 msgctxt "page:prompts/index.html"
 msgid "Reconstruction"
 msgstr ""
 
-#: website/public/prompts/index.html:1188
 #: website/public/prompts/index.html:1499
+#: website/public/prompts/index.html:1810
 msgctxt "page:prompts/index.html"
 msgid "Rebuild a module"
 msgstr ""
 
-#: website/public/prompts/index.html:1189
+#: website/public/prompts/index.html:1500
 msgctxt "page:prompts/index.html"
 msgid "Produce working source for one module that matches observed behavior."
 msgstr ""
@@ -14305,7 +14312,7 @@ msgstr ""
 #. {ph3}: <code translate="no" >&lt;module&gt;</code >
 #. {ph4}: <code translate="no" >&lt;language or framework&gt;</code >
 #. {ph5}: </span >
-#: website/public/prompts/index.html:1205
+#: website/public/prompts/index.html:1516
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14318,7 +14325,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:1219
+#: website/public/prompts/index.html:1530
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14326,13 +14333,13 @@ msgid ""
 "marked and unreproduced behavior listed."
 msgstr ""
 
-#: website/public/prompts/index.html:1229
-#: website/public/prompts/index.html:1500
+#: website/public/prompts/index.html:1540
+#: website/public/prompts/index.html:1811
 msgctxt "page:prompts/index.html"
 msgid "Rank the remaining gaps"
 msgstr ""
 
-#: website/public/prompts/index.html:1230
+#: website/public/prompts/index.html:1541
 msgctxt "page:prompts/index.html"
 msgid "Decide what to investigate next instead of chasing every unknown."
 msgstr ""
@@ -14341,7 +14348,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-rank-reconstruction-gaps" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:1245
+#: website/public/prompts/index.html:1556
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14354,7 +14361,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:1256
+#: website/public/prompts/index.html:1567
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14362,13 +14369,13 @@ msgid ""
 " cost, ordered for the next session."
 msgstr ""
 
-#: website/public/prompts/index.html:1263
-#: website/public/prompts/index.html:1501
+#: website/public/prompts/index.html:1574
+#: website/public/prompts/index.html:1812
 msgctxt "page:prompts/index.html"
 msgid "Verify a reconstruction"
 msgstr ""
 
-#: website/public/prompts/index.html:1264
+#: website/public/prompts/index.html:1575
 msgctxt "page:prompts/index.html"
 msgid "Test a rebuild claim by claim instead of declaring it equivalent."
 msgstr ""
@@ -14378,7 +14385,7 @@ msgstr ""
 #. {ph2}: <span id="prompt-verify-reconstruction" >
 #. {ph3}: <code translate="no" >&lt;behavior 1, behavior 2&gt;</code >
 #. {ph4}: </span >
-#: website/public/prompts/index.html:1279
+#: website/public/prompts/index.html:1590
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14390,7 +14397,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:1291
+#: website/public/prompts/index.html:1602
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14398,18 +14405,18 @@ msgid ""
 "statement of what the verification does not cover."
 msgstr ""
 
-#: website/public/prompts/index.html:1298
-#: website/public/prompts/index.html:1502
+#: website/public/prompts/index.html:1609
+#: website/public/prompts/index.html:1813
 msgctxt "page:prompts/index.html"
 msgid "Rebuild a runnable bundle"
 msgstr ""
 
-#: website/public/prompts/index.html:1299
+#: website/public/prompts/index.html:1610
 msgctxt "page:prompts/index.html"
 msgid "Turn an extracted bundle into a project that runs again."
 msgstr ""
 
-#: website/public/prompts/index.html:1302
+#: website/public/prompts/index.html:1613
 msgctxt "page:prompts/index.html"
 msgid "Advanced · JavaScript bundle"
 msgstr ""
@@ -14418,7 +14425,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-rebuild-bundle" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:1312
+#: website/public/prompts/index.html:1623
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14431,7 +14438,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:1324
+#: website/public/prompts/index.html:1635
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14439,7 +14446,7 @@ msgid ""
 "the list of additions, renames and remaining runtime dependencies."
 msgstr ""
 
-#: website/public/prompts/index.html:1334
+#: website/public/prompts/index.html:1645
 msgctxt "page:prompts/index.html"
 msgid ""
 "Workflows run several commands in order and finish with one result. Start "
@@ -14447,17 +14454,17 @@ msgid ""
 "individual prompts when a step needs more detail."
 msgstr ""
 
-#: website/public/prompts/index.html:1341
+#: website/public/prompts/index.html:1652
 msgctxt "page:prompts/index.html"
 msgid "Understand a piece of software"
 msgstr ""
 
-#: website/public/prompts/index.html:1342
+#: website/public/prompts/index.html:1653
 msgctxt "page:prompts/index.html"
 msgid "Go from a first look to a working mental model in one pass."
 msgstr ""
 
-#: website/public/prompts/index.html:1345
+#: website/public/prompts/index.html:1656
 msgctxt "page:prompts/index.html"
 msgid "Beginner · 4 steps"
 msgstr ""
@@ -14466,7 +14473,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-understand-software" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:1355
+#: website/public/prompts/index.html:1666
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14479,7 +14486,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:1366
+#: website/public/prompts/index.html:1677
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14487,18 +14494,18 @@ msgid ""
 "inventory, module map and entry points, with open questions listed."
 msgstr ""
 
-#: website/public/prompts/index.html:1380
+#: website/public/prompts/index.html:1691
 msgctxt "page:prompts/index.html"
 msgid "Analyze an application"
 msgstr ""
 
-#: website/public/prompts/index.html:1381
+#: website/public/prompts/index.html:1692
 msgctxt "page:prompts/index.html"
 msgid ""
 "Build a behavior map of screens, actions, data sources and network calls."
 msgstr ""
 
-#: website/public/prompts/index.html:1387
+#: website/public/prompts/index.html:1698
 msgctxt "page:prompts/index.html"
 msgid "Intermediate · 4 steps"
 msgstr ""
@@ -14507,7 +14514,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-analyze-application" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:1397
+#: website/public/prompts/index.html:1708
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14519,7 +14526,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:1408
+#: website/public/prompts/index.html:1719
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14527,12 +14534,12 @@ msgid ""
 " to data sources, with evidence at each link."
 msgstr ""
 
-#: website/public/prompts/index.html:1422
+#: website/public/prompts/index.html:1733
 msgctxt "page:prompts/index.html"
 msgid "Produce a defensible change report between two builds."
 msgstr ""
 
-#: website/public/prompts/index.html:1425
+#: website/public/prompts/index.html:1736
 msgctxt "page:prompts/index.html"
 msgid "Advanced · 4 steps"
 msgstr ""
@@ -14541,7 +14548,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-compare-versions" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:1435
+#: website/public/prompts/index.html:1746
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14554,7 +14561,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:1447
+#: website/public/prompts/index.html:1758
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14562,18 +14569,18 @@ msgid ""
 "integrity, with confirmed, possible and incomparable changes kept apart."
 msgstr ""
 
-#: website/public/prompts/index.html:1464
+#: website/public/prompts/index.html:1775
 msgctxt "page:prompts/index.html"
 msgid "Reconstruct an application"
 msgstr ""
 
-#: website/public/prompts/index.html:1465
+#: website/public/prompts/index.html:1776
 msgctxt "page:prompts/index.html"
 msgid ""
 "Move from one module rebuild to a verified, prioritized reconstruction."
 msgstr ""
 
-#: website/public/prompts/index.html:1471
+#: website/public/prompts/index.html:1782
 msgctxt "page:prompts/index.html"
 msgid "Advanced · 5 steps"
 msgstr ""
@@ -14582,7 +14589,7 @@ msgstr ""
 #. {ph1}: </span >
 #. {ph2}: <span id="prompt-reconstruct-application" >
 #. {ph3}: </span >
-#: website/public/prompts/index.html:1481
+#: website/public/prompts/index.html:1792
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14595,7 +14602,7 @@ msgstr ""
 
 #. {ph0}: <strong>
 #. {ph1}: </strong>
-#: website/public/prompts/index.html:1492
+#: website/public/prompts/index.html:1803
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14608,7 +14615,7 @@ msgstr ""
 #. {ph1}: </a>
 #. {ph2}: <a href="../get-started/">
 #. {ph3}: </a>
-#: website/public/prompts/index.html:1506
+#: website/public/prompts/index.html:1817
 #, python-brace-format
 msgctxt "page:prompts/index.html"
 msgid ""
@@ -14628,182 +14635,177 @@ msgid ""
 "comparing and reconstructing applications."
 msgstr ""
 
-#: website/public/prompts/index.html:200
-msgctxt "page:prompts/index.html"
-msgid "On this page"
-msgstr ""
-
-#: website/public/prompts/index.html:245
+#: website/public/prompts/index.html:556
 msgctxt "page:prompts/index.html"
 msgid "Copy the prompt library command"
 msgstr ""
 
-#: website/public/prompts/index.html:276
+#: website/public/prompts/index.html:587
 msgctxt "page:prompts/index.html"
 msgid "Copy the what am I looking at prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:311
+#: website/public/prompts/index.html:622
 msgctxt "page:prompts/index.html"
 msgid "Copy the explain what this app does prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:346
+#: website/public/prompts/index.html:657
 msgctxt "page:prompts/index.html"
 msgid "Copy the find where a text appears prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:384
+#: website/public/prompts/index.html:695
 msgctxt "page:prompts/index.html"
 msgid "Copy the trace one UI action prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:422
+#: website/public/prompts/index.html:733
 msgctxt "page:prompts/index.html"
 msgid "Copy the where does this data come from prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:459
+#: website/public/prompts/index.html:770
 msgctxt "page:prompts/index.html"
 msgid "Copy the compare two versions prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:500
+#: website/public/prompts/index.html:811
 msgctxt "page:prompts/index.html"
 msgid "Copy the trace a feature end to end prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:537
+#: website/public/prompts/index.html:848
 msgctxt "page:prompts/index.html"
 msgid "Copy the audit what is still unknown prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:572
+#: website/public/prompts/index.html:883
 msgctxt "page:prompts/index.html"
 msgid "Copy the reconstruct one module prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:618
+#: website/public/prompts/index.html:929
 msgctxt "page:prompts/index.html"
 msgid "Copy the inventory an application prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:652
+#: website/public/prompts/index.html:963
 msgctxt "page:prompts/index.html"
 msgid "Copy the map the entry points prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:688
+#: website/public/prompts/index.html:999
 msgctxt "page:prompts/index.html"
 msgid "Copy the find network calls prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:728
+#: website/public/prompts/index.html:1039
 msgctxt "page:prompts/index.html"
 msgid "Copy the check signing and integrity prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:764
+#: website/public/prompts/index.html:1075
 msgctxt "page:prompts/index.html"
 msgid "Copy the map modules and dependencies prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:800
+#: website/public/prompts/index.html:1111
 msgctxt "page:prompts/index.html"
 msgid "Copy the follow one request path prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:834
+#: website/public/prompts/index.html:1145
 msgctxt "page:prompts/index.html"
 msgid "Copy the find who owns state prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:872
+#: website/public/prompts/index.html:1183
 msgctxt "page:prompts/index.html"
 msgid "Copy the document extension points prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:909
+#: website/public/prompts/index.html:1220
 msgctxt "page:prompts/index.html"
 msgid "Copy the map every screen prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:944
+#: website/public/prompts/index.html:1255
 msgctxt "page:prompts/index.html"
 msgid "Copy the trace a UI action in detail prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:981
+#: website/public/prompts/index.html:1292
 msgctxt "page:prompts/index.html"
 msgid "Copy the inspect UI resources prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:1016
+#: website/public/prompts/index.html:1327
 msgctxt "page:prompts/index.html"
 msgid "Copy the compare the UI across versions prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:1052
+#: website/public/prompts/index.html:1363
 msgctxt "page:prompts/index.html"
 msgid "Copy the explain a function prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:1085
+#: website/public/prompts/index.html:1396
 msgctxt "page:prompts/index.html"
 msgid "Copy the find callers and conditions prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:1120
+#: website/public/prompts/index.html:1431
 msgctxt "page:prompts/index.html"
 msgid "Copy the recover data types prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:1157
+#: website/public/prompts/index.html:1468
 msgctxt "page:prompts/index.html"
 msgid "Copy the review error handling prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:1196
+#: website/public/prompts/index.html:1507
 msgctxt "page:prompts/index.html"
 msgid "Copy the rebuild a module prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:1236
+#: website/public/prompts/index.html:1547
 msgctxt "page:prompts/index.html"
 msgid "Copy the rank the remaining gaps prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:1270
+#: website/public/prompts/index.html:1581
 msgctxt "page:prompts/index.html"
 msgid "Copy the verify a reconstruction prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:1303
+#: website/public/prompts/index.html:1614
 msgctxt "page:prompts/index.html"
 msgid "Copy the rebuild a runnable bundle prompt"
 msgstr ""
 
-#: website/public/prompts/index.html:1346
+#: website/public/prompts/index.html:1657
 msgctxt "page:prompts/index.html"
 msgid "Copy the understand a piece of software workflow"
 msgstr ""
 
-#: website/public/prompts/index.html:1388
+#: website/public/prompts/index.html:1699
 msgctxt "page:prompts/index.html"
 msgid "Copy the analyze an application workflow"
 msgstr ""
 
-#: website/public/prompts/index.html:1426
+#: website/public/prompts/index.html:1737
 msgctxt "page:prompts/index.html"
 msgid "Copy the compare two versions workflow"
 msgstr ""
 
-#: website/public/prompts/index.html:1472
+#: website/public/prompts/index.html:1783
 msgctxt "page:prompts/index.html"
 msgid "Copy the reconstruct an application workflow"
 msgstr ""
 
-#: website/public/prompts/index.html:1528
+#: website/public/prompts/index.html:1839
 msgctxt "page:prompts/index.html"
 msgid "Back to top"
 msgstr ""
@@ -14861,7 +14863,7 @@ msgstr "Tensor RE Tool: ソフトウェアがどのように動作するかを�
 #: website/public/guides/javascript/index.html:118
 #: website/public/guides/native/index.html:118
 #: website/public/guides/rl-environments/index.html:118
-#: website/public/index.html:123 website/public/prompts/index.html:118
+#: website/public/index.html:124 website/public/prompts/index.html:119
 #: website/public/showcase/aegis/index.html:119
 #: website/public/showcase/ctf/index.html:118
 #: website/public/showcase/dx-ball/index.html:118
@@ -14884,7 +14886,7 @@ msgstr "Tensor RE Tool ホーム"
 #: website/public/guides/javascript/index.html:138
 #: website/public/guides/native/index.html:138
 #: website/public/guides/rl-environments/index.html:138
-#: website/public/index.html:143 website/public/prompts/index.html:138
+#: website/public/index.html:144 website/public/prompts/index.html:139
 #: website/public/showcase/aegis/index.html:139
 #: website/public/showcase/ctf/index.html:138
 #: website/public/showcase/dx-ball/index.html:138
@@ -14907,7 +14909,7 @@ msgstr "GitHub で Tensor RE Tool を見る"
 #: website/public/guides/javascript/index.html:158
 #: website/public/guides/native/index.html:158
 #: website/public/guides/rl-environments/index.html:158
-#: website/public/index.html:163 website/public/prompts/index.html:158
+#: website/public/index.html:164 website/public/prompts/index.html:159
 #: website/public/showcase/aegis/index.html:159
 #: website/public/showcase/ctf/index.html:158
 #: website/public/showcase/dx-ball/index.html:158
@@ -14924,14 +14926,14 @@ msgstr "X で Tensor RE Tool をフォロー"
 #. {ph3}: </span >
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:198
+#: website/public/index.html:199
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
 "{ph0}Tensor RE Tool{ph1}{ph2}/{ph3}{ph4}Reverse engineering, on demand{ph5}"
 msgstr ""
 
-#: website/public/index.html:212
+#: website/public/index.html:213
 msgctxt "page:index.html"
 msgid ""
 "Tensor gives your coding agent the tools to open a program, read its code "
@@ -14939,59 +14941,59 @@ msgid ""
 " to a flight-control computer that outlived its source code."
 msgstr ""
 
-#: website/public/index.html:219
+#: website/public/index.html:220
 msgctxt "page:index.html"
 msgid "Start an investigation"
 msgstr ""
 
-#: website/public/index.html:220
+#: website/public/index.html:221
 msgctxt "page:index.html"
 msgid "See the toolkit"
 msgstr ""
 
-#: website/public/index.html:226 website/public/index.html:230
+#: website/public/index.html:227 website/public/index.html:231
 msgctxt "page:index.html"
 msgid "Binary analysis"
 msgstr ""
 
-#: website/public/index.html:226 website/public/index.html:230
+#: website/public/index.html:227 website/public/index.html:231
 msgctxt "page:index.html"
 msgid "Firmware"
 msgstr ""
 
-#: website/public/index.html:227 website/public/index.html:231
+#: website/public/index.html:228 website/public/index.html:232
 msgctxt "page:index.html"
 msgid "Avionics"
 msgstr ""
 
-#: website/public/index.html:227 website/public/index.html:231
+#: website/public/index.html:228 website/public/index.html:232
 msgctxt "page:index.html"
 msgid "Radar signal chains"
 msgstr ""
 
-#: website/public/index.html:228 website/public/index.html:232
+#: website/public/index.html:229 website/public/index.html:233
 msgctxt "page:index.html"
 msgid "Undocumented protocols"
 msgstr ""
 
-#: website/public/index.html:229 website/public/index.html:233
+#: website/public/index.html:230 website/public/index.html:234
 msgctxt "page:index.html"
 msgid "Evidence you can inspect"
 msgstr ""
 
-#: website/public/index.html:904
+#: website/public/index.html:905
 msgctxt "page:index.html"
 msgid ""
 "Every machine that flies, fires or heals was understood before it was "
 "improved."
 msgstr ""
 
-#: website/public/index.html:908
+#: website/public/index.html:909
 msgctxt "page:index.html"
 msgid "Software · Embedded · Aerospace · Radar"
 msgstr ""
 
-#: website/public/index.html:912
+#: website/public/index.html:913
 msgctxt "page:index.html"
 msgid ""
 "Reverse engineering is how engineering moves forward. Someone reads a system"
@@ -14999,7 +15001,7 @@ msgid ""
 "says it does, and that reading becomes the foundation for the next design."
 msgstr ""
 
-#: website/public/index.html:918
+#: website/public/index.html:919
 msgctxt "page:index.html"
 msgid ""
 "The same discipline scales from a chat app to a fighter jet. The questions "
@@ -15007,12 +15009,12 @@ msgid ""
 "but the method does not: observe, decode, verify, document."
 msgstr ""
 
-#: website/public/index.html:929
+#: website/public/index.html:930
 msgctxt "page:index.html"
 msgid "Software & apps"
 msgstr ""
 
-#: website/public/index.html:930
+#: website/public/index.html:931
 msgctxt "page:index.html"
 msgid ""
 "Recover the behaviour behind a feature: the bundle that ships it, the "
@@ -15026,18 +15028,18 @@ msgstr ""
 #. {ph3}: </span>
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:935
+#: website/public/index.html:936
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}Electron{ph1}{ph2}JS bundles{ph3}{ph4}IPC{ph5}"
 msgstr ""
 
-#: website/public/index.html:941
+#: website/public/index.html:942
 msgctxt "page:index.html"
 msgid "Embedded & automotive"
 msgstr ""
 
-#: website/public/index.html:942
+#: website/public/index.html:943
 msgctxt "page:index.html"
 msgid ""
 "Read ECU firmware, decode CAN and LIN traffic, map calibration tables, and "
@@ -15051,18 +15053,18 @@ msgstr ""
 #. {ph3}: </span >
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:947
+#: website/public/index.html:948
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}Firmware{ph1}{ph2}CAN / LIN{ph3}{ph4}Calibration{ph5}"
 msgstr ""
 
-#: website/public/index.html:954
+#: website/public/index.html:955
 msgctxt "page:index.html"
 msgid "Aerospace & fighter jets"
 msgstr ""
 
-#: website/public/index.html:955
+#: website/public/index.html:956
 msgctxt "page:index.html"
 msgid ""
 "A modern fighter is a network of computers that happens to have wings. Fly-"
@@ -15078,18 +15080,18 @@ msgstr ""
 #. {ph3}: </span >
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:963
+#: website/public/index.html:964
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}Fly-by-wire{ph1}{ph2}Avionics buses{ph3}{ph4}Legacy firmware{ph5}"
 msgstr ""
 
-#: website/public/index.html:970
+#: website/public/index.html:971
 msgctxt "page:index.html"
 msgid "Radar & electronic systems"
 msgstr ""
 
-#: website/public/index.html:971
+#: website/public/index.html:972
 msgctxt "page:index.html"
 msgid ""
 "Radar is signal processing you can read. Pulse compression, Doppler "
@@ -15104,18 +15106,18 @@ msgstr ""
 #. {ph3}: </span >
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:978
+#: website/public/index.html:979
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}Pulse-Doppler{ph1}{ph2}Waveforms{ph3}{ph4}DSP chains{ph5}"
 msgstr ""
 
-#: website/public/index.html:985
+#: website/public/index.html:986
 msgctxt "page:index.html"
 msgid "Industrial & energy"
 msgstr ""
 
-#: website/public/index.html:986
+#: website/public/index.html:987
 msgctxt "page:index.html"
 msgid ""
 "PLC logic, SCADA protocols and control-room HMIs run plants whose "
@@ -15129,18 +15131,18 @@ msgstr ""
 #. {ph3}: </span>
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:991
+#: website/public/index.html:992
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}PLC{ph1}{ph2}SCADA{ph3}{ph4}Legacy HMI{ph5}"
 msgstr ""
 
-#: website/public/index.html:997
+#: website/public/index.html:998
 msgctxt "page:index.html"
 msgid "Security research"
 msgstr ""
 
-#: website/public/index.html:998
+#: website/public/index.html:999
 msgctxt "page:index.html"
 msgid ""
 "Follow a payload through obfuscation, identify the protocol behind a beacon,"
@@ -15153,195 +15155,195 @@ msgstr ""
 #. {ph3}: </span>
 #. {ph4}: <span>
 #. {ph5}: </span>
-#: website/public/index.html:1003
+#: website/public/index.html:1004
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}Malware{ph1}{ph2}Protocols{ph3}{ph4}Reporting{ph5}"
 msgstr ""
 
-#: website/public/index.html:1008
+#: website/public/index.html:1009
 msgctxt "page:index.html"
 msgid ""
 "Analyse only systems you own or are authorised to examine. The examples "
 "above describe the engineering practice, not a menu of targets."
 msgstr ""
 
-#: website/public/index.html:1020
+#: website/public/index.html:1021
 msgctxt "page:index.html"
 msgid "One toolkit, from a JavaScript bundle to a flight computer."
 msgstr ""
 
-#: website/public/index.html:1021
+#: website/public/index.html:1022
 msgctxt "page:index.html"
 msgid "MCP server · CLI · Coding agent"
 msgstr ""
 
-#: website/public/index.html:1025
+#: website/public/index.html:1026
 msgctxt "page:index.html"
 msgid "A"
 msgstr ""
 
-#: website/public/index.html:1026
+#: website/public/index.html:1027
 msgctxt "page:index.html"
 msgid "Binary & firmware analysis"
 msgstr ""
 
-#: website/public/index.html:1027
+#: website/public/index.html:1028
 msgctxt "page:index.html"
 msgid ""
 "Functions, cross-references, strings, control flow and data structures, read"
 " straight from a compiled image."
 msgstr ""
 
-#: website/public/index.html:1033
+#: website/public/index.html:1034
 msgctxt "page:index.html"
 msgid "B"
 msgstr ""
 
-#: website/public/index.html:1034
+#: website/public/index.html:1035
 msgctxt "page:index.html"
 msgid "Application internals"
 msgstr ""
 
-#: website/public/index.html:1035
+#: website/public/index.html:1036
 msgctxt "page:index.html"
 msgid ""
 "Chromium and Electron processes, JavaScript bundles, IPC channels and the "
 "storage a desktop app leaves behind."
 msgstr ""
 
-#: website/public/index.html:1041
+#: website/public/index.html:1042
 msgctxt "page:index.html"
 msgid "C"
 msgstr ""
 
-#: website/public/index.html:1042
+#: website/public/index.html:1043
 msgctxt "page:index.html"
 msgid "Protocol decoding"
 msgstr ""
 
-#: website/public/index.html:1043
+#: website/public/index.html:1044
 msgctxt "page:index.html"
 msgid ""
 "Capture traffic, diff it against a known-good run and document the fields "
 "nobody wrote down."
 msgstr ""
 
-#: website/public/index.html:1049
+#: website/public/index.html:1050
 msgctxt "page:index.html"
 msgid "D"
 msgstr ""
 
-#: website/public/index.html:1050
+#: website/public/index.html:1051
 msgctxt "page:index.html"
 msgid "Signal & telemetry chains"
 msgstr ""
 
-#: website/public/index.html:1051
+#: website/public/index.html:1052
 msgctxt "page:index.html"
 msgid ""
 "Trace a sample from capture to filtered output, including the constants, "
 "window sizes and tables in between."
 msgstr ""
 
-#: website/public/index.html:1057
+#: website/public/index.html:1058
 msgctxt "page:index.html"
 msgid "E"
 msgstr ""
 
-#: website/public/index.html:1058
+#: website/public/index.html:1059
 msgctxt "page:index.html"
 msgid "Evidence, not guesses"
 msgstr ""
 
-#: website/public/index.html:1059
+#: website/public/index.html:1060
 msgctxt "page:index.html"
 msgid ""
 "Every claim points at a file offset, a symbol, a request or a recorded value"
 " you can check yourself."
 msgstr ""
 
-#: website/public/index.html:1065
+#: website/public/index.html:1066
 msgctxt "page:index.html"
 msgid "F"
 msgstr ""
 
-#: website/public/index.html:1066
+#: website/public/index.html:1067
 msgctxt "page:index.html"
 msgid "Agent-native by design"
 msgstr ""
 
-#: website/public/index.html:1067
+#: website/public/index.html:1068
 msgctxt "page:index.html"
 msgid ""
 "Prompts, tools and skills your coding agent can call directly, so the "
 "investigation stays in the editor."
 msgstr ""
 
-#: website/public/index.html:1080
+#: website/public/index.html:1081
 msgctxt "page:index.html"
 msgid "Point. Ask. Verify."
 msgstr ""
 
-#: website/public/index.html:1085
+#: website/public/index.html:1086
 msgctxt "page:index.html"
 msgid "Step 01"
 msgstr ""
 
-#: website/public/index.html:1086
+#: website/public/index.html:1087
 msgctxt "page:index.html"
 msgid "Point Tensor at the target"
 msgstr ""
 
-#: website/public/index.html:1087
+#: website/public/index.html:1088
 msgctxt "page:index.html"
 msgid ""
 "Install it once and connect it to the coding agent you already use. Then "
 "hand over an app, a binary or a capture."
 msgstr ""
 
-#: website/public/index.html:1093
+#: website/public/index.html:1094
 msgctxt "page:index.html"
 msgid "Step 02"
 msgstr ""
 
-#: website/public/index.html:1094
+#: website/public/index.html:1095
 msgctxt "page:index.html"
 msgid "Ask the question you actually have"
 msgstr ""
 
-#: website/public/index.html:1095
+#: website/public/index.html:1096
 msgctxt "page:index.html"
 msgid ""
 "“How does this export work?” “Where does this timing constant come from?” "
 "The agent reads the code and answers with evidence."
 msgstr ""
 
-#: website/public/index.html:1102
+#: website/public/index.html:1103
 msgctxt "page:index.html"
 msgid "Step 03"
 msgstr ""
 
-#: website/public/index.html:1103
+#: website/public/index.html:1104
 msgctxt "page:index.html"
 msgid "Verify and rebuild"
 msgstr ""
 
-#: website/public/index.html:1104
+#: website/public/index.html:1105
 msgctxt "page:index.html"
 msgid ""
 "Check the cited offsets and values, then write the replacement or the report"
 " knowing what the original really did."
 msgstr ""
 
-#: website/public/index.html:1111
+#: website/public/index.html:1112
 msgctxt "page:index.html"
 msgid "Install in one command"
 msgstr ""
 
 #. {ph0}: <a href="get-started/">
 #. {ph1}: </a>
-#: website/public/index.html:1123
+#: website/public/index.html:1124
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -15351,13 +15353,13 @@ msgstr ""
 
 #. {ph0}: <a href="first-investigation/" >
 #. {ph1}: </a >
-#: website/public/index.html:1128
+#: website/public/index.html:1129
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "Prefer to read first? {ph0}Walk through a first investigation{ph1}."
 msgstr ""
 
-#: website/public/index.html:1143
+#: website/public/index.html:1249
 msgctxt "page:index.html"
 msgid "Investigations, methods and examples."
 msgstr ""
@@ -15370,7 +15372,7 @@ msgstr ""
 #. {ph5}: </span >
 #. {ph6}: <span class="cp-read-arrow" aria-hidden="true">
 #. {ph7}: </span>
-#: website/public/index.html:1146
+#: website/public/index.html:1252
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -15386,7 +15388,7 @@ msgstr ""
 #. {ph5}: </span >
 #. {ph6}: <span class="cp-read-arrow" aria-hidden="true">
 #. {ph7}: </span>
-#: website/public/index.html:1154
+#: website/public/index.html:1260
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -15402,7 +15404,7 @@ msgstr ""
 #. {ph5}: </span >
 #. {ph6}: <span class="cp-read-arrow" aria-hidden="true">
 #. {ph7}: </span>
-#: website/public/index.html:1163
+#: website/public/index.html:1269
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -15418,7 +15420,7 @@ msgstr ""
 #. {ph5}: </span >
 #. {ph6}: <span class="cp-read-arrow" aria-hidden="true">
 #. {ph7}: </span>
-#: website/public/index.html:1172
+#: website/public/index.html:1278
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -15426,19 +15428,19 @@ msgid ""
 "you do not know where to start.{ph5} {ph6}↗{ph7}"
 msgstr ""
 
-#: website/public/index.html:1188
+#: website/public/index.html:1294
 msgctxt "page:index.html"
 msgid "Bring the system you cannot open."
 msgstr ""
 
-#: website/public/index.html:1189
+#: website/public/index.html:1295
 msgctxt "page:index.html"
 msgid ""
 "Tensor is open source, runs on your machine and answers to your agent. Start"
 " with something small and see how far the code takes you."
 msgstr ""
 
-#: website/public/index.html:1196
+#: website/public/index.html:1302
 msgctxt "page:index.html"
 msgid "View the source"
 msgstr ""
@@ -15473,7 +15475,7 @@ msgstr ""
 #: website/public/guides/javascript/index.html:131
 #: website/public/guides/native/index.html:131
 #: website/public/guides/rl-environments/index.html:131
-#: website/public/index.html:136 website/public/prompts/index.html:131
+#: website/public/index.html:137 website/public/prompts/index.html:132
 #: website/public/showcase/aegis/index.html:132
 #: website/public/showcase/ctf/index.html:131
 #: website/public/showcase/dx-ball/index.html:131
@@ -15580,32 +15582,22 @@ msgctxt "page:agents/index.html"
 msgid "Back to top"
 msgstr ""
 
-#: website/public/index.html:242
+#: website/public/index.html:243
 msgctxt "page:index.html"
 msgid "Your agent already has the tools."
 msgstr ""
 
-#: website/public/index.html:243
+#: website/public/index.html:244
 msgctxt "page:index.html"
 msgid "MCP server · Plugin · 15 clients"
 msgstr ""
 
 #. {ph0}: <a href="agents/" data-agents-arc-more>
 #. {ph1}: </a>
-#: website/public/index.html:894
+#: website/public/index.html:895
 #, python-brace-format
 msgctxt "page:index.html"
 msgid "{ph0}Every agent, with the setup for each{ph1}"
-msgstr ""
-
-#: website/public/index.html:1142
-msgctxt "page:index.html"
-msgid "05 / Reading"
-msgstr ""
-
-#: website/public/index.html:1187
-msgctxt "page:index.html"
-msgid "06 / Start"
 msgstr ""
 
 #. {ph0}: <span>
@@ -15613,7 +15605,7 @@ msgstr ""
 #. {ph2}: <span>
 #. {ph3}: </span>
 #: website/public/agents/index.html:226 website/public/agents/index.html:268
-#: website/public/index.html:260 website/public/index.html:302
+#: website/public/index.html:261 website/public/index.html:303
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}MCP{ph1}{ph2}Plugin{ph3}"
@@ -15621,13 +15613,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:262 website/public/index.html:296
+#: website/public/agents/index.html:262 website/public/index.html:297
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Claude Code{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:263 website/public/index.html:297
+#: website/public/agents/index.html:263 website/public/index.html:298
 msgctxt "shared"
 msgid ""
 "Tensor registers as an MCP server, and the Claude Code plugin adds Tensor's "
@@ -15641,27 +15633,27 @@ msgstr ""
 #: website/public/agents/index.html:600 website/public/agents/index.html:642
 #: website/public/agents/index.html:684 website/public/agents/index.html:726
 #: website/public/agents/index.html:768 website/public/agents/index.html:810
-#: website/public/agents/index.html:852 website/public/index.html:298
-#: website/public/index.html:340 website/public/index.html:382
-#: website/public/index.html:424 website/public/index.html:466
-#: website/public/index.html:508 website/public/index.html:550
-#: website/public/index.html:592 website/public/index.html:634
-#: website/public/index.html:676 website/public/index.html:718
-#: website/public/index.html:760 website/public/index.html:802
-#: website/public/index.html:844 website/public/index.html:886
+#: website/public/agents/index.html:852 website/public/index.html:299
+#: website/public/index.html:341 website/public/index.html:383
+#: website/public/index.html:425 website/public/index.html:467
+#: website/public/index.html:509 website/public/index.html:551
+#: website/public/index.html:593 website/public/index.html:635
+#: website/public/index.html:677 website/public/index.html:719
+#: website/public/index.html:761 website/public/index.html:803
+#: website/public/index.html:845 website/public/index.html:887
 msgctxt "shared"
 msgid "View setup"
 msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:304 website/public/index.html:338
+#: website/public/agents/index.html:304 website/public/index.html:339
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}OpenAI Codex{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:305 website/public/index.html:339
+#: website/public/agents/index.html:305 website/public/index.html:340
 msgctxt "shared"
 msgid ""
 "Setup writes Tensor's server entry and the matching workflow files Codex "
@@ -15672,7 +15664,7 @@ msgstr ""
 #. {ph1}: </span>
 #. {ph2}: <span>
 #. {ph3}: </span>
-#: website/public/agents/index.html:310 website/public/index.html:344
+#: website/public/agents/index.html:310 website/public/index.html:345
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}MCP{ph1}{ph2}Marketplace{ph3}"
@@ -15680,13 +15672,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:346 website/public/index.html:380
+#: website/public/agents/index.html:346 website/public/index.html:381
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Cursor{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:347 website/public/index.html:381
+#: website/public/agents/index.html:347 website/public/index.html:382
 msgctxt "shared"
 msgid ""
 "Install from the Cursor Marketplace or register the local server, then work "
@@ -15695,13 +15687,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:388 website/public/index.html:422
+#: website/public/agents/index.html:388 website/public/index.html:423
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Gemini CLI{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:389 website/public/index.html:423
+#: website/public/agents/index.html:389 website/public/index.html:424
 msgctxt "shared"
 msgid ""
 "A local MCP registration lets Gemini CLI call Tensor's analysis tools "
@@ -15710,13 +15702,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:430 website/public/index.html:464
+#: website/public/agents/index.html:430 website/public/index.html:465
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}GitHub Copilot CLI{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:431 website/public/index.html:465
+#: website/public/agents/index.html:431 website/public/index.html:466
 msgctxt "shared"
 msgid ""
 "Setup adds the MCP entry Copilot CLI reads, with Tensor's instructions "
@@ -15725,13 +15717,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:472 website/public/index.html:506
+#: website/public/agents/index.html:472 website/public/index.html:507
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}VS Code{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:473 website/public/index.html:507
+#: website/public/agents/index.html:473 website/public/index.html:508
 msgctxt "shared"
 msgid ""
 "Connect Tensor through the editor's MCP support and keep the evidence in the"
@@ -15740,13 +15732,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:514 website/public/index.html:548
+#: website/public/agents/index.html:514 website/public/index.html:549
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Windsurf{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:515 website/public/index.html:549
+#: website/public/agents/index.html:515 website/public/index.html:550
 msgctxt "shared"
 msgid ""
 "Tensor appears as a local server inside Windsurf's agent panel, ready for "
@@ -15755,13 +15747,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:556 website/public/index.html:590
+#: website/public/agents/index.html:556 website/public/index.html:591
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Cline{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:557 website/public/index.html:591
+#: website/public/agents/index.html:557 website/public/index.html:592
 msgctxt "shared"
 msgid ""
 "Works with the Cline CLI and its VS Code, Cursor and Windsurf integrations."
@@ -15769,13 +15761,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:598 website/public/index.html:632
+#: website/public/agents/index.html:598 website/public/index.html:633
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}OpenCode{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:599 website/public/index.html:633
+#: website/public/agents/index.html:599 website/public/index.html:634
 msgctxt "shared"
 msgid ""
 "Setup adds Tensor's server and workflow instructions to OpenCode's own "
@@ -15784,13 +15776,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:640 website/public/index.html:674
+#: website/public/agents/index.html:640 website/public/index.html:675
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Zed{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:641 website/public/index.html:675
+#: website/public/agents/index.html:641 website/public/index.html:676
 msgctxt "shared"
 msgid ""
 "Register the server once in Zed's agent panel and Tensor stays one call "
@@ -15799,13 +15791,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:682 website/public/index.html:716
+#: website/public/agents/index.html:682 website/public/index.html:717
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Qwen Code{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:683 website/public/index.html:717
+#: website/public/agents/index.html:683 website/public/index.html:718
 msgctxt "shared"
 msgid ""
 "Tensor appears as a local MCP server with the same tool set as every other "
@@ -15814,13 +15806,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:724 website/public/index.html:758
+#: website/public/agents/index.html:724 website/public/index.html:759
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Kimi Code{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:725 website/public/index.html:759
+#: website/public/agents/index.html:725 website/public/index.html:760
 msgctxt "shared"
 msgid ""
 "A local MCP registration plus Tensor's workflow guidance, written during "
@@ -15829,13 +15821,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:766 website/public/index.html:800
+#: website/public/agents/index.html:766 website/public/index.html:801
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Grok Build{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:767 website/public/index.html:801
+#: website/public/agents/index.html:767 website/public/index.html:802
 msgctxt "shared"
 msgid ""
 "Setup targets Grok Build directly; Grok Bot uses a manual hosted connector."
@@ -15843,13 +15835,13 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:808 website/public/index.html:842
+#: website/public/agents/index.html:808 website/public/index.html:843
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}Claude Desktop{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:809 website/public/index.html:843
+#: website/public/agents/index.html:809 website/public/index.html:844
 msgctxt "shared"
 msgid ""
 "The desktop client points at the same local server, so no terminal is "
@@ -15858,100 +15850,100 @@ msgstr ""
 
 #. {ph0}: <a href="../get-started/#choose-agent">
 #. {ph1}: </a>
-#: website/public/agents/index.html:850 website/public/index.html:884
+#: website/public/agents/index.html:850 website/public/index.html:885
 #, python-brace-format
 msgctxt "shared"
 msgid "{ph0}LM Studio{ph1}"
 msgstr ""
 
-#: website/public/agents/index.html:851 website/public/index.html:885
+#: website/public/agents/index.html:851 website/public/index.html:886
 msgctxt "shared"
 msgid ""
 "Register Tensor's server with LM Studio and run the whole loop against a "
 "local model."
 msgstr ""
 
-#: website/public/agents/index.html:227 website/public/index.html:261
+#: website/public/agents/index.html:227 website/public/index.html:262
 msgctxt "shared"
 msgid "Set up Tensor with Claude Code"
 msgstr ""
 
-#: website/public/agents/index.html:269 website/public/index.html:303
+#: website/public/agents/index.html:269 website/public/index.html:304
 msgctxt "shared"
 msgid "Set up Tensor with OpenAI Codex"
 msgstr ""
 
-#: website/public/agents/index.html:311 website/public/index.html:345
+#: website/public/agents/index.html:311 website/public/index.html:346
 msgctxt "shared"
 msgid "Set up Tensor with Cursor"
 msgstr ""
 
-#: website/public/agents/index.html:353 website/public/index.html:387
+#: website/public/agents/index.html:353 website/public/index.html:388
 msgctxt "shared"
 msgid "Set up Tensor with Gemini CLI"
 msgstr ""
 
-#: website/public/agents/index.html:395 website/public/index.html:429
+#: website/public/agents/index.html:395 website/public/index.html:430
 msgctxt "shared"
 msgid "Set up Tensor with GitHub Copilot CLI"
 msgstr ""
 
-#: website/public/agents/index.html:437 website/public/index.html:471
+#: website/public/agents/index.html:437 website/public/index.html:472
 msgctxt "shared"
 msgid "Set up Tensor with VS Code"
 msgstr ""
 
-#: website/public/agents/index.html:479 website/public/index.html:513
+#: website/public/agents/index.html:479 website/public/index.html:514
 msgctxt "shared"
 msgid "Set up Tensor with Windsurf"
 msgstr ""
 
-#: website/public/agents/index.html:521 website/public/index.html:555
+#: website/public/agents/index.html:521 website/public/index.html:556
 msgctxt "shared"
 msgid "Set up Tensor with Cline"
 msgstr ""
 
-#: website/public/agents/index.html:563 website/public/index.html:597
+#: website/public/agents/index.html:563 website/public/index.html:598
 msgctxt "shared"
 msgid "Set up Tensor with OpenCode"
 msgstr ""
 
-#: website/public/agents/index.html:605 website/public/index.html:639
+#: website/public/agents/index.html:605 website/public/index.html:640
 msgctxt "shared"
 msgid "Set up Tensor with Zed"
 msgstr ""
 
-#: website/public/agents/index.html:647 website/public/index.html:681
+#: website/public/agents/index.html:647 website/public/index.html:682
 msgctxt "shared"
 msgid "Set up Tensor with Qwen Code"
 msgstr ""
 
-#: website/public/agents/index.html:689 website/public/index.html:723
+#: website/public/agents/index.html:689 website/public/index.html:724
 msgctxt "shared"
 msgid "Set up Tensor with Kimi Code"
 msgstr ""
 
-#: website/public/agents/index.html:731 website/public/index.html:765
+#: website/public/agents/index.html:731 website/public/index.html:766
 msgctxt "shared"
 msgid "Set up Tensor with Grok Build"
 msgstr ""
 
-#: website/public/agents/index.html:773 website/public/index.html:807
+#: website/public/agents/index.html:773 website/public/index.html:808
 msgctxt "shared"
 msgid "Set up Tensor with Claude Desktop"
 msgstr ""
 
-#: website/public/agents/index.html:815 website/public/index.html:849
+#: website/public/agents/index.html:815 website/public/index.html:850
 msgctxt "shared"
 msgid "Set up Tensor with LM Studio"
 msgstr ""
 
-#: website/public/index.html:241
+#: website/public/index.html:242
 msgctxt "page:index.html"
 msgid "01 / Agents"
 msgstr ""
 
-#: website/public/index.html:245
+#: website/public/index.html:246
 msgctxt "page:index.html"
 msgid ""
 "Tensor runs on your machine and speaks MCP, so the agent you already work in"
@@ -15959,27 +15951,27 @@ msgid ""
 "Drag the shelf to find yours."
 msgstr ""
 
-#: website/public/index.html:892
+#: website/public/index.html:893
 msgctxt "page:index.html"
 msgid "Drag to spin · arrow keys to browse"
 msgstr ""
 
-#: website/public/index.html:903
+#: website/public/index.html:904
 msgctxt "page:index.html"
 msgid "02 / Impact"
 msgstr ""
 
-#: website/public/index.html:1019
+#: website/public/index.html:1020
 msgctxt "page:index.html"
 msgid "03 / Toolkit"
 msgstr ""
 
-#: website/public/index.html:1079
+#: website/public/index.html:1080
 msgctxt "page:index.html"
 msgid "04 / Workflow"
 msgstr ""
 
-#: website/public/index.html:251
+#: website/public/index.html:252
 msgctxt "page:index.html"
 msgid "Supported agents. Drag, scroll, or use the arrow keys to browse."
 msgstr ""
@@ -15994,7 +15986,7 @@ msgstr ""
 #. {ph7}: </span>
 #. {ph8}: </span >
 #. {ph9}: </span >
-#: website/public/index.html:202
+#: website/public/index.html:203
 #, python-brace-format
 msgctxt "page:index.html"
 msgid ""
@@ -16011,6 +16003,744 @@ msgid ""
 "welcome too. You can also discuss an example in the {ph0}community{ph1}."
 msgstr ""
 "バグレポート、機能要求、ドキュメント、コードの改善も歓迎します。 また、例について説明することもできます {ph0}コミュニティ{ph1}."
+
+#: website/public/index.html:1143
+msgctxt "page:index.html"
+msgid "05 / Result"
+msgstr ""
+
+#: website/public/index.html:1248
+msgctxt "page:index.html"
+msgid "06 / Reading"
+msgstr ""
+
+#: website/public/index.html:1293
+msgctxt "page:index.html"
+msgid "07 / Start"
+msgstr ""
+
+#: website/public/index.html:1144
+msgctxt "page:index.html"
+msgid "The code this app was hiding."
+msgstr ""
+
+#: website/public/index.html:1145
+msgctxt "page:index.html"
+msgid "Aegis 3.4.3 · Android APK · 30-second codes"
+msgstr ""
+
+#: website/public/index.html:1151
+msgctxt "page:index.html"
+msgid ""
+"An authenticator shows six digits that change every 30 seconds. The app is "
+"compiled, so the rule behind those digits is not written down anywhere a "
+"reader can open. Tensor read the app and returned that rule."
+msgstr ""
+
+#: website/public/index.html:1157
+msgctxt "page:index.html"
+msgid ""
+"This is the recovered calculation running live in your browser. The key is "
+"public test data from the standard, so every result below can be checked."
+msgstr ""
+
+#: website/public/index.html:1167
+msgctxt "page:index.html"
+msgid "Aegis · login code"
+msgstr ""
+
+#. {ph0}: <i aria-hidden="true">
+#. {ph1}: </i>
+#: website/public/index.html:1168
+#, python-brace-format
+msgctxt "page:index.html"
+msgid "{ph0}{ph1}Live"
+msgstr ""
+
+#. {ph0}: <span data-login-next>
+#. {ph1}: </span>
+#: website/public/index.html:1179
+#, python-brace-format
+msgctxt "page:index.html"
+msgid "{ph0}12{ph1} seconds until the next code"
+msgstr ""
+
+#. {ph0}: <span data-when-running>
+#. {ph1}: </span>
+#. {ph2}: <span data-when-paused hidden>
+#. {ph3}: </span>
+#: website/public/index.html:1182
+#, python-brace-format
+msgctxt "page:index.html"
+msgid "{ph0}Pause{ph1} {ph2}Resume{ph3}"
+msgstr ""
+
+#: website/public/index.html:1193
+msgctxt "page:index.html"
+msgid ""
+"Showing the example at 59 seconds. Enable JavaScript to follow the clock."
+msgstr ""
+
+#: website/public/index.html:1201
+msgctxt "page:index.html"
+msgid ""
+"Tensor returned the routine that combines the account key with the current "
+"30-second block and turns it into six digits. This page runs that recovered "
+"calculation directly; it does not call an authenticator library."
+msgstr ""
+
+#: website/public/index.html:1210
+msgctxt "page:index.html"
+msgid "Target"
+msgstr ""
+
+#: website/public/index.html:1211
+msgctxt "page:index.html"
+msgid "Aegis 3.4.3 (APK)"
+msgstr ""
+
+#: website/public/index.html:1214
+msgctxt "page:index.html"
+msgid "Time step"
+msgstr ""
+
+#: website/public/index.html:1215
+msgctxt "page:index.html"
+msgid "30 seconds"
+msgstr ""
+
+#: website/public/index.html:1218
+msgctxt "page:index.html"
+msgid "Recovered with"
+msgstr ""
+
+#: website/public/index.html:1219
+msgctxt "page:index.html"
+msgid "Tensor 6.1.0"
+msgstr ""
+
+#: website/public/index.html:1222
+msgctxt "page:index.html"
+msgid "Key"
+msgstr ""
+
+#: website/public/index.html:1223
+msgctxt "page:index.html"
+msgid "RFC 6238 test data"
+msgstr ""
+
+#: website/public/index.html:1228
+msgctxt "page:index.html"
+msgid "Published values checked"
+msgstr ""
+
+#: website/public/index.html:1230
+msgctxt "page:index.html"
+msgid "of"
+msgstr ""
+
+#: website/public/index.html:1232
+msgctxt "page:index.html"
+msgid "match"
+msgstr ""
+
+#. {ph0}: <strong>
+#. {ph1}: </strong>
+#. {ph2}: <a href="showcase/aegis/">
+#. {ph3}: </a>
+#: website/public/index.html:1235
+#, python-brace-format
+msgctxt "page:index.html"
+msgid ""
+"At 59 seconds the calculation returns {ph0}287082{ph1}, the value published "
+"for this key. {ph2}Read the Aegis case study{ph3}."
+msgstr ""
+
+#: website/public/prompts/index.html:361
+msgctxt "page:prompts/index.html"
+msgid "Clear"
+msgstr ""
+
+#: website/public/prompts/index.html:408
+msgctxt "page:prompts/index.html"
+msgid "Topic"
+msgstr ""
+
+#: website/public/prompts/index.html:490
+msgctxt "page:prompts/index.html"
+msgid "No prompts match these filters."
+msgstr ""
+
+#: website/public/prompts/index.html:492
+msgctxt "page:prompts/index.html"
+msgid "Show all prompts"
+msgstr ""
+
+#: website/public/prompts/index.html:352
+msgctxt "page:prompts/index.html"
+msgid "Search prompts by task, level or keyword"
+msgstr ""
+
+#: website/public/prompts/index.html:352
+msgctxt "page:prompts/index.html"
+msgid "Search prompts"
+msgstr ""
+
+#. {ph0}: <span data-prompt-shown>
+#. {ph1}: </span>
+#. {ph2}: <span data-prompt-total>
+#. {ph3}: </span>
+#: website/public/prompts/index.html:477
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid "{ph0}33{ph1} of {ph2}33{ph3} shown"
+msgstr ""
+
+#: website/public/prompts/index.html:254
+msgctxt "page:prompts/index.html"
+msgid "Show all beginner prompts"
+msgstr ""
+
+#: website/public/prompts/index.html:371
+msgctxt "page:prompts/index.html"
+msgid "Level"
+msgstr ""
+
+#. {ph0}: <span class="prompt-finder__chip-count" data-chip-count>
+#. {ph1}: </span>
+#: website/public/prompts/index.html:377
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid "All {ph0}33{ph1}"
+msgstr ""
+
+#. {ph0}: <span class="prompt-finder__chip-count" data-chip-count>
+#. {ph1}: </span>
+#: website/public/prompts/index.html:381
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid "Beginner {ph0}7{ph1}"
+msgstr ""
+
+#. {ph0}: <span class="prompt-finder__chip-count" data-chip-count>
+#. {ph1}: </span>
+#: website/public/prompts/index.html:389
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid "Intermediate {ph0}11{ph1}"
+msgstr ""
+
+#. {ph0}: <span class="prompt-finder__chip-count" data-chip-count>
+#. {ph1}: </span>
+#: website/public/prompts/index.html:397
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid "Advanced {ph0}15{ph1}"
+msgstr ""
+
+#. {ph0}: <span class="prompt-finder__chip-count" data-chip-count>
+#. {ph1}: </span>
+#: website/public/prompts/index.html:414
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid "All topics {ph0}33{ph1}"
+msgstr ""
+
+#. {ph0}: <span class="prompt-finder__chip-count" data-chip-count>
+#. {ph1}: </span>
+#: website/public/prompts/index.html:418 website/public/prompts/index.html:507
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid "Quick start {ph0}9{ph1}"
+msgstr ""
+
+#. {ph0}: <span class="prompt-finder__chip-count" data-chip-count>
+#. {ph1}: </span>
+#: website/public/prompts/index.html:426
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid "Software analysis {ph0}4{ph1}"
+msgstr ""
+
+#. {ph0}: <span class="prompt-finder__chip-count" data-chip-count>
+#. {ph1}: </span>
+#: website/public/prompts/index.html:434
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid "Architecture {ph0}4{ph1}"
+msgstr ""
+
+#. {ph0}: <span class="prompt-finder__chip-count" data-chip-count>
+#. {ph1}: </span>
+#: website/public/prompts/index.html:442
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid "UI analysis {ph0}4{ph1}"
+msgstr ""
+
+#. {ph0}: <span class="prompt-finder__chip-count" data-chip-count>
+#. {ph1}: </span>
+#: website/public/prompts/index.html:450
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid "Code analysis {ph0}4{ph1}"
+msgstr ""
+
+#. {ph0}: <span class="prompt-finder__chip-count" data-chip-count>
+#. {ph1}: </span>
+#: website/public/prompts/index.html:458
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid "Reconstruction {ph0}4{ph1}"
+msgstr ""
+
+#. {ph0}: <span class="prompt-finder__chip-count" data-chip-count>
+#. {ph1}: </span>
+#: website/public/prompts/index.html:466
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid "Workflows {ph0}4{ph1}"
+msgstr ""
+
+#. {ph0}: <span data-label-expand>
+#. {ph1}: </span >
+#. {ph2}: <span data-label-collapse hidden>
+#. {ph3}: </span>
+#: website/public/prompts/index.html:481
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid "{ph0}Expand all{ph1}{ph2}Collapse all{ph3}"
+msgstr ""
+
+#: website/public/prompts/index.html:506
+msgctxt "page:prompts/index.html"
+msgid "Sections"
+msgstr ""
+
+#. {ph0}: <span>
+#. {ph1}: </span>
+#: website/public/prompts/index.html:510
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid "Command library {ph0}20{ph1}"
+msgstr ""
+
+#. {ph0}: <span>
+#. {ph1}: </span>
+#: website/public/prompts/index.html:513
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid "Workflow library {ph0}4{ph1}"
+msgstr ""
+
+#: website/public/prompts/index.html:505
+msgctxt "page:prompts/index.html"
+msgid "Prompt sections"
+msgstr ""
+
+#: website/public/prompts/index.html:203
+msgctxt "page:prompts/index.html"
+msgid "The beginner path"
+msgstr ""
+
+#: website/public/prompts/index.html:206
+msgctxt "page:prompts/index.html"
+msgid ""
+"Four questions that build on each other, each answered from what you can "
+"already see on screen. Pick a step and its prompt opens below, ready to copy"
+" into your agent."
+msgstr ""
+
+#. {ph0}: <span class="prompt-path__num" aria-hidden="true">
+#. {ph1}: </span>
+#. {ph2}: <span class="prompt-path__name">
+#. {ph3}: </span>
+#. {ph4}: <span class="prompt-path__ask" >
+#. {ph5}: </span >
+#. {ph6}: <span class="prompt-path__level">
+#. {ph7}: </span>
+#: website/public/prompts/index.html:213
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid ""
+"{ph0}1{ph1} {ph2}Look{ph3} {ph4}What kind of application is this?{ph5} "
+"{ph6}Beginner{ph7}"
+msgstr ""
+
+#. {ph0}: <span class="prompt-path__num" aria-hidden="true">
+#. {ph1}: </span>
+#. {ph2}: <span class="prompt-path__name">
+#. {ph3}: </span>
+#. {ph4}: <span class="prompt-path__ask" >
+#. {ph5}: </span >
+#. {ph6}: <span class="prompt-path__level">
+#. {ph7}: </span>
+#: website/public/prompts/index.html:223
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid ""
+"{ph0}2{ph1} {ph2}Understand{ph3} {ph4}What does it do, in plain "
+"language?{ph5} {ph6}Beginner{ph7}"
+msgstr ""
+
+#. {ph0}: <span class="prompt-path__num" aria-hidden="true">
+#. {ph1}: </span>
+#. {ph2}: <span class="prompt-path__name">
+#. {ph3}: </span>
+#. {ph4}: <span class="prompt-path__ask" >
+#. {ph5}: </span >
+#. {ph6}: <span class="prompt-path__level">
+#. {ph7}: </span>
+#: website/public/prompts/index.html:233
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid ""
+"{ph0}3{ph1} {ph2}Find{ph3} {ph4}Where does this text come from?{ph5} "
+"{ph6}Beginner{ph7}"
+msgstr ""
+
+#. {ph0}: <span class="prompt-path__num" aria-hidden="true">
+#. {ph1}: </span>
+#. {ph2}: <span class="prompt-path__name">
+#. {ph3}: </span>
+#. {ph4}: <span class="prompt-path__ask" >
+#. {ph5}: </span >
+#. {ph6}: <span class="prompt-path__level">
+#. {ph7}: </span>
+#: website/public/prompts/index.html:243
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid ""
+"{ph0}4{ph1} {ph2}Trace{ph3} {ph4}Follow one click to what it changes.{ph5} "
+"{ph6}Intermediate{ph7}"
+msgstr ""
+
+#: website/public/prompts/index.html:257
+msgctxt "page:prompts/index.html"
+msgid "33 prompts below, searchable and filterable."
+msgstr ""
+
+#: website/public/prompts/index.html:266
+msgctxt "page:prompts/index.html"
+msgid "Build a prompt"
+msgstr ""
+
+#. {ph0}: <code translate="no">&lt;angle brackets&gt;</code>
+#: website/public/prompts/index.html:269
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid ""
+"Two choices write a complete prompt for you. Anything in {ph0} is yours to "
+"replace."
+msgstr ""
+
+#: website/public/prompts/index.html:276
+msgctxt "page:prompts/index.html"
+msgid "What do you want to know?"
+msgstr ""
+
+#: website/public/prompts/index.html:278
+msgctxt "page:prompts/index.html"
+msgid "What kind of application is this?"
+msgstr ""
+
+#: website/public/prompts/index.html:281
+msgctxt "page:prompts/index.html"
+msgid "What does this app do?"
+msgstr ""
+
+#: website/public/prompts/index.html:284
+msgctxt "page:prompts/index.html"
+msgid "Where does this text appear?"
+msgstr ""
+
+#: website/public/prompts/index.html:287
+msgctxt "page:prompts/index.html"
+msgid "Where does this click lead?"
+msgstr ""
+
+#: website/public/prompts/index.html:293
+msgctxt "page:prompts/index.html"
+msgid "What is inside this application?"
+msgstr ""
+
+#: website/public/prompts/index.html:296
+msgctxt "page:prompts/index.html"
+msgid "How many screens does it have?"
+msgstr ""
+
+#: website/public/prompts/index.html:299
+msgctxt "page:prompts/index.html"
+msgid "What does this function do?"
+msgstr ""
+
+#: website/public/prompts/index.html:302
+msgctxt "page:prompts/index.html"
+msgid "What does it send over the network?"
+msgstr ""
+
+#: website/public/prompts/index.html:305
+msgctxt "page:prompts/index.html"
+msgid "What is still unknown?"
+msgstr ""
+
+#: website/public/prompts/index.html:308
+msgctxt "page:prompts/index.html"
+msgid "Is my rebuild correct?"
+msgstr ""
+
+#: website/public/prompts/index.html:314
+msgctxt "page:prompts/index.html"
+msgid "What should Tensor look at?"
+msgstr ""
+
+#: website/public/prompts/index.html:318
+msgctxt "page:prompts/index.html"
+msgid "the app I have open"
+msgstr ""
+
+#: website/public/prompts/index.html:319
+msgctxt "page:prompts/index.html"
+msgid "the file at"
+msgstr ""
+
+#: website/public/prompts/index.html:319 website/public/prompts/index.html:320
+msgctxt "page:prompts/index.html"
+msgid "absolute path"
+msgstr ""
+
+#: website/public/prompts/index.html:320
+msgctxt "page:prompts/index.html"
+msgid "the folder at"
+msgstr ""
+
+#: website/public/prompts/index.html:326
+msgctxt "page:prompts/index.html"
+msgid "Your prompt"
+msgstr ""
+
+#. {ph0}: <span class="prompt-builder__tag">
+#. {ph1}: </span>
+#. {ph2}: <span data-builder-target-text>
+#. {ph3}: </span>
+#: website/public/prompts/index.html:329
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid "{ph0}Target{ph1} {ph2}the app I have open{ph3}"
+msgstr ""
+
+#. {ph0}: <span data-builder-copy-label>
+#. {ph1}: </span >
+#. {ph2}: <span data-builder-copy-done hidden>
+#. {ph3}: </span>
+#: website/public/prompts/index.html:335
+#, python-brace-format
+msgctxt "page:prompts/index.html"
+msgid "{ph0}Copy prompt{ph1}{ph2}Copied{ph3}"
+msgstr ""
+
+#: website/public/prompts/index.html:343
+msgctxt "page:prompts/index.html"
+msgid "Read the full prompt"
+msgstr ""
+
+#: website/public/prompts/index.html:496
+msgctxt "page:prompts/index.html"
+msgid "Jump to a prompt"
+msgstr ""
+
+#~ msgctxt "page:prompts/index.html"
+#~ msgid "New here? Start with one prompt."
+#~ msgstr ""
+
+#~ msgctxt "page:prompts/index.html"
+#~ msgid ""
+#~ "These three answer a question you can already see on screen. Pick one and it"
+#~ " opens below, ready to copy into your agent."
+#~ msgstr ""
+
+#~ msgctxt "page:prompts/index.html"
+#~ msgid "All"
+#~ msgstr ""
+
+#~ msgctxt "page:prompts/index.html"
+#~ msgid "Beginner"
+#~ msgstr ""
+
+#~ msgctxt "page:prompts/index.html"
+#~ msgid "Intermediate"
+#~ msgstr ""
+
+#~ msgctxt "page:prompts/index.html"
+#~ msgid "Advanced"
+#~ msgstr ""
+
+#~ msgctxt "page:prompts/index.html"
+#~ msgid "All topics"
+#~ msgstr ""
+
+#~ msgctxt "page:prompts/index.html"
+#~ msgid "Software analysis"
+#~ msgstr ""
+
+#~ msgctxt "page:prompts/index.html"
+#~ msgid "UI analysis"
+#~ msgstr ""
+
+#~ msgctxt "page:prompts/index.html"
+#~ msgid "Code analysis"
+#~ msgstr ""
+
+#~ msgctxt "page:prompts/index.html"
+#~ msgid "Workflows"
+#~ msgstr ""
+
+#~ msgctxt "page:prompts/index.html"
+#~ msgid "Filter by level"
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:prompts/index.html"
+#~ msgid "{ph0}33{ph1} of 33 shown"
+#~ msgstr ""
+
+#~ msgctxt "page:prompts/index.html"
+#~ msgid "On this page"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Watch a recovered function run."
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "DX-Ball 1.07 · 63 bytes of x86 · 3,205 checks"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid ""
+#~ "Tensor returned the sound-pan function behind DX-Ball's brick hits: the "
+#~ "instructions, the caller that feeds it, and the doubles it reads. This bench"
+#~ " runs that recording, not a mock-up of it."
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid ""
+#~ "Move the brick and both implementations compute together: the instruction "
+#~ "trace, the returned integer and the stereo position all follow the "
+#~ "calculation the game used."
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Tensor result"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "0x406400–0x40643e · PE i386"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Brick column"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Caller: screen position"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Pan scale"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Left"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Center"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Right"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Returned pan"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Double before int"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "IEEE 754"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Hear the hit"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Run the 3,205 cases"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Browser check"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "positions agree with the instruction trace."
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Reconstructed C"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Differential cases"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "3,205 passed"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Compiled function"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "63 / 63 bytes"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Provider"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Ghidra 12.1.4"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Tensor session"
+#~ msgstr ""
+
+#, python-brace-format
+#~ msgctxt "page:index.html"
+#~ msgid ""
+#~ "The recorded checks compared this function with the original executable; "
+#~ "this page recomputes the recovered rule from the instruction listing. Named "
+#~ "values follow the maintained source. {ph0}Read the DX-Ball case study{ph1}."
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "Copy the reconstructed sound-pan function"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "05 / Reading"
+#~ msgstr ""
+
+#~ msgctxt "page:index.html"
+#~ msgid "06 / Start"
+#~ msgstr ""
 
 #~ msgctxt "page:faq/index.html"
 #~ msgid ""
