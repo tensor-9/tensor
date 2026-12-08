@@ -6721,12 +6721,12 @@ msgstr ""
 
 #: website/public/guides/index.html:239
 msgctxt "page:guides/index.html"
-msgid "IPC"
+msgid "CSV file"
 msgstr ""
 
 #: website/public/guides/index.html:239
 msgctxt "page:guides/index.html"
-msgid "CSV file"
+msgid "IPC"
 msgstr ""
 
 #: website/public/guides/index.html:241
@@ -6798,12 +6798,12 @@ msgstr ""
 
 #: website/public/guides/index.html:275
 msgctxt "page:guides/index.html"
-msgid "Record"
+msgid "Build"
 msgstr ""
 
 #: website/public/guides/index.html:275
 msgctxt "page:guides/index.html"
-msgid "Build"
+msgid "Record"
 msgstr ""
 
 #: website/public/guides/index.html:276
@@ -9227,14 +9227,14 @@ msgctxt "page:prompts/index.html"
 msgid "the app I have open"
 msgstr ""
 
-#: website/public/prompts/index.html:319
-msgctxt "page:prompts/index.html"
-msgid "the file at"
-msgstr ""
-
 #: website/public/prompts/index.html:319 website/public/prompts/index.html:320
 msgctxt "page:prompts/index.html"
 msgid "absolute path"
+msgstr ""
+
+#: website/public/prompts/index.html:319
+msgctxt "page:prompts/index.html"
+msgid "the file at"
 msgstr ""
 
 #: website/public/prompts/index.html:320
@@ -14887,14 +14887,14 @@ msgctxt "runtime"
 msgid "Space or Jump ↑"
 msgstr ""
 
-#: website/public/assets/dino-demo.js:97
-msgctxt "runtime"
-msgid "Play again"
-msgstr ""
-
 #: website/public/assets/dino-demo.js:97 website/public/assets/dino-demo.js:111
 msgctxt "runtime"
 msgid "Play"
+msgstr ""
+
+#: website/public/assets/dino-demo.js:97
+msgctxt "runtime"
+msgid "Play again"
 msgstr ""
 
 #: website/public/assets/dino-demo.js:112

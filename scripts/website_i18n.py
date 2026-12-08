@@ -363,6 +363,20 @@ def source_catalog(root):
                 text = unescape(source[node.open_end:node.end_start]).strip()
                 if translatable(text):
                     add("figure:" + path.name, text, {}, "website/public/assets/figures/" + path.name, node.line)
+    # One element can yield several messages on the same line (a label and a
+    # placeholder, say). Ordering those by text keeps the catalog identical
+    # between runs, since discovery order for one node is not guaranteed.
+    ordered = []
+    group = []
+    for entry in catalog:
+        first = entry.occurrences[0] if entry.occurrences else None
+        if group and first is not None and group[0].occurrences[0] == first:
+            group.append(entry)
+            continue
+        ordered.extend(sorted(group, key=lambda item: (item.msgctxt or "", item.msgid)))
+        group = [entry]
+    ordered.extend(sorted(group, key=lambda item: (item.msgctxt or "", item.msgid)))
+    catalog[:] = ordered
     return catalog
 
 
