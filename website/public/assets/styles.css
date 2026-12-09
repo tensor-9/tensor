@@ -4150,7 +4150,7 @@ h4 {
   position: fixed;
   inset-block-start: 0;
   inset-inline-start: 0;
-  z-index: 9998;
+  z-index: 10000;
   pointer-events: none;
   opacity: 0;
   mix-blend-mode: difference;
@@ -4181,7 +4181,7 @@ h4 {
   position: fixed;
   inset-block-start: 0;
   inset-inline-start: 0;
-  z-index: 9999;
+  z-index: 10001;
   pointer-events: none;
   font-family: var(--font-mono);
   font-size: 0.58rem;
@@ -4194,12 +4194,13 @@ h4 {
 .mo-cursor-label.is-visible {
   opacity: 1;
 }
+/* While the custom cursor is active it must be the only pointer on the
+   page. Page rules set `cursor: pointer` on many controls, and some of
+   them come later in this file, so the native cursor is suppressed with
+   `!important` on every element, including selects and labels. */
 .mo-has-cursor,
-.mo-has-cursor a,
-.mo-has-cursor button,
-.mo-has-cursor summary,
-.mo-has-cursor input {
-  cursor: none;
+.mo-has-cursor * {
+  cursor: none !important;
 }
 
 /* Headline words rise out of their own line. */
