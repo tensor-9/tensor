@@ -1,5 +1,55 @@
 # Changelog
 
+## [6.11.0](https://github.com/tensor-9/tensor/compare/tensor-agents-6.10.2...tensor-agents-6.11.0) (2026-12-09)
+
+
+### Features
+
+* **prompts:** add a starter prompt and workflow library ([abca136](https://github.com/tensor-9/tensor/commit/abca1361fafe7c5558fb73ba7c925e205f53197b))
+* **site:** serve the canonical website from GitHub Pages ([81bed1e](https://github.com/tensor-9/tensor/commit/81bed1eed72e16f3d5e9e3e974d3afa23da02bf6))
+* **website:** add a GSAP page-load intro to the home page ([bbc9047](https://github.com/tensor-9/tensor/commit/bbc9047ec45cf181f1ea1be45614180b52a633f1))
+* **website:** add the agents shelf and link it from navigation ([367d3a6](https://github.com/tensor-9/tensor/commit/367d3a67248b526e87c62f9e642d74996869b859))
+* **website:** add the landing page's motion layer ([011c346](https://github.com/tensor-9/tensor/commit/011c346c9bd6b3e5de38c4d0b0cc8180038b5f71))
+* **website:** brand the site with the Tensor wordmark ([9d1496d](https://github.com/tensor-9/tensor/commit/9d1496d16659ed020eecd7a2bdef3bb64da18f6d))
+* **website:** demo a real login code and rebuild the prompt library for beginners ([5c757cb](https://github.com/tensor-9/tensor/commit/5c757cbbc6ce8622ca68d253061061454212b0dd))
+* **website:** drop the hero wordmark and deepen the interaction layer ([1ff2ba9](https://github.com/tensor-9/tensor/commit/1ff2ba966a9d44cca66fe1761875d1e8cc37890b))
+* **website:** give agent cards physical depth and roomier spacing ([5377b9f](https://github.com/tensor-9/tensor/commit/5377b9f0bec4e4a898650105d6f5a99a0f0dcb7b))
+* **website:** illustrate the agents shelf with each client's mark ([ddc3dd8](https://github.com/tensor-9/tensor/commit/ddc3dd8298f83a9aa885144c934f3ce495889ea9))
+* **website:** let the home shelf coast after a flick ([61146a1](https://github.com/tensor-9/tensor/commit/61146a1e36b05baf6830ffafffa64e430dd4c7b1))
+* **website:** lift the agent shelf under the hero and match its arc ([4957205](https://github.com/tensor-9/tensor/commit/49572058e2a88c5bf84ca138bc6bf987786bad6f))
+* **website:** mount the agent shelf on the home page ([0d470ea](https://github.com/tensor-9/tensor/commit/0d470eabfc918f052ecd47d1710f98403981d99b))
+* **website:** open the home page with a dissolving dot grid ([168e41d](https://github.com/tensor-9/tensor/commit/168e41dc8bbe78df6e2584708463d1ae2274e9e2))
+* **website:** port the reference home entrance to Tensor ([19e31f4](https://github.com/tensor-9/tensor/commit/19e31f4b195ca926539935f799e5238278a12af6))
+* **website:** rebuild the site as a dark editorial landing page ([48d24e3](https://github.com/tensor-9/tensor/commit/48d24e33635e52c5d88323cfd216163ec938a808))
+* **website:** redesign the homepage with a dark neon theme and 3D hero ([d8a7925](https://github.com/tensor-9/tensor/commit/d8a7925068f76053bd22d242380375bc9bcb6e99))
+* **website:** restyle in Linear's visual language and add a motion layer ([a0461e7](https://github.com/tensor-9/tensor/commit/a0461e7414edadc94e20bb1d2f364b4c9906ef17))
+* **website:** rewrite the hero headline ([a11ef67](https://github.com/tensor-9/tensor/commit/a11ef67db663e3e5bbf4d702c5a637e4c54f1b38))
+* **website:** tighten the agent arc cards and drop the tagline ([55327bf](https://github.com/tensor-9/tensor/commit/55327bf4c34d6be445a47619fff4d8dcfc892bd1))
+
+
+### Bug Fixes
+
+* **ci:** allow for slower Pages propagation in the publish check ([92a3e63](https://github.com/tensor-9/tensor/commit/92a3e63ef5a7896aac2d880f812cdb54f90db5bc))
+* **ci:** bypass Pages' cached 404s when verifying discovery files ([3727097](https://github.com/tensor-9/tensor/commit/37270972fe2a1c497a8143e3d1dad060bf437abc))
+* **ci:** retry discovery checks after publishing Pages ([896498b](https://github.com/tensor-9/tensor/commit/896498bc73ba9599be831c1468f70ceeba0986de))
+* **ci:** wait longer for Pages to serve newly published discovery paths ([693647d](https://github.com/tensor-9/tensor/commit/693647d87ecb573ae1d06959815c6e4c8062c1a2))
+* **ci:** warn when discovery files lag the Pages deployment ([6915534](https://github.com/tensor-9/tensor/commit/6915534ccc8be479e123291cbc38a674b00508a9))
+* **website:** keep keyboard labels unscrambled for assistive tech ([e092b09](https://github.com/tensor-9/tensor/commit/e092b09ac267316fed9fc4c203781e8bc1b3f618))
+* **website:** keep the custom cursor everywhere ([9e3e409](https://github.com/tensor-9/tensor/commit/9e3e409d8dcfa0bfeb9047e099ad6a25aaa82c5a))
+* **website:** keep the FAQ community link on the issue tracker ([22a2fe4](https://github.com/tensor-9/tensor/commit/22a2fe4d4c0dc57369ab041d61fa24e2a44238ad))
+* **website:** order translation template ties by text ([2cb6a98](https://github.com/tensor-9/tensor/commit/2cb6a98f099c3b9100798ef838bc5d6a64198e15))
+* **website:** refresh translation catalogue references ([2262c1c](https://github.com/tensor-9/tensor/commit/2262c1c3f3e92b093a44b9fc2746899465b9fdbd))
+
+
+### Performance Improvements
+
+* **website:** cut per-frame work in the motion and scroll layers ([2a6c849](https://github.com/tensor-9/tensor/commit/2a6c84981ecdb4e2f00c457b804933611cdbf35f))
+
+
+### Documentation
+
+* **readme:** give Tensor its own hero copy and section names ([cc4eadd](https://github.com/tensor-9/tensor/commit/cc4eaddf87da3712d0dfdb71d26b368684d92f06))
+
 ## [6.10.2](https://github.com/tensor-9/tensor/compare/tensor-agents-6.10.1...tensor-agents-6.10.2) (2026-11-22)
 
 ### Changes
