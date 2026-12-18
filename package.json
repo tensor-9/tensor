@@ -1,7 +1,7 @@
 {
   "name": "tensor-agents",
   "mcpName": "io.github.tensor-9/tensor",
-  "version": "6.10.2",
+  "version": "6.11.0",
   "description": "Tensor: Reverse Engineer Toolkit — inspect binaries, apps and running processes from your agent, and see the evidence behind every answer.",
   "author": "tensor-9 (https://github.com/tensor-9)",
   "license": "MIT",
