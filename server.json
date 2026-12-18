@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.tensor-9/tensor",
-  "title": "Tensor RE Tool",
-  "description": "Tensor RE Tool: reverse engineer anything from your terminal or agent with one CLI and MCP server.",
+  "title": "Tensor: Reverse Engineer Toolkit",
+  "description": "Tensor: Reverse Engineer Toolkit — inspect binaries, apps and running processes from your agent, and see the evidence behind every answer.",
   "websiteUrl": "https://github.com/tensor-9/tensor",
   "repository": {
     "url": "https://github.com/tensor-9/tensor",
