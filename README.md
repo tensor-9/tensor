@@ -433,6 +433,8 @@ to improve the code or docs.
 See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and checks. See the
 [testing guide](docs/development/testing.md) for verification lanes.
 
+Total Downloads ~ 100,85,7*  .Includes NPM packages*/
+
 ## License
 
 [MIT](LICENSE)
